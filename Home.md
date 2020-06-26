@@ -6,6 +6,8 @@ This wiki aims to provide new members at all stages useful resources and advice.
 * [SXS Diversity and Inclusion statement](Diversity-and-inclusion)
 * [SXS Personnel Directory](Personnel)
 * [SXS Slack](Slack)
+* [SXS Meetings](Meetings)
+
 
 ### I want to learn about ...
 
@@ -18,8 +20,6 @@ This wiki aims to provide new members at all stages useful resources and advice.
 * [SpECTRE](SpECTRE) for simulating spacetimes
 * [scri](scri) for analyzing waveforms
 * [qnm](qnm)
-
-
 
 Please contribute to this wiki, or contact Maria (Masha) Okounkova with suggestions!
 
