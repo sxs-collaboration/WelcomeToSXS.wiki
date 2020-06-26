@@ -1,1 +1,24 @@
-Welcome to the WelcomeToSXS wiki!
+# Welcome to SXS! 
+This wiki aims to provide new members at all stages useful resources and advice. Please find the categories below that are useful to you:
+
+### I am just getting started in SXS ...
+
+* [SXS Diversity and Inclusion statement](Diversity-and-inclusion)
+* [SXS Personnel Directory](Personnel)
+* [SXS Slack](Slack)
+
+### I want to learn about ...
+
+* [Numerical Relativity](Numerical-Relativity)
+* [Using github](Using-github)
+
+### I want to use or help develop ...
+* [The SXS Catalog of binary waveforms](catalog)
+* [SpEC](SpEC) for simulating spacetimes
+* [SpECTRE](SpECTRE) for simulating spacetimes
+* [scri](scri) for analyzing waveforms
+* [qnm](qnm)
+
+
+
+
