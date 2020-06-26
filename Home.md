@@ -21,4 +21,5 @@ This wiki aims to provide new members at all stages useful resources and advice.
 
 
 
+Please contribute to this wiki, or contact Maria (Masha) Okounkova with suggestions!
 
