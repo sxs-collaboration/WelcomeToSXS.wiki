@@ -25,5 +25,13 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 * [scri](scri) for analyzing waveforms
 * [qnm](qnm)
 
+### I have a concern within SXS ...
+
+* [SXS obudsperson](SXS-ombudsperson)
+
+### I want career advice ...
+
+* [SXS alumni](SXS-alumni)
+
 Please contribute to this wiki, or contact Maria (Masha) Okounkova with suggestions!
 
