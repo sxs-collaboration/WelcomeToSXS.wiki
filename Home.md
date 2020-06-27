@@ -10,7 +10,7 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 * [SXS Slack](Slack)
 * [SXS Personnel Directory](Personnel)
 * [SXS Meetings](Meetings)
-* [SXS Diversity and Inclusion statement](Diversity-and-inclusion)
+* [Inclusion and diversity within SXS](Diversity-and-inclusion)
 
 ### I want to learn about ...
 
