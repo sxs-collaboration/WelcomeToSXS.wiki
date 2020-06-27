@@ -5,14 +5,16 @@ This wiki aims to provide new members at all stages useful resources and advice.
 
 One of the first things you should do is join the [SXS Slack](Slack), which will put you in touch with most of the researchers in SXS. 
 
-* [SXS Diversity and Inclusion statement](Diversity-and-inclusion)
-* [SXS Personnel Directory](Personnel)
-* [SXS Slack](Slack)
-* [SXS Meetings](Meetings)
+We have many weekly telecons, so it is useful to check out the [SXS Meetings](Meetings).
 
+* [SXS Slack](Slack)
+* [SXS Personnel Directory](Personnel)
+* [SXS Meetings](Meetings)
+* [SXS Diversity and Inclusion statement](Diversity-and-inclusion)
 
 ### I want to learn about ...
 
+* [General Relativity](General-Relativity)
 * [Numerical Relativity](Numerical-Relativity)
 * [Using github](Using-github)
 
