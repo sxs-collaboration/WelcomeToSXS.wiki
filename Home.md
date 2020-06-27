@@ -3,6 +3,8 @@ This wiki aims to provide new members at all stages useful resources and advice.
 
 ### I am just getting started in SXS ...
 
+One of the first things you should do is join the [SXS Slack](Slack), which will put you in touch with most of the researchers in SXS. 
+
 * [SXS Diversity and Inclusion statement](Diversity-and-inclusion)
 * [SXS Personnel Directory](Personnel)
 * [SXS Slack](Slack)
