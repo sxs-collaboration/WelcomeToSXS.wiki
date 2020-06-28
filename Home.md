@@ -1,4 +1,5 @@
-# Welcome to SXS! 
+# Welcome to SXS! [Currently under construction!]
+
 This wiki aims to provide new members at all stages useful resources and advice. Please find the categories below that are useful to you:
 
 ### I am just getting started in SXS ...
