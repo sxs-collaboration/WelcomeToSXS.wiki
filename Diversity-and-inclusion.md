@@ -1,4 +1,4 @@
-We aim to foster an [intersectional](https://en.wikipedia.org/wiki/Intersectionality) culture of inclusion with in SXS along all axes including race, ethnicity, gender, gender expression, sex, sexual orientation, nationality, native status, immigration status, ability, class, marital, and familial status. 
+We aim to foster an [intersectional](https://en.wikipedia.org/wiki/Intersectionality) culture of inclusion with in SXS along all axes including race, ethnicity, gender, gender expression, sex, sexual orientation, nationality, native status, immigration status, ability, age, class, marital, and familial status. 
 
 To that end, we have a [Code of Conduct](https://github.com/sxs-collaboration/WelcomeToSXS/blob/master/sxs_code_of_conduct.pdf) that all members of the collaboration are expected to follow. Please take the time to familiarize yourself with the code of conduct. Please suggest any possible changes or revisions to the Ombudsperson (ombudsperson@black-holes.org) or the Student/Postdoc Advocate (sxs-advocate@black-holes.org).
 
