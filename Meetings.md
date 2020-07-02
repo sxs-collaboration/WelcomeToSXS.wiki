@@ -1,5 +1,7 @@
 Our meetings are hosted on google meet. To attend meetings, you need to be signed in to your black-holes.org google account. If you don't have a black-holes.org account, please email Larry or Mark.
 
+**Feel free to attend any meeting!** If you are new, you should attend the SXS Group Meeting to learn about projects that are going on and to meet people. A lot of the other meetings are technical in nature, involving code development and usage questions. If you have questions about a particular code, are using a particular code, or have results you want to talk about, the corresponding meetings can be very helpful. (Remember that you can always ask questions on [Slack](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Slack)).
+
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
