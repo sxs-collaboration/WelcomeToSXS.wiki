@@ -3,7 +3,9 @@ Our meetings are done on google meet. To attend meetings, you need to be signed 
 Regularly scheduled meetings:
 
 * **SpECTRE Code:**
-  Mondays 11:00 ET (08:00 PT) 
+  Mondays 11:00 ET (08:00 PT)
+  - Updates from everyone working on SpECTRE, followed by technical questions.
+
   [Wiki](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   [Google Meet](https://meet.google.com/tcr-kfpa-ewz)
 * **Cornell undergraduates:**
