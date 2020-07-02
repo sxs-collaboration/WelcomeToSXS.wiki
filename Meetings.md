@@ -2,36 +2,31 @@ Our meetings are done on google meet. To attend meetings, you need to be signed 
 
 Regularly scheduled meetings:
 
-* **SpECTRE Code:**
-  Mondays 11:00 ET (08:00 PT)
+* Mondays 11:00 ET (08:00 PT) **SpECTRE Code:**
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   [Google Meet](https://meet.google.com/tcr-kfpa-ewz)
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
-* **Cornell undergraduates:**
-  Mondays 13:00 ET (10:00 PT) 
+* Mondays 13:00 ET (10:00 PT) **Cornell undergraduates:**
   [Google Meet](https://meet.google.com/chj-risb-qxd)
   - Cornell undergrad visualization team.
 
-* **SpEC Hydro:**
-  Mondays 14:00 ET (11:00 PT) 
-  [Wiki](https://wiki.black-holes.org/hydro_meetings/home)
+* Mondays 14:00 ET (11:00 PT) **SpEC Hydro:**
+  [(Wiki)](https://wiki.black-holes.org/hydro_meetings/home)
   [Google Meet](https://meet.google.com/cao-aduv-pou)
   - Matter simulations using SpEC.
 
-* **SpEC Bugs:**
-  [Wiki](https://wiki.black-holes.org/trac_ticket_meetings/home)
+* Tuesdays 13:00 ET (10:00 PT) **SpEC Bugs:**
+  [(Wiki)](https://wiki.black-holes.org/trac_ticket_meetings/home)
   [Google Meet](https://meet.google.com/aqq-jxhw-wuq)
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
 
-* **SXS Executive Committee:**
-  Tuesdays 14:30 ET (11:30 PT)
+* Tuesdays 14:30 ET (11:30 PT) **SXS Executive Committee:**
   [Google Meet](https://meet.google.com/war-hokn-rhj)
   - For members of the exec committee.
 
-* **SpEC Vacuum:**
-  Wednesdays 11:00 ET (08:00 PT) 
-  [Wiki](https://wiki.black-holes.org/vacuum_meetings/home)
+* Wednesdays 11:00 ET (08:00 PT) **SpEC Vacuum:**
+  [(Wiki)](https://wiki.black-holes.org/vacuum_meetings/home)
   [Google Meet](https://meet.google.com/kro-cjua-wue)
   - Discussion of issues related to BBH simulations with SpEC.
 
