@@ -40,7 +40,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
 
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
-  Wednesdays 11:00 ET (12:00 PT) 
+  Wednesdays 15:00 ET (12:00 PT) 
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
