@@ -1,4 +1,4 @@
-Our meetings are done on google meet. To attend meetings, you need to be signed in to your black-holes.org google account. If you don't have a black-holes.org account, please email Larry or Mark.
+Our meetings are done on google meet. Click on the meeting name to enter the meeting. To attend meetings, you need to be signed in to your black-holes.org google account. If you don't have a black-holes.org account, please email Larry or Mark.
 
 Regularly scheduled meetings:
 
@@ -9,6 +9,11 @@ Regularly scheduled meetings:
 
 * SpECTRE Code:
   [Mondays 11:00 ET (08:00 PT)](https://meet.google.com/tcr-kfpa-ewz)
+  [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
+  - Updates from everyone working on SpECTRE, followed by technical discussion.
+
+* [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
+  Mondays 11:00 ET (08:00 PT)
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
