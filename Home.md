@@ -6,7 +6,7 @@ This wiki aims to provide new members at all stages useful resources and advice.
 
 One of the first things you should do is join the [SXS Slack](Slack), which will put you in touch with most of the researchers in SXS. You can also find the researchers in the [SXS Personnel Directory](Personnel).
 
-We have many weekly telecons, so it is useful to check out the [SXS Meetings](Meetings).
+We have many weekly telecons, so it is useful to check out the [SXS Meetings](Meetings) (in particular, check out the SXS Group Meeting on the [SXS Meetings](Meetings) page).
 
 * [SXS Slack](Slack)
 * [SXS Personnel Directory](Personnel)
