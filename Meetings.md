@@ -11,18 +11,22 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Mondays 13:00 ET (10:00 PT)
   - Cornell undergrad visualization team.
 
-* [SpEC Hydro:](https://meet.google.com/cao-aduv-pou) Mondays 14:00 ET (11:00 PT)
+* [SpEC Hydro:](https://meet.google.com/cao-aduv-pou)
+  Mondays 14:00 ET (11:00 PT)
   [(Wiki)](https://wiki.black-holes.org/hydro_meetings/home)
   - Discussion of matter simulations (e.g. BHNS, NSNS) using SpEC.
 
-* [SpEC Bugs:](https://meet.google.com/aqq-jxhw-wuq) Tuesdays 13:00 ET (10:00 PT)
+* [SpEC Bugs:](https://meet.google.com/aqq-jxhw-wuq) 
+  Tuesdays 13:00 ET (10:00 PT)
   [(Wiki)](https://wiki.black-holes.org/trac_ticket_meetings/home)
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
 
-* [SXS Executive Committee: ](https://meet.google.com/war-hokn-rhj) Tuesdays 14:30 ET (11:30 PT) 
+* [SXS Executive Committee: ](https://meet.google.com/war-hokn-rhj)
+  Tuesdays 14:30 ET (11:30 PT) 
   - For members of the exec committee.
 
-* [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) Wednesdays 11:00 ET (08:00 PT)
+* [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) 
+  Wednesdays 11:00 ET (08:00 PT)
   [(Wiki)](https://wiki.black-holes.org/vacuum_meetings/home)
   - Discussion of issues related to BBH simulations with SpEC.
 
@@ -30,7 +34,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Wednesdays 13:00 ET (10:00 PT)
   - Cornell undergrad visualization team.
 
-* [**SXS Group Meeting**](https://meet.google.com/xit-domr-aum)
+* [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
   Wednesdays 14:00 ET (11:00 PT) 
   [Wiki](https://wiki.black-holes.org/sxs_group_meetings/home)
   - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
