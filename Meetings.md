@@ -1,4 +1,4 @@
-Our meetings are done on google meet. To attend meetings, you need to be signed in to your black-holes.org google account. If you don't have a black-holes.org account, please email Larry or Mark.
+Our meetings are hosted on google meet. To attend meetings, you need to be signed in to your black-holes.org google account. If you don't have a black-holes.org account, please email Larry or Mark.
 
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
@@ -36,12 +36,12 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
   Wednesdays 14:00 ET (11:00 PT) 
-  [Wiki](https://wiki.black-holes.org/sxs_group_meetings/home)
+  [(Wiki)](https://wiki.black-holes.org/sxs_group_meetings/home)
   - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
 
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
   Wednesdays 11:00 ET (12:00 PT) 
-  [Wiki](https://github.com/sxs-collaboration/spectre-call-notes/issues)
+  [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
@@ -53,6 +53,4 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Discussions of building surrogate models for numerical relativity simulation output.
  
 
-  
-
-Note that some google meet links are used for more than one meeting.
+Note that some google meet links are used for more than one meeting. Also, the links are always open, so people are welcome to hop into a link to discuss things, at times when a meeting is not scheduled.
