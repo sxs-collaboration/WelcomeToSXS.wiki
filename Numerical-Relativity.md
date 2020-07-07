@@ -51,7 +51,7 @@ As you read, make sure you become familiar with the following terms: _excision_,
 
 The standard SpEC algorithm for general relativistic hydrodynamics is described in :
 1. [Original paper on hydrodynamics methods in SpEC](https://arxiv.org/abs/0809.0002)
-2. [More modern methods for fluid evolutions in SpEC](https://arxiv.org/abs/1212.4810)
+2. [More modern methods for fluid evolutions in SpEC (in Appendix)](https://arxiv.org/abs/1212.4810)
 
 Additionally, a number of physics modules have been added to SpEC over the year:
 1. [Neutrino cooling / leakage](https://arxiv.org/abs/1304.3384)
