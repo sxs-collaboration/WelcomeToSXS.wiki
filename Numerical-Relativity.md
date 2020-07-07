@@ -1,7 +1,62 @@
-Numerical relativity (NR) is the practice of solving the equations governing spacetime on the computer. 
+Numerical relativity (NR) is the practice of solving the equations governing spacetime on the computer. In order to effectively use NR, it is useful to have background knowledge in general relativity (GR), resources for which you can find [here](General-Relativity).
 
-In order to effectively use NR, it is useful to have background knowledge in general relativity (GR). Useful texts for GR include:
+### Getting started
 
+One of the best texts to start off with is [Baumgarte and Shapiro (B+S)](https://books.google.com/books/about/Numerical_Relativity.html?id=dxU1OEinvRUC), Chapter 2. The reason B+S is so good is that it really tries to summarize and explain numerical relativity while having lots of examples from papers written by people in the field. Ask people at your institution for a copy if you cannot buy one (there's also a set of [notes](https://arxiv.org/abs/gr-qc/0211028) by the authors on arXiv, but these suffer from not having a lot of the very useful illustrations). If no one has a copy, let Masha know and she can send you a pdf. 
 
+As you read, make sure you become familiar with the following concepts: _slicing_, _spatial metric_, _lapse_, _shift_, _extrinsic curvature_, _timelike unit normal_, _3+1 ADM equations_, _Hamiltonian constraint_, _momentum constraint_. 
 
-If you have a background in GR but are new to NR, 
+### Evolution equations
+
+While you may now be familiar with the 3+1 ADM equations, simulations in SpEC and SpECTRE are actually performed using the generalized harmonic formulation of GR. [This paper](https://arxiv.org/abs/gr-qc/0512093) by Lindblom et al. is a great resource, and includes precisely the evolution equations that are used in SpEC / SpECTRE. 
+
+As you read, make sure you become familiar with the following concepts: _constraints_, _constraint damping_, _well-posedness_, _strong-hyperbolicity_. 
+
+### Initial data
+
+Now let's say you want to construct some (binary) black hole initial data. **Chapters 3 and 12 of B+S are extremely useful for this**. Focus on the Extended Conformal Thin Sandwich formalism
+
+For more technical SpEC-specific initial data techniques, you can see
+
+1. [Excision boundary conditions for black hole initial data](https://arxiv.org/abs/gr-qc/0407078)
+2. [Binary-black-hole initial data with nearly-extremal spins](https://arxiv.org/abs/0805.4192)
+3. [Improvements to the construction of binary black hole initial data](https://arxiv.org/abs/1506.01689)
+4. [Constructing a boosted, spinning black hole in the damped harmonic gauge](https://arxiv.org/abs/1808.07490)
+
+### Horizons
+
+Now let's say you want to look at apparent or event horizons. **Chapter 7 of B+S is a great introduction**, and includes a lot of additional references. 
+
+For specific details (including implementations used in SpEC), you can see
+
+1. [Revisiting Event Horizon Finders](https://arxiv.org/abs/0809.2628)
+2. [A Parallel Adaptive Event Horizon Finder for Numerical Relativity](https://arxiv.org/abs/1606.00437)
+2. [Event and Apparent Horizon Finders for 3+1 Numerical Relativity](https://arxiv.org/abs/gr-qc/0512169)
+
+### Details of binary black hole simulations
+
+SpEC and SpECTRE use a lot of tools to merge binary black holes, including excision, and clever choices of coordinates and maps. As an introduction to excision, **see B+S Chapter 13**.
+
+For SpEC specific details, see
+
+1. [Solving Einstein's Equations With Dual Coordinate Frames](https://arxiv.org/abs/gr-qc/0607056)
+2. [Dynamical Excision Boundaries in Spectral Evolutions of Binary Black Hole Spacetimes](https://arxiv.org/abs/1211.6079)
+
+As you read, make sure you become familiar with the following terms: _excision_, _dual frames_, _inertial frame_, _control systems_
+
+### Surrogate models 
+
+Vijay please fill this in (just with papers to read)
+
+### Gravitational wave extraction
+
+Dante please fill this in 
+
+### Cauchy Characteristic Extraction
+
+Jordan please fill this in
+
+### Numerical methods
+
+Saul please fill this in
+
