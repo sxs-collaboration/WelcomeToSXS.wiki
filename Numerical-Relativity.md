@@ -44,10 +44,6 @@ For SpEC specific details, see
 
 As you read, make sure you become familiar with the following terms: _excision_, _dual frames_, _inertial frame_, _control systems_
 
-### Surrogate models 
-
-Vijay please fill this in (just with papers to read)
-
 ### Gravitational wave extraction
 
 Dante please fill this in 
