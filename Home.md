@@ -31,9 +31,10 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 
 * Please contact the [SXS obudsperson or student/postdoc advocate](Ombudsperson-and-student-postdoc-advocate) - everything is confidential and we will work with you to resolve the concern / improve SXS. 
 
-### I want career advice ...
+### I want advice ...
 
 * [SXS alumni](SXS-alumni)
+* [Womxn + POC in SXS](Womxn-POC-in-SXS)
 
 Please contribute to this wiki, or contact Maria (Masha) Okounkova with suggestions!
 
