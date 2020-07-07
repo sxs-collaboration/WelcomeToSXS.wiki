@@ -23,6 +23,8 @@ For more technical SpEC-specific initial data techniques, you can see
 3. [Improvements to the construction of binary black hole initial data](https://arxiv.org/abs/1506.01689)
 4. [Constructing a boosted, spinning black hole in the damped harmonic gauge](https://arxiv.org/abs/1808.07490)
 5. [Initial data for black hole-neutron star binaries](https://arxiv.org/abs/0804.3787)
+6. [Initial data for binary neutron star systems with spinning NSs](https://arxiv.org/abs/1508.06986)
+7. [Initial data for black hole-neutron star with spinning NSs](https://arxiv.org/abs/1607.07962)
 
 ### Horizons
 
@@ -44,6 +46,16 @@ For SpEC specific details, see
 2. [Dynamical Excision Boundaries in Spectral Evolutions of Binary Black Hole Spacetimes](https://arxiv.org/abs/1211.6079)
 
 As you read, make sure you become familiar with the following terms: _excision_, _dual frames_, _inertial frame_, _control systems_
+
+### Details of fluid simulations
+
+The standard SpEC algorithm for general relativistic hydrodynamics is described in :
+1. [Original paper on hydrodynamics methods in SpEC](https://arxiv.org/abs/0809.0002)
+2. [More modern methods for fluid evolutions in SpEC](https://arxiv.org/abs/1212.4810)
+Additionally, a number of physics modules have been added to SpEC over the year:
+3. [Neutrino cooling / leakage] (https://arxiv.org/abs/1304.3384)
+4. [Approximate neutrino transport] (https://arxiv.org/abs/1502.04146)
+5. [Magnetic fields] (https://arxiv.org/abs/1405.2144)
 
 ### Gravitational wave extraction
 
