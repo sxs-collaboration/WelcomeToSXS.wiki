@@ -22,6 +22,7 @@ For more technical SpEC-specific initial data techniques, you can see
 2. [Binary-black-hole initial data with nearly-extremal spins](https://arxiv.org/abs/0805.4192)
 3. [Improvements to the construction of binary black hole initial data](https://arxiv.org/abs/1506.01689)
 4. [Constructing a boosted, spinning black hole in the damped harmonic gauge](https://arxiv.org/abs/1808.07490)
+5. [Initial data for black hole-neutron star binaries](https://arxiv.org/abs/0804.3787)
 
 ### Horizons
 
