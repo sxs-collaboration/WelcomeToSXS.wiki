@@ -29,7 +29,7 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 
 ### I have a concern within SXS ...
 
-* Please contact the [SXS obudsperson or student/postdoc advocate](Ombudsperson-and-student-postdoc-advocate) - everything is confidential and we will work with you. 
+* Please contact the [SXS obudsperson or student/postdoc advocate](Ombudsperson-and-student-postdoc-advocate) - everything is confidential and we will work with you to resolve the concern / improve SXS. 
 
 ### I want career advice ...
 
