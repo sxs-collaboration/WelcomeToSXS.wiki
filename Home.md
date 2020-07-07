@@ -19,7 +19,6 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 
 * [General Relativity](General-Relativity)
 * [Numerical Relativity](Numerical-Relativity)
-* [Using github](Using-github)
 
 ### I want to use or help develop ...
 * [The SXS Catalog of binary waveforms](catalog)
