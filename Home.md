@@ -25,7 +25,8 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 * [SpEC](SpEC) for simulating spacetimes
 * [SpECTRE](SpECTRE) for simulating spacetimes
 * [scri](scri) for analyzing waveforms
-* [qnm](qnm)
+* [qnm](qnm) for computing quasi-normal modes
+* [Surrogate models](Surrogate models) to quickly produce gravitational waveforms
 
 ### I want to meet up with other SXS people ...
 
