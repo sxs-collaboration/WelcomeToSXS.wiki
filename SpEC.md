@@ -1,4 +1,4 @@
-The SpEC code repository is available on [github](https://github.com/sxs-collaboration/spec). Note that this is a _private_ repository, so you will need access to the [SXS collaboration github group](github). 
+The SpEC code repository is available on [github](https://github.com/sxs-collaboration/spec). Note that this is a _private_ repository, so you will need access to the [SXS collaboration github group](SXS-Github-Group). 
 
 * To get set up with running SpEC, follow [these instructions](https://github.com/sxs-collaboration/spec/wiki/New-to-SpEC).
 
