@@ -1,1 +1,1 @@
-Dante please fill this in with links to documentation, as I've done with [SpEC](SpEC)
+Fill this in with links to documentation / code, as was done with [SpEC](SpEC)
