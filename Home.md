@@ -10,9 +10,12 @@ Once you have your email, one of the first things you should do is join the [SXS
 
 We have many weekly telecons, so it is useful to check out the [SXS Meetings](Meetings) (if you are just starting out, the SXS Group Meeting is nice to attend).
 
+To use and contribute to SXS codes, you will need to join the [SXS Github](git) group. 
+
 * [SXS Slack](Slack)
 * [SXS Personnel Directory](Personnel)
 * [SXS Meetings](Meetings)
+* [SXS Github](git)
 * [Inclusion and diversity within SXS](Diversity-and-inclusion)
 
 ### I want to learn about ...
