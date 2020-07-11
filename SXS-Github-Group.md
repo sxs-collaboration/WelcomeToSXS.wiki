@@ -1,0 +1,1 @@
+In order to checkout and contribute to private code repositories, you will need to join the [SXS Github group](https://github.com/sxs-collaboration). Please [contact](Personnel) Nils Deppe or Larry Kidder to join. 
