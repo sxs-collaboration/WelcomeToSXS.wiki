@@ -39,7 +39,7 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 ### I want advice ...
 
 * [SXS alumni](SXS-alumni)
-* [Womxn + POC in SXS](Womxn-POC-in-SXS)
+* [Womxn and POC in SXS](Womxn-and-POC-in-SXS)
 
 Please contribute to this wiki, or contact Maria (Masha) Okounkova with suggestions!
 
