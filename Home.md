@@ -25,8 +25,8 @@ To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-G
 
 ### I want to use or help develop ...
 * [The SXS Catalog of binary waveforms](catalog)
-* [SpEC](SpEC) for simulating spacetimes
-* [SpECTRE](SpECTRE) for simulating spacetimes
+* [SpEC](SpEC) for simulating spacetimes (including merging BH and NS)
+* [SpECTRE](SpECTRE) for simulating spacetimes (presently in development!) 
 * [scri](scri) for analyzing waveforms
 * [qnm](qnm) for computing quasi-normal modes
 * [Surrogate models](Surrogate) to quickly produce gravitational waveforms
