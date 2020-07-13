@@ -6,7 +6,7 @@ This wiki aims to provide new members at all stages useful resources and advice.
 
 One of the very first things you should do is obtain a `black-holes.org` email account. You will need this to join [SXS meetings](Meetings) and use the [SXS Slack](Slack). Email [Larry Kidder](Personnel) in order to obtain one. 
 
-Once you have your email, one of the first things you should do is join the [SXS Slack](Slack), which will put you in touch with most of the researchers in SXS. You can also find the researchers in the [SXS Personnel Directory](Personnel).
+Once you have your email, you should join the [SXS Slack](Slack), which will put you in touch with most of the researchers in SXS. You can also find the researchers in the [SXS Personnel Directory](Personnel).
 
 We have many weekly telecons, so it is useful to check out the [SXS Meetings](Meetings) (if you are just starting out, the SXS Group Meeting is nice to attend).
 
