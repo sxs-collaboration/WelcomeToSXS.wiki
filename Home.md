@@ -22,6 +22,7 @@ To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-G
 
 * [General Relativity](General-Relativity)
 * [Numerical Relativity](Numerical-Relativity)
+* [LIGO and Waveforms](LIGO-and-Waveforms)
 
 ### I want to use or help develop ...
 * [The SXS Catalog of binary waveforms](catalog)
