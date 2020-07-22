@@ -12,4 +12,5 @@ The detection and analysis of gravitational waves hinges on accurate models for 
 
 ## Testing GR
 
-1. dCS waveform papers...
+1. Presently, LIGO performs some tests of GR with gravitational wave observations. The [GW150914 testing GR paper](https://arxiv.org/abs/1602.03841) and [GWTC-1 paper](https://arxiv.org/abs/1903.04467) are good references for these tests. 
+2. There is ongoing effort within SXS to generate NR merger waveforms in theories of gravity beyond general relativity, in order to perform model-dependent tests with LIGO observations. For more information on this, see [Okounkova et al](https://arxiv.org/abs/1911.02588), [Okounkova](https://arxiv.org/abs/2001.03571) and the references therein. 
