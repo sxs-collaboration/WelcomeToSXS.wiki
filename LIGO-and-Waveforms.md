@@ -10,6 +10,10 @@ The detection and analysis of gravitational waves hinges on accurate models for 
 2. The second half of Maggiore's book introduces signal processing. 
 3. The LVC [guide to data analysis](https://arxiv.org/abs/1908.11170) describes all aspects of the analysis of a transient signal, from detection to parameter estimation.
 
+## Waveform models
+
+Harald please fill this in
+
 ## Testing GR
 
 1. Presently, LIGO performs some tests of GR with gravitational wave observations. The [GW150914 testing GR paper](https://arxiv.org/abs/1602.03841) and [GWTC-1 paper](https://arxiv.org/abs/1903.04467) are good references for these tests. 
