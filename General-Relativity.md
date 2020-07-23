@@ -5,7 +5,7 @@ There are various textbooks / course notes for general relativity at various lev
 Note that people in your department may already have these books, so feel free to ask around! 
 
 0. [Black Holes and Time Warps](https://books.google.com/books/about/Black_Holes_and_Time_Warps.html?id=GzlrW6kytdoC) -- this is a non-technical introduction to the beauty of general relativity and black holes. If you are just getting started and want a non-mathematical but conceptually deep introduction, read this book :)
-1. [Hartle](https://books.google.com/books/about/Gravity.html?id=ZHgpAQAAMAAJ) -- this is perhaps the ``friendliest" introduction, and is great for an undergrad-level course
+1. [Hartle](https://books.google.com/books/about/Gravity.html?id=ZHgpAQAAMAAJ) -- this is perhaps the "friendliest" introduction, and is great for an undergrad-level course
 2. [Carroll](https://books.google.com/books/about/Spacetime_and_Geometry.html?id=1SKFQgAACAAJ) -- this is a great geometry-focused introduction to general relativity, for a beginning grad course. It's very nicely organized, and relatively short compared to other books. 
 3. [Tong](http://www.damtp.cam.ac.uk/user/tong/gr.html) -- this is a set of lecture notes (if you don't want to buy a book), that's very close to Carroll in scope / flavor. 
 3. [Misner, Thorne, and Wheeler (MTW)](https://books.google.com/books/about/Gravitation.html?id=w4Gigq3tY1kC) -- this is somewhere between Hartle and Carroll, but is very long. It's useful in the sense that you can use it as a resource for so many things. 
