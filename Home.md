@@ -38,7 +38,7 @@ To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-G
 
 ### I have a concern within SXS ...
 
-* Please contact the [SXS obudsperson or student/postdoc advocate](Ombudsperson-and-student-postdoc-advocate) - everything is confidential and we will work with you to resolve the concern / improve SXS. 
+* Please contact the [SXS ombudsperson or student/postdoc advocate](Ombudsperson-and-student-postdoc-advocate) - everything is confidential and we will work with you to resolve the concern / improve SXS. 
 
 ### I want advice ...
 
