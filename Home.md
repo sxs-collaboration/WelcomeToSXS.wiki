@@ -30,7 +30,7 @@ To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-G
 * [SpECTRE](SpECTRE) for simulating spacetimes (presently in development!) 
 * [scri](scri) for analyzing waveforms
 * [qnm](qnm) for computing quasi-normal modes
-* [Surrogate models](Surrogate) to quickly produce gravitational waveforms
+* [Surrogate models](Surrogate-models) to quickly produce gravitational waveforms
 
 ### I want to meet up with other SXS people ...
 
