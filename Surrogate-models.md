@@ -1,0 +1,2 @@
+Surrogate models accurately interpolate between NR simulations to make the evaluation fast. 
+You can find a brief introduction to surrogate modeling [here](https://vijayvarma392.github.io/SurrogateMovie/).
