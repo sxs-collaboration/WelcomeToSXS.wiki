@@ -5,3 +5,5 @@ The latest models can be obtained from [gwsurrogate](https://github.com/sxs-coll
 
 Want to visualize a precessing BBH system? You can do that in 5 seconds on your laptop now, thanks to the [Binary black hole explorer
 ](https://vijayvarma392.github.io/binaryBHexp/).
+
+People to get in touch with: Vijay Varma, Scott Field.
