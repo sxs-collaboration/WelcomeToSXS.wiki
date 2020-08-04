@@ -1,4 +1,4 @@
-The python code `qnm` is for computing Kerr quasinormal mode frequencies, separation constants, and spherical-spheroidal decomposition coefficients.  If you're interested in qnm calculations, feel free to contact [Leo](mailto:leo.stein@gmail.com).
+The python code `qnm` is for computing Kerr quasinormal mode frequencies, separation constants, and spherical-spheroidal decomposition coefficients.  If you're interested in qnm calculations, feel free to contact [Leo](slack://user?id=U7CUQP7N0&team=T217P26D9).
 
 Key links:
 - [qnm source repo](https://github.com/duetosymmetry/qnm)
