@@ -7,3 +7,5 @@ Want to visualize a precessing BBH system? You can do that in 5 seconds on your 
 ](https://vijayvarma392.github.io/binaryBHexp/).
 
 People to get in touch with: [Vijay Varma](https://vijayvarma.com), [Scott Field](http://www.math.umassd.edu/~sfield/).
+
+Discussion also takes place on Slack channel `#surrogate`.
