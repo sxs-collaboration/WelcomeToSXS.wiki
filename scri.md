@@ -1,4 +1,3 @@
-# scri
 `scri` is a Python/numba code for analyzing and manipulating waveforms (or any other time-dependent functions of spin-weighted spherical harmonics).
 
 The scri code repository is available on [github](https://github.com/moble/scri) in a public repository maintained by Mike Boyle (github username: [moble](https://github.com/moble)). This is an intended replacement for the deprecated [GWFrames](https://github.com/moble/GWFrames) code, and all extrapolation work should now be done with scri instead.
