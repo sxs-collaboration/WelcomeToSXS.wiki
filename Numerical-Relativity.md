@@ -72,5 +72,5 @@ Jordan please fill this in
 
 ### Numerical methods
 
-For an introduction to numerical methods in general, your best bet is of course [Numerical Recipes](numerical.recipes)
+For an introduction to numerical methods in general, your best bet is of course [Numerical Recipes](https://numerical.recipes)
 
