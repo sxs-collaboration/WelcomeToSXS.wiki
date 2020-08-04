@@ -11,4 +11,4 @@ The scri code repository is available on [github](https://github.com/moble/scri)
   * M. Boyle, _et al._, "Gravitational-wave modes from precessing black-hole binaries", arXiv:1409.4431 (2014) [[link](https://arxiv.org/abs/1409.4431)].
   * M. Boyle, "Angular velocity of gravitational radiation from precessing binaries and the corotating frame", _Phys. Rev. D_ **87**, 104006 (2013) [[link](https://arxiv.org/abs/1302.2919)].
 
-* Any questions can be directed to Mike Boyle or Dante Iozzo. You can also direct questions to `@Dante` on the [SXS Slack](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Slack).
+* Any questions can be directed to Mike Boyle or Dante Iozzo. You can also direct questions to `@Dante` on the [SXS Slack](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Slack), or discuss in the `#asymptotia` channel.
