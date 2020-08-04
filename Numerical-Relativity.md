@@ -72,5 +72,10 @@ Jordan please fill this in
 
 ### Numerical methods
 
-For an introduction to numerical methods in general, your best bet is of course [Numerical Recipes](https://numerical.recipes)
+For an introduction to numerical methods in general, your best bet is of course [Numerical Recipes](https://www.amazon.com/Numerical-Recipes-3rd-Scientific-Computing/dp/0521880688/ref=sr_1_1?dchild=1&keywords=numerical+recipes&qid=1596575828&sr=8-1). Everything from doing an integral numerically to an introduction to spectral methods is described there. But you'll need something else when you get to pde's.
+
+Books specifically geared toward the methods we use in SpEC or SpECTRE include the following:
+1) Rezzolla and Zanotti Relatvistic Hydodynamics, which has a thorough discussion of virtually everything. Many libraries have the ebook version.
+2) Hesthaven, Gottlieb and Gottlieb, Spectral Methods for Time-Dependent Problems. A basic introduction with some mathematical background.
+3) Hesthaven, Numerical Methods for Conservation Laws. A pretty thorough survey of all the current finite-difference, DG, and spectral methods currently in use.
 
