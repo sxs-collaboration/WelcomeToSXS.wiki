@@ -4,6 +4,11 @@ Our meetings are hosted on google meet. To attend meetings, you need to be signe
 
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
+* [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
+  Wednesdays 14:00 ET (11:00 PT) 
+  [(Wiki)](https://wiki.black-holes.org/sxs_group_meetings/home)
+  - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
+
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
   Mondays 11:00 ET (08:00 PT)
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
@@ -35,11 +40,6 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
   Wednesdays 13:00 ET (10:00 PT)
   - Cornell undergrad visualization team.
-
-* [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
-  Wednesdays 14:00 ET (11:00 PT) 
-  [(Wiki)](https://wiki.black-holes.org/sxs_group_meetings/home)
-  - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
 
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
   Wednesdays 15:00 ET (12:00 PT) 
