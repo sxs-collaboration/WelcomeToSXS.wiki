@@ -11,5 +11,5 @@ If you have / are working on a PhD, please consider putting your PhD institution
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE | 
 | [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | BBHs in beyond-GR theories | 
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U of MS | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
-| Marlo Morales |  | Undergraduate Student | CSUF |  | Marlo Morales | moralesmarlo@csu.fullerton.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity | 
+| Marlo Morales |  | Undergraduate Student | CSUF |  | Marlo Morales | moralesmarlo@csu.fullerton.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity/Spectre | 
 
