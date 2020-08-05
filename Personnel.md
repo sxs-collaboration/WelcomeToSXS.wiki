@@ -1,6 +1,6 @@
 Please add yourself to the personnel directory below (in alphabetical order by last name)! (The github wiki table mark-up is _not great_, but this is what we have for now). 
 
-If you have a PhD, please consider putting your PhD institution so that students with questions about the program can reach out to you. 
+If you have / are working on a PhD, please consider putting your PhD institution so that students with questions about the program can reach out to you. 
 
 | Name  | Pronouns | Position | Institution | PhD Institution | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
