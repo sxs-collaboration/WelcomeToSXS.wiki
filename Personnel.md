@@ -4,6 +4,7 @@ If you have a PhD, please consider putting your PhD institution so that students
 
 | Name  | Pronouns | Position | Institution | PhD Institution | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [Nils Fischer](https://nilsleiffischer.de) | he/him | PhD student | AEI Potsdam | | nfischer | nils.fischer@aei.mpg.de | [nilsleiffischer](https://github.com/nilsleiffischer) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Dante Iozzo | he/him | Grad Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
 | Larry Kidder | | | Cornell |  | Kidder | kidder@astro.cornell.edu  |  |  | 
