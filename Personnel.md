@@ -5,6 +5,7 @@ If you have / are working on a PhD, please consider putting your PhD institution
 | Name  | Pronouns | Position | Institution | PhD Institution | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Luisa Buchman | she/her | Aff. Asst. Prof. | UW Bothell | UW (Seattle) with Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
+| Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | [Nils Fischer](https://nilsleiffischer.de) | he/him | PhD student | AEI Potsdam | | nfischer | nils.fischer@aei.mpg.de | [nilsleiffischer](https://github.com/nilsleiffischer) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Dante Iozzo | he/him | Grad Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
