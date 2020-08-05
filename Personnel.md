@@ -7,6 +7,7 @@ If you have a PhD, please consider putting your PhD institution so that students
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Dante Iozzo | he/him | Grad Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
 | Larry Kidder | | | Cornell |  | Kidder | kidder@astro.cornell.edu  |  |  | 
+| [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE | 
 | [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | BBHs in beyond-GR theories | 
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U of MS | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 
