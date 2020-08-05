@@ -45,5 +45,5 @@ To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-G
 * [SXS alumni](SXS-alumni)
 * [Womxn and POC in SXS](Womxn-and-POC-in-SXS)
 
-Please contribute to this wiki, or contact Maria (Masha) Okounkova with suggestions!
+Please contribute to this wiki, or contact Maria (Masha) Okounkova with suggestions! Note that we do have an [older SXS wiki](https://wiki.black-holes.org/home) which may have some additional information from past years -- feel free to move any relevant info you find to this wiki! 
 
