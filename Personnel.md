@@ -8,6 +8,7 @@ If you have / are working on a PhD, please consider putting your PhD institution
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | [Nils Fischer](https://nilsleiffischer.de) | he/him | PhD student | AEI Potsdam | | nfischer | nils.fischer@aei.mpg.de | [nilsleiffischer](https://github.com/nilsleiffischer) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
+| Roland Haas | he/him | research staff | UIUC | | rhaas | rhaas@illinois.edu | [rhaas80](https://github.com/rhaas80) | NS simulations |
 | Dante Iozzo | he/him | Grad Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
 | Larry Kidder | | | Cornell |  | Kidder | kidder@astro.cornell.edu  |  |  | 
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE | 
