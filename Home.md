@@ -17,6 +17,7 @@ To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-G
 * [SXS Meetings](Meetings)
 * [SXS Github](SXS-Github-Group)
 * [Inclusion and diversity within SXS](Diversity-and-inclusion)
+* [Acronyms and Abbreviations](Acronyms-and-Abbreviations)
 
 ### I want to learn about ...
 
