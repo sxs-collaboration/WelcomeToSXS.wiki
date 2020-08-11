@@ -17,6 +17,7 @@
 | MHD | Magnetohydrodynamics |
 | NR | Numerical relativity or the book Numerical Recipes |
 | NSNS | Binary neutron star |
+| PBandJ | Perform Branching after Junk - Instead of doing evolutions at multiple resolutions starting from the same initial data, evolve a single resolution until junk radiation is gone, and start other resolutions from that point. |
 | PE | Parameter estimation |
 | QNM | Quasinormal mode|
 | SHK | Superposed harmonic Kerr - a type of initial data used by SpEC |
