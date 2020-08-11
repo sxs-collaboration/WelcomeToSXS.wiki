@@ -1,0 +1,21 @@
+| Acronym/Abbreviation | Term |
+| -------------------- | ---- |
+| AMR | Adaptive mesh refinement |
+| BBH | Binary black hole |
+| BHNS | Binary black hole neutron star |
+| BNS | Binary neutron star |
+| GH | Generalized harmonic - Evolution system used by SpEC and SpECTRE to solve the Einstein equations |
+| GRMHD | General Relativistic Magnetohydrodynamics |
+| GW | Gravitational wave |
+| hp-adaptivity | another name for adaptive mesh refinement. `h` stands for mesh size while `p` for the order of the scheme |
+| HPC | High performance computing |
+| ID | Initial data |
+| MHD | Magnetohydrodynamics |
+| NSNS | Binary neutron star |
+| PE | Parameter estimation |
+| SHK | Superposed harmonic Kerr - a type of initial data used by SpEC |
+| SKS | Superposed Kerr-Schild - a type of initial data used by SpEC |
+| SpEC | Spectral Einstein Code |
+| SpECTRE | It's just a name with capitalization designed to make you suffer :) |
+| SXS | Simulating extreme spacetimes |
+| XCTS | Extended conformal thin-sandwich - The elliptic equations solved to generate initial data |
