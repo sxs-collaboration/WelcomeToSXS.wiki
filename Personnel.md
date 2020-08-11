@@ -2,7 +2,13 @@ Please add yourself to the personnel directory below (in alphabetical order by l
 
 If you have / are working on a PhD, please consider putting your PhD institution so that students with questions about the program can reach out to you.
 
-Please write out the name of the institution. People coming from different backgrounds don't necessarily know the abbreviations for all university and we want to be inclusive!
+Institution key:
+| Short form | Name |
+| ---------- | ---- |
+| AEI Potsdam | Albert Einstein Institute - Potsdam |
+| CSUF | California State University at Fullerton |
+| SSU | Sonoma State University |
+| UIUC | University of Illinois Urbana-Champaign |
 
 | Name  | Pronouns | Position | Institution | PhD Institution | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
