@@ -13,6 +13,7 @@
 | HPC | High performance computing |
 | ID | Initial data |
 | MHD | Magnetohydrodynamics |
+| NR | Numerical relativity or the book Numerical Recipes |
 | NSNS | Binary neutron star |
 | PE | Parameter estimation |
 | SHK | Superposed harmonic Kerr - a type of initial data used by SpEC |
