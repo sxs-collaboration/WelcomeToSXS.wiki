@@ -1,5 +1,6 @@
 | Acronym/Abbreviation | Term |
 | -------------------- | ---- |
+| AH | Apparent horizon |
 | AMR | Adaptive mesh refinement |
 | BBH | Binary black hole |
 | BHNS | Binary black hole neutron star |
