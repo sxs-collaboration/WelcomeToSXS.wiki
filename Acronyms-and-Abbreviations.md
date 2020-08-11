@@ -1,4 +1,4 @@
-Here's a list of common acronyms you'll see in SXS! There are references and explanations for most of these terms on the [Numerical Relativity](Numerical-Relativity) and [General Relativity](General-Relativity) pages. 
+Here's a list of common acronyms you'll see in SXS! There are references for most of these terms on the [Numerical Relativity](Numerical-Relativity) and [General Relativity](General-Relativity) pages. 
 
 | Acronym/Abbreviation | Term |
 | -------------------- | ---- |
