@@ -12,7 +12,22 @@ The detection and analysis of gravitational waves hinges on accurate models for 
 
 ## Waveform models
 
-Harald please fill this in
+GW data-analysis is built on waveform models, i.e. functions that can be called with concrete values of parameters for the compact object binaries (masses, spins, possibly others), and that returns a waveform within a fraction of a second.  For GW data-analysis, both the speed (fraction of a second), and the ability to pick any parameters is important.  There are three major families of waveform models, and here is one reference each for the state of the art as of August, 2020:
+1. BBH-EOB models [SEOBNRv4PHM](https://arxiv.org/abs/2004.09442)
+2. BBH-Phenomenological models [PhenomXPHM](https://arxiv.org/abs/2004.06503)
+3. BBH-Surrogate models [NRsurr7dq4](https://arxiv.org/abs/1905.09300)
+
+In addition, there are matter corrections, 
+
+4. BNS-Tidal corrections to waveform models, [TidalV2](https://arxiv.org/abs/1905.06011)
+
+And eccentric BBH waveform models are begin to appear,
+
+5. toward eccentric waveform models, [Buades+](https://arxiv.org/abs/1909.11011)
+
+
+
+
 
 ## Testing GR
 
