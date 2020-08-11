@@ -18,6 +18,7 @@
 | NR | Numerical relativity or the book Numerical Recipes |
 | NSNS | Binary neutron star |
 | PE | Parameter estimation |
+| QNM | Quasinormal mode|
 | SHK | Superposed harmonic Kerr - a type of initial data used by SpEC |
 | SKS | Superposed Kerr-Schild - a type of initial data used by SpEC |
 | SpEC | Spectral Einstein Code |
