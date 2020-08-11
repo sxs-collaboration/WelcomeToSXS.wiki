@@ -5,6 +5,7 @@
 | BBH | Binary black hole |
 | BHNS | Binary black hole neutron star |
 | BNS | Binary neutron star |
+| DH | Damped harmonic - the damped harmonic or damped wave gauge condition |
 | GH | Generalized harmonic - Evolution system used by SpEC and SpECTRE to solve the Einstein equations |
 | GRMHD | General Relativistic Magnetohydrodynamics |
 | GW | Gravitational wave |
