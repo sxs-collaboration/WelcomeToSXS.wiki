@@ -11,7 +11,7 @@ Institution key:
 | UIUC | University of Illinois Urbana-Champaign |
 | UW Bothwell | University of Washington - Bothwell |
 
-| Name  | Pronouns | Position | Institution | PhD Institution and advisor | Slack username | Email | Github username | Areas of interest |
+| Name  | Pronouns | Position | Institution | PhD Institution / advisor | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Luisa Buchman | she/her | Aff. Asst. Prof. | UW Bothell | UW (Seattle) with Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
