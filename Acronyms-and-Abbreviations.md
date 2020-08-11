@@ -6,6 +6,7 @@
 | BHNS | Binary black hole neutron star |
 | BNS | Binary neutron star |
 | CCE | Cauchy Characteristic Extraction |
+| CCM | Cauchy Characteristic Matching | 
 | DH | Damped harmonic - the damped harmonic or damped wave gauge condition |
 | GH | Generalized harmonic - Evolution system used by SpEC and SpECTRE to solve the Einstein equations |
 | GRMHD | General Relativistic Magnetohydrodynamics |
