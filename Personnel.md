@@ -28,4 +28,5 @@ Institution key:
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
 | Marlo Morales |  | Undergraduate Student | CSUF |  | Marlo Morales | moralesmarlo@csu.fullerton.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity/Spectre | 
+| Katerina Chatziioannou | she/her | Asst. Prof. | Caltech | Montana State | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis | 
 
