@@ -9,6 +9,7 @@ Institution key:
 | CSUF | California State University at Fullerton |
 | SSU | Sonoma State University |
 | UIUC | University of Illinois Urbana-Champaign |
+| UW Bothwell | University of Washington - Bothwell |
 
 | Name  | Pronouns | Position | Institution | PhD Institution | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
