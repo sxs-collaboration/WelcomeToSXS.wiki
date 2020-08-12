@@ -24,7 +24,7 @@ Institution key:
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE |
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods 
-| [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | BBHs in beyond-GR theories | 
+| [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
 | Harald Pfeiffer | he/him | Prof | AEI | Cornell w/ Saul | harald? | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
 | Hannes Rüter | he/him | postdoc | AEI | Friedrich Schiller University Jena | Hannes Rüter | hannes.rueter@aei.mpg.de | hrueter | Numerical Relativity, Initial Data
