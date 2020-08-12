@@ -6,8 +6,10 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | AH | Apparent horizon |
 | AMR | Adaptive mesh refinement |
 | BBH | Binary black hole |
+| BC | Boundary condition |
 | BHNS | Binary black hole neutron star |
 | BNS | Binary neutron star |
+| CBC | Compact binary coalescence |
 | CCE | Cauchy Characteristic Extraction |
 | CCM | Cauchy Characteristic Matching |
 | CG | Continuous Galerkin |
