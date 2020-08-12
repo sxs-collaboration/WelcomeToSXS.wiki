@@ -9,8 +9,12 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | BHNS | Binary black hole neutron star |
 | BNS | Binary neutron star |
 | CCE | Cauchy Characteristic Extraction |
-| CCM | Cauchy Characteristic Matching | 
+| CCM | Cauchy Characteristic Matching |
+| CG | Continuous Galerkin |
+| DG | Discontinuous Galerkin |
 | DH | Damped harmonic - the damped harmonic or damped wave gauge condition |
+| FD | Finite difference |
+| FV | Finite volume |
 | GH | Generalized harmonic - Evolution system used by SpEC and SpECTRE to solve the Einstein equations |
 | GRMHD | General Relativistic Magnetohydrodynamics |
 | GW | Gravitational wave |
