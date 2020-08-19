@@ -1,6 +1,6 @@
 SXS has time on a number of computing clusters and supercomputers that you can use. While each machine has a unique system, the easiest thing to do is to get started with **wheeler**, a cluster at Caltech.
 
-In order to get an account, email [Mark Scheel](Personnel) your RSA _public_ key (see instructions on how to do this [here](https://github.com/sxs-collaboration/spec/wiki/Configure-your-secure-shell#create-your-keypair)) and a preferred username 
+In order to get an account, email [Mark Scheel](Personnel) your RSA _public_ key (see instructions on how to do this [here](https://github.com/sxs-collaboration/spec/wiki/Configure-your-secure-shell#create-your-keypair)) and a preferred username. 
 
 Once you have an account, you can ssh into `wheeler.caltech.edu` from the terminal using 
 
