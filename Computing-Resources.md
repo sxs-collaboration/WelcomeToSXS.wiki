@@ -11,7 +11,7 @@ substituting in your username (note that you can also add wheeler to your `.ssh/
 There are detailed instructions about wheeler on [this wiki](https://wiki.black-holes.org/howto/wheeler/general_info?s[]=wheeler) (you will need to a member of the [SXS Github](SXS-Github-Group) to gain access). 
 
 A few general rules for using wheeler include:
-* Do not use the head node (the node that you login to for intense computations)
+* Do not use the head node (the node that you login to) for intense computations - we all share the head node! Either submit a job, or start an interactive job ([see here](https://wiki.black-holes.org/howto/wheeler/general_info?s[]=wheeler))
 * Use the debug nodes for debugging
 * add more advice here
 
