@@ -13,5 +13,5 @@ There are detailed instructions about wheeler on [this wiki](https://wiki.black-
 A few general rules for using wheeler include:
 * Do not use the head node (the node that you login to) for intense computations - we all share the head node! Either submit a job, or start an interactive job ([see here](https://wiki.black-holes.org/howto/wheeler/general_info?s[]=wheeler))
 * Use the debug nodes for debugging
-* add more advice here
+* Something about not submitting 2 hour jobs and thus grabbing the head nodes
 
