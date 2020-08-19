@@ -10,8 +10,9 @@ substituting in your username (note that you can also add wheeler to your `.ssh/
 
 There are detailed instructions about wheeler on [this wiki](https://wiki.black-holes.org/howto/wheeler/general_info?s[]=wheeler) (you will need to a member of the [SXS Github](SXS-Github-Group) to gain access). 
 
-A few general rules for using wheeler include:
-* Do not use the head node (the node that you login to) for intense computations - we all share the head node! Either submit a job, or start an interactive job ([see here](https://wiki.black-holes.org/howto/wheeler/general_info?s[]=wheeler))
-* Use the debug nodes for debugging
-* Something about not submitting 2 hour jobs and thus grabbing the head nodes
+Etiquette for working on wheeler:
+* Wheeler consists of many *nodes* (think of a node as a separate computer; nodes are linked together). One node (the one you login to) is the *head node* and should be used only for compiling, launching jobs, and running small non-intense tests.  We all share the head node so one person can slow it down for everyone.
+* Most nodes are *compute nodes*: this is where most computation is done.  When you submit a job or start an interactive job ([see here](https://wiki.black-holes.org/howto/wheeler/general_info?s[]=wheeler)) you get one or more compute nodes all to yourself for the amount of time you specify in your job submission.
+* There are a few *debug nodes*: compute nodes with a 2-hour time limit. These should be used for small parallel debugging/test jobs. The idea of the small time limit is so that the compute nodes will become available rather soon even if they are in use.
+* Each user has access to two filesystems: /home (where you are when you log in), and /panfs/ds08/sxs/<username>. /home is rather small, so use it for compiling and other tasks without large data sets. Please run parallel jobs in your /panfs filesystem.
 
