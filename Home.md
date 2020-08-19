@@ -12,11 +12,14 @@ We have many weekly telecons, so it is useful to check out the [SXS Meetings](Me
 
 To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-Github-Group) group. 
 
+If you would like to use SXS computing resources such as wheeler, see [the computing resources page](Computing-Resources). 
+
 * [SXS Slack](Slack)
 * [SXS Personnel Directory](Personnel)
 * [SXS Meetings](Meetings)
 * [SXS Github](SXS-Github-Group)
-* [Inclusion and diversity within SXS](Diversity-and-inclusion)
+* [SXS Computing Resources](Computing-Resources)
+* [Inclusion and Diversity within SXS](Diversity-and-inclusion)
 * [Acronyms and Abbreviations](Acronyms-and-Abbreviations)
 
 ### I want to learn about ...
