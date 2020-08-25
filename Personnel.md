@@ -26,6 +26,7 @@ Institution key:
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods 
 | [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
+| Serguei Ossokine | he/him | Scientific programmer | AEI | CITA w/ Harald |Sergei| serguei.ossokine@aei.mpg.de | SergeiOssokine| Num Rel, LIGO wf + PE
 | Harald Pfeiffer | he/him | Prof | AEI | Cornell w/ Saul | harald? | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
 | Hannes Rüter | he/him | postdoc | AEI | Friedrich Schiller University Jena | Hannes Rüter | hannes.rueter@aei.mpg.de | hrueter | Numerical Relativity, Initial Data
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
