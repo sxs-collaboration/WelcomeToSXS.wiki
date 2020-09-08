@@ -29,7 +29,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
 
 * [SXS Executive Committee: ](https://meet.google.com/war-hokn-rhj)
-  Tuesdays 14:30 ET (11:30 PT) 
+  Tuesdays 14:00 ET (11:00 PT) 
   - For members of the exec committee.
 
 * [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) 
