@@ -14,24 +14,24 @@ Institution key:
 | Name  | Pronouns | Position | Institution | PhD Institution / advisor | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Luisa Buchman | she/her | Aff. Asst. Prof. | UW Bothell | UW (Seattle) with Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
-| Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
+| Katerina Chatziioannou | she/her | Asst. Prof. | Caltech | Montana State | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis | 
 | Nils Deppe | he/him | postdoc | Caltech | Cornell | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods |
+| Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | [Nils Fischer](https://nilsleiffischer.de) | he/him | PhD student | AEI Potsdam | | nfischer | nils.fischer@aei.mpg.de | [nilsleiffischer](https://github.com/nilsleiffischer) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Roland Haas | he/him | research staff | UIUC | | rhaas | rhaas@illinois.edu | [rhaas80](https://github.com/rhaas80) | NS simulations |
 | Dante Iozzo | he/him | Graduate Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
-| Larry Kidder | | | Cornell |  | Kidder | kidder@astro.cornell.edu  |  |  | 
+| Larry Kidder | he/him | Senior Research Associate | Cornell | Washington University, St. Louis (Cliff Will) | kidder | kidder@astro.cornell.edu  | [kidder](https://github.com/kidder) | Numerical relativity, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE |
+| Marlo Morales |  | Undergraduate Student | CSUF |  | Marlo Morales | moralesmarlo@csu.fullerton.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity/Spectre |
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods 
 | [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
 | Serguei Ossokine | he/him | Scientific programmer | AEI | CITA w/ Harald |Sergei| serguei.ossokine@aei.mpg.de | SergeiOssokine| Num Rel, LIGO wf + PE
 | Harald Pfeiffer | he/him | Prof | AEI | Cornell w/ Saul | harald? | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
 | Hannes Rüter | he/him | postdoc | AEI | Friedrich Schiller University Jena | Hannes Rüter | hannes.rueter@aei.mpg.de | hrueter | Numerical Relativity, Initial Data
-| [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
-| Marlo Morales |  | Undergraduate Student | CSUF |  | Marlo Morales | moralesmarlo@csu.fullerton.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity/Spectre |
+| [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 |Saul Teukolsky | he/him | Prof | Cornell & Caltech | |teukolsky | saul@astro.cornell.edu | teukolsky | | 
-| Katerina Chatziioannou | she/her | Asst. Prof. | Caltech | Montana State | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis | 
 
