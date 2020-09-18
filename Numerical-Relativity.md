@@ -66,9 +66,9 @@ More details about the extrapolation procedure in particular can be found in [Ex
 
 For a thorough review of wave extraction in general there is a fantastic review paper, [Extraction of gravitational waves in numerical relativity](https://arxiv.org/abs/1606.02532). Sections 3.3 and 4 are of particular relevance for how our extraction-extrapolation procedure works.
 
-### Cauchy Characteristic Extraction
+### Cauchy Characteristic Extraction (CCE)
 
-Jordan please fill this in
+SpEC and SpECTRE both now have (early) working versions of a more robust extraction method known as CCE. CCE performs a secondary nonlinear field simulation in the space between the wave extraction surface and asymptotic null infinity. For a tutorial on how to use SpECTRE CCE (this is the recommended route, as it is faster and provides more output quantities) and reading material for details, see the page [CCE tutorial](CCETutorial).
 
 ### Numerical methods
 
