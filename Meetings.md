@@ -5,7 +5,7 @@ Our meetings are hosted on google meet. To attend meetings, you need to be signe
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
-  Wednesdays 14:00 ET (11:00 PT) 
+  Mondays 14:00 ET (11:00 PT) 
   [(Wiki)](https://wiki.black-holes.org/sxs_group_meetings/home)
   - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
 
