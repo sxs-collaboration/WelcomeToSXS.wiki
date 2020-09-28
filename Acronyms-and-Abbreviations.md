@@ -3,6 +3,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | Acronym/Abbreviation | Term |
 | -------------------- | ---- |
 | ADER | Arbitrary high-order using DERivatives - a time stepping scheme that generates high-order by building up a polynomial in time without boundary terms, then performing a correction using boundary terms |
+| ADM | Arnowitt-Deser-Misner, typically refers to the formulation of Einstein's equations |
 | AH | Apparent horizon |
 | AMR | Adaptive mesh refinement |
 | BBH | Binary black hole |
