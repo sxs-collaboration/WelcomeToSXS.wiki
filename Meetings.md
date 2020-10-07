@@ -50,7 +50,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Fridays 13:00 ET (10:00 PT) 
   - Cornell undergrad visualization team.
 
-* [Surrogate Models:](https://meet.google.com/wtn-dgni-sbu)
+* [Surrogate Models:](https://cornell.zoom.us/j/99927521862?pwd=cFVWcHlLY3ZvMjJQUXV0SlRuTEhKUT09)
   Fridays 14:00 ET (11:00 PT) 
   - Discussions of building surrogate models for numerical relativity simulation output.
  
