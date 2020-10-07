@@ -2,6 +2,8 @@ Our meetings are hosted on google meet. To attend meetings, you need to be signe
 
 **Feel free to attend any meeting!** If you are new, you should attend the SXS Group Meeting to learn about projects that are going on and to meet people. A lot of the other meetings are technical in nature, involving code development and usage questions. If you have questions about a particular code, are using a particular code, or have results you want to talk about, the corresponding meetings can be very helpful. (Remember that you can always ask questions on [Slack](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Slack)).
 
+**Note: currently the meetings listed here are not linked to the SXS calendar**. Therefore if a meeting is moved or canceled, changes will not be reflected here.  For an auto-generated list of meetings see [our old wiki](https://wiki.black-holes.org/home).
+
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
