@@ -15,11 +15,11 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Mondays 13:00 ET (10:00 PT)
+  Mondays 16:00 ET (13:00 PT)
   - Cornell undergrad visualization team.
 
 * [SpEC Hydro:](https://meet.google.com/cao-aduv-pou)
-  Mondays 14:00 ET (11:00 PT)
+  Mondays 13:00 ET (10:00 PT)
   [(Wiki)](https://wiki.black-holes.org/hydro_meetings/home)
   - Discussion of matter simulations (e.g. BHNS, NSNS) using SpEC.
 
@@ -37,17 +37,13 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   [(Wiki)](https://wiki.black-holes.org/vacuum_meetings/home)
   - Discussion of issues related to BBH simulations with SpEC.
 
-* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Wednesdays 13:00 ET (10:00 PT)
-  - Cornell undergrad visualization team.
-
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
   Wednesdays 15:00 ET (12:00 PT) 
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Fridays 13:00 ET (10:00 PT) 
+  Thursdays 16:45 ET (13:45 PT) 
   - Cornell undergrad visualization team.
 
 * [Surrogate Models:](https://cornell.zoom.us/j/99927521862?pwd=cFVWcHlLY3ZvMjJQUXV0SlRuTEhKUT09)
