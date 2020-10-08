@@ -26,11 +26,14 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | hp-adaptivity | another name for adaptive mesh refinement. `h` stands for mesh size while `p` for the order of the scheme |
 | HPC | High performance computing |
 | ID | Initial data |
+| MC | Monte Carlo |
+| MCMC | Markov chain Monte Carlo |
 | MHD | Magnetohydrodynamics |
 | NR | Numerical relativity or the book Numerical Recipes |
 | NSNS | Binary neutron star |
 | PBandJ | Perform Branching after Junk - Instead of doing evolutions at multiple resolutions starting from the same initial data, evolve a single resolution until junk radiation is gone, and start other resolutions from that point. |
 | PE | Parameter estimation |
+| PIC | Particle in cell |
 | QNM | Quasinormal mode|
 | SHK | Superposed harmonic Kerr - a type of initial data used by SpEC |
 | SKS | Superposed Kerr-Schild - a type of initial data used by SpEC |
