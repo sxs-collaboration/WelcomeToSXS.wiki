@@ -10,4 +10,4 @@ The SpEC code repository is available on [github](https://github.com/sxs-collabo
 
 * There is also a SpEC [Doxygen](http://sxs-test.black-holes.org/doxygen/), which is useful for searching through code and reading documentation. (You will need [SXS github](SXS-Github-Group) permission to view).
 
-You can always as questions about SpEC on the `#spec` channel on the [SXS Slack](Slack)! 
+You can always ask questions about SpEC on the `#spec` channel on the [SXS Slack](Slack)! 
