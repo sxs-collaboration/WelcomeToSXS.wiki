@@ -10,9 +10,11 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | BC | Boundary condition |
 | BHNS | Binary black hole neutron star |
 | BNS | Binary neutron star |
+| BSSNOK | The Baumgarte-Shapiro-Shibata-Nakamura-Oohara-Kojima evolution system |
 | CBC | Compact binary coalescence |
 | CCE | Cauchy Characteristic Extraction |
 | CCM | Cauchy Characteristic Matching |
+| CCZ4 | Conformally and covariant Z4 formulation (evolution system) |
 | CG | Continuous Galerkin |
 | DG | Discontinuous Galerkin |
 | DH | Damped harmonic - the damped harmonic or damped wave gauge condition |
@@ -26,6 +28,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | hp-adaptivity | another name for adaptive mesh refinement. `h` stands for mesh size while `p` for the order of the scheme |
 | HPC | High performance computing |
 | ID | Initial data |
+| KST | The Kidder-Scheel-Teukolsky evolution system |
 | MC | Monte Carlo |
 | MCMC | Markov chain Monte Carlo |
 | MHD | Magnetohydrodynamics |
