@@ -2,7 +2,7 @@ There are several conferences throughout the year that a subset of SXS people us
 
 * The most popular one about is the **APS April Meeting** (in fact there usually ends up being a session entirely full of SXS people). The meeting is held yearly, usually in April, and the location of the meeting changes every year, with the [2020 meeting](https://aps-april.onlineeventpro.freeman.com/) having been held fully online due to Covid-19. The meetings are usually [announced](https://www.aps.org/meetings/) in the fall with a call for abstracts. To apply and attend you need to be an [APS member](https://www.aps.org/membership/). For travel funding assistance for students, [APS DGRAV](https://www.aps.org/units/dgrav/) and [APS DAP](https://www.aps.org/units/dap/) have student travel grants you can apply for. 
 
-[APS 2021 Abstracts]
+We especially encourage students and postdoc as to submit abstracts to speak at the April APS Meeting. To help us coordinate talks, if you plan to submit an abstract, please [add your draft title here](APS2021Talks).
 
 * Other popular conferences are the _regional_ APS DGRAV [conferences](https://dgrav.org/regional-gravity-meetings/), including the Jim Einsenberg Pacific Coast Gravity Meeting (PCGM, west coast), the Eastern Gravity Meeting (EGM, east coast), the Midwest Relativity Meeting (MRM, midwest), and  the Gulf Coast Gravity Meeting (GCGM, gulf coast). Not all of these meetings are held every year, so keep an eye on the [DGRAV](https://dgrav.org/regional-gravity-meetings/) meeting site to see if there's one in your region. 
 
