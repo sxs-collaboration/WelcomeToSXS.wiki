@@ -4,3 +4,4 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Geoffrey Lovelace (Fullerton): Progress toward evolving merging black holes with SpECTRE
 * Keefe Mitman (CalTech): Gravitational Memory in Numerical Relativity: Computing Memory Effects and Correcting Existing Waveforms
+* Francois Foucart (UNH) : Mass Ejecta from Neutron Star Mergers
