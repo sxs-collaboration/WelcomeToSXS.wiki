@@ -6,3 +6,4 @@ If you plan to submit an abstract, please list your name, institution, and title
 * Keefe Mitman (CalTech): Gravitational Memory in Numerical Relativity: Computing Memory Effects and Correcting Existing Waveforms
 * Francois Foucart (UNH): Mass Ejecta from Neutron Star Mergers
 * Nils Fischer: Elliptic solves in SpECTRE
+* Dante Iozzo (Cornell): Comparing Remnant Properties from Horizon Data and Asymptotic Data in Numerical Relativity
