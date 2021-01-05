@@ -7,3 +7,4 @@ If you plan to submit an abstract, please list your name, institution, and title
 * Francois Foucart (UNH): Mass Ejecta from Neutron Star Mergers
 * Nils Fischer: Elliptic solves in SpECTRE
 * Dante Iozzo (Cornell): Comparing Remnant Properties from Horizon Data and Asymptotic Data in Numerical Relativity
+* Yitian Chen (Cornell): Multipole Moments of Dynamical Horizons in the Ringdown of Binary Black Holes
