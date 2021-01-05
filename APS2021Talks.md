@@ -8,3 +8,4 @@ If you plan to submit an abstract, please list your name, institution, and title
 * Nils Fischer: Elliptic solves in SpECTRE
 * Dante Iozzo (Cornell): Comparing Remnant Properties from Horizon Data and Asymptotic Data in Numerical Relativity
 * Yitian Chen (Cornell): Multipole Moments of Dynamical Horizons in the Ringdown of Binary Black Holes
+* Jooheon Yoo (Cornell): Targeted numerical relativity surrogate waveform model for GW190814
