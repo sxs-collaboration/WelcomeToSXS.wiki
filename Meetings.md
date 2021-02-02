@@ -8,7 +8,8 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
   Mondays 14:00 ET (11:00 PT) 
-  [(Wiki)](https://wiki.black-holes.org/sxs_group_meetings/home)
+  [(Wiki)](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SxsGroupMeeting)
+  [(OldWiki)](https://wiki.black-holes.org/sxs_group_meetings/home)
   - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
 
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
