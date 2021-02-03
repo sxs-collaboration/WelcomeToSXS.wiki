@@ -8,7 +8,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | AMR | Adaptive mesh refinement |
 | BBH | Binary black hole |
 | BC | Boundary condition |
-| BHNS | Binary black hole neutron star; LIGO folks like using NSBH but they are wrong. |
+| BHNS | Black hole neutron star binary; LIGO folks like using NSBH but they are wrong. |
 | BNS | Binary neutron star |
 | BSSNOK | The Baumgarte-Shapiro-Shibata-Nakamura-Oohara-Kojima evolution system |
 | CBC | Compact binary coalescence |
