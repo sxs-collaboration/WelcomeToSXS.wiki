@@ -20,7 +20,6 @@ The only rule for the schedule is that speakers on a given date should be from t
 
 | Date                |Speaker 1                          | Speaker 2                                       |
 |---------------------|-----------------------------------|-------------------------------------------------|    
-| February 8, 2021    |                                   |                                                 |
 | February 22, 2021   |                                   |                                                 |
 | March 8, 2021       | Akshay Khadse                     |                                                 |
 | March 15, 2021      |                                   |                                                 |
