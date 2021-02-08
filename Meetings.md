@@ -7,7 +7,7 @@ Our meetings are hosted on google meet. To attend meetings, you need to be signe
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [**SXS Group Meeting:**](https://meet.google.com/xit-domr-aum)
-  Mondays 14:00 ET (11:00 PT) 
+  Mondays 12:00 ET (9:00 PT) 
   [(Wiki)](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SxsGroupMeeting)
   [(OldWiki)](https://wiki.black-holes.org/sxs_group_meetings/home)
   - For the entire collaboration: each meeting has a short talk from two selected people, at a level accessible to new students.
@@ -18,12 +18,12 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
 * [SpEC Hydro:](https://meet.google.com/cao-aduv-pou)
-  Mondays 13:00 ET (10:00 PT)
+  Mondays 14:00 ET (11:00 PT)
   [(Wiki)](https://wiki.black-holes.org/hydro_meetings/home)
   - Discussion of matter simulations (e.g. BHNS, NSNS) using SpEC.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Mondays 16:00 ET (13:00 PT)
+  Mondays 13:30 ET (10:30 PT)
   - Cornell undergrad visualization team.
 
 * [SpEC Bugs:](https://meet.google.com/aqq-jxhw-wuq) 
@@ -46,7 +46,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Thursdays 16:45 ET (13:45 PT) 
+  Thursdays 15:40 ET (12:40 PT) 
   - Cornell undergrad visualization team.
 
 * [Surrogate Models:](https://cornell.zoom.us/j/99927521862?pwd=cFVWcHlLY3ZvMjJQUXV0SlRuTEhKUT09)
