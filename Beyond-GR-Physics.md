@@ -40,7 +40,7 @@
 
 ## Other beyond-GR theories of gravity
 
-scalar-tensor paper here
+[Healy et al.](https://arxiv.org/abs/1112.3928) Late Inspiral and Merger of Binary Black Holes in Scalar-Tensor Theories of Gravity
 
 [Paschalidis et al.](https://arxiv.org/abs/1103.0984) Constraint propagation equations of the 3+1 decomposition of f(R) gravity
 
