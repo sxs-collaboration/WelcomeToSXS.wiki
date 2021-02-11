@@ -26,7 +26,7 @@ If you would like to use SXS computing resources such as wheeler, see [the compu
 
 * [General Relativity](General-Relativity)
 * [Numerical Relativity](Numerical-Relativity)
-* [Numerical Relativity Beyond General Relativity](Numerical-Relativity-Beyond-GR)
+* [Physics beyond general relativity](Numerical-Relativity-Beyond-GR)
 * [LIGO and Waveforms](LIGO-and-Waveforms)
 
 ### I want to use or help develop ...
