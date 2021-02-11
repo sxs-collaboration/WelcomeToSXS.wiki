@@ -31,5 +31,6 @@ And eccentric BBH waveform models are begin to appear,
 
 ## Testing GR
 
-1. Presently, LIGO performs some tests of GR with gravitational wave observations. The [GW150914 testing GR paper](https://arxiv.org/abs/1602.03841) and [GWTC-1 paper](https://arxiv.org/abs/1903.04467) are good references for these tests. 
-2. There is ongoing effort within SXS to generate NR merger waveforms in theories of gravity beyond general relativity, in order to perform model-dependent tests with LIGO observations. For more information on this, see [Okounkova et al](https://arxiv.org/abs/1911.02588), [Okounkova](https://arxiv.org/abs/2001.03571) and the references therein. 
+1. Presently, LIGO performs some tests of GR with gravitational wave observations. The [GW150914 testing GR paper](https://arxiv.org/abs/1602.03841), [GWTC-1 paper](https://arxiv.org/abs/1903.04467), and [GWTC-2 paper](https://arxiv.org/abs/2010.14529) are good references for these tests. 
+
+2. There is ongoing effort within SXS to generate NR merger waveforms in theories of gravity beyond general relativity, in order to perform model-dependent tests with LIGO observations. For more information on this, see the [beyond-GR physics](Beyond-GR-Physics) wiki page. 
