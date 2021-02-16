@@ -3,7 +3,9 @@
 If you plan to submit an abstract, please list your name, institution, and title here:
 
 * Geoffrey Lovelace (Fullerton): Progress toward evolving merging black holes with SpECTRE
-* Keefe Mitman (CalTech): Gravitational Memory in Numerical Relativity: Computing Memory Effects and Correcting Existing Waveforms
+* Keefe Mitman (CalTech): 
+  Gravitational Memory in Numerical Relativity: Computing Memory Effects and Correcting Existing Waveforms
+  H16.00001, 10:45 AM–10:57 AM, Sunday, April 18, 2021
 * Francois Foucart (UNH): Mass Ejecta from Neutron Star Mergers
 * Nils Fischer: Elliptic solves in SpECTRE
 * Dante Iozzo (Cornell): Comparing Remnant Properties from Horizon Data and Asymptotic Data in Numerical Relativity
