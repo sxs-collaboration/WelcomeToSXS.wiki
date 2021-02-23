@@ -23,7 +23,7 @@ The only rule for the schedule is that speakers on a given date should be from t
 | March 1, 2021       |                                   |                                                 |
 | March 8, 2021       | Akshay Khadse                     |                                                 |
 | March 15, 2021      | Tousif Islam                      |                                                 |
-| March 22, 2021      | Amelia Henkel                     |                                                 |
+| March 22, 2021      | Amelia Henkel                     | Sizheng Ma                                              |
 | March 29, 2021      | Alexander Knight                  |                                                 |
 | April 5, 2021       |                                   |                                                 |
 | April 12, 2021      |                                   |                                                 |
