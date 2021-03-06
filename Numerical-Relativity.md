@@ -62,7 +62,7 @@ Additionally, a number of physics modules have been added to SpEC over the year:
 
 For a brief overview of what we specifically do for waveforms in our catalog, see sections 2.3 and 2.4 of [The SXS Collaboration catalog of binary black hole simulations](https://arxiv.org/abs/1904.04831).
 
-More details about the extrapolation procedure in particular can be found in [Extrapolating gravitational-wave data from numerical simulations](https://arxiv.org/abs/0905.3177).
+More details about the extrapolation procedure in particular can be found in [Extending Gravitational Wave Extraction Using Weyl Characteristic Fields](https://arxiv.org/abs/2010.15200).
 
 For a thorough review of wave extraction in general there is a fantastic review paper, [Extraction of gravitational waves in numerical relativity](https://arxiv.org/abs/1606.02532). Sections 3.3 and 4 are of particular relevance for how our extraction-extrapolation procedure works.
 
