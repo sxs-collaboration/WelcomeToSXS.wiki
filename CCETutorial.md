@@ -34,13 +34,6 @@ recent paper led by Keefe Mitman describes some useful methods
 ([Mitman 2020](https://arxiv.org/pdf/2007.11562)) that were valuable in the investigation of
 gravitational-wave memory effects.
 
-**Threadsafe HDF5**: We currently require SpECTRE CCE to be built with
-threadsafe HDF5, as it internally permits the simultaneous read from the input
-file and write to the output file, and the HDF5 library does not guarantee such
-simultaneous operations, even when the operations occur for separate files.
-Without threadsafe HDF5, the CCE evolution will likely eventually segfault when
-the file operations become simultaneous, possibly some time into the evolution.
-
 **Misordering of timeseries output:** SpECTRE CCE (like most of SpECTRE) is
 based on task-based parallelism, so the order in which data is written is not
 guaranteed.
