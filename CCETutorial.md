@@ -70,32 +70,6 @@ the container (see the docker documentation on the argument
 You should clone the SpECTRE repository ([sxs-collaboration/SpECTRE](https://github.com/sxs-collaboration/spectre))
 into that mounted location so that it can be built inside the container. 
 
-Unfortunately, for now SpECTRE CCE requires a thread-safe version of the HDF5
-library, and the HDF5 library supplied by the Ubuntu distribution on which the
-container is constructed is not built with the thread-safe options.
-So, we need to go through some small amount of work to prepare a thread-safe
-HDF5 version.
-Here, I'll step through a method of building the thread-safe version of HDF5
-in a directory mounted in the docker container for use in the SpECTRE build.
-Once it's built in the mounted directory, it will similarly be available on
-later instances of the docker container provided the directory mounting
-remains the same.
-
-In the appropriate mounted directory where you'd like to place the HDF5
-installation, perform the following steps (replacing
-`[/path/to/mounted/hdf5/destination]` with the appropriate directory
-associated with the mount argument you provided to the docker instance):
-```
-wget https://support.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.10.5.tar.gz
-tar -xvzf hdf5-1.10.5.tar.gz
-cd hdf5-1.10.5
-./configure --enable-threadsafe --disable-hl --prefix=[/path/to/mounted/hdf5/destination]
-make -j4
-make install
-```
-At this point, you should now have a threadsafe HDF5 version built in the
-container path `/path/to/mounted/hdf5/destination`.
-
 Now, navigate to the working directory in which you want to build the SpECTRE
 CCE executable. Once there, you can use the cmake command (again replacing the
 paths in `[]` with the appropriate paths for your mounted filesystem)
@@ -103,7 +77,6 @@ paths in `[]` with the appropriate paths for your mounted filesystem)
 cmake -D CHARM_ROOT=/work/charm_6_10_2/multicore-linux-x86_64-clang/ \
  -D CMAKE_CXX_COMPILER=/usr/bin/clang++-10 \
  -D CMAKE_Fortran_COMPILER=/usr/bin/gfortran-7 \
- -D HDF5_ROOT=[/path/to/mounted/hdf5/destination] \
  -D CMAKE_BUILD_TYPE=Release \
  [/path/to/spectre/root]
 make -j4 CharacteristicExtract
