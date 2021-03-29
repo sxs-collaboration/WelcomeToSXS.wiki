@@ -25,8 +25,8 @@ The only rule for the schedule is that speakers on a given date should be from t
 | March 22, 2021      | Amelia Henkel                     | Tom Wlodarczyk                                  |
 | March 29, 2021      | Alexander Knight                  | Nikolas Wittek                                  |
 | April 5, 2021       | Sizheng Ma                        |                                                 |
-| April 12, 2021      | Keefe Mitman                      |                                                 |
-| April 26, 2021      |                                   |                                                 |
+| April 12, 2021      |                                   |                                                 |
+| April 26, 2021      | Keefe Mitman                      |                                                 |
 | May 3, 2021         | Ethan Chen                        |                                                 |
 | May 10, 2021        | Jooheon Yoo                       |       Antoni           Ramos-Buades             |
 | May 17, 2021        | Nils F.                           |                                                 |
