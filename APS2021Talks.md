@@ -11,3 +11,5 @@ If you plan to submit an abstract, please list your name, institution, and title
 * Dante Iozzo (Cornell): Comparing Remnant Properties from Horizon Data and Asymptotic Data in Numerical Relativity
 * Yitian Chen (Cornell): Multipole Moments of Dynamical Horizons in the Ringdown of Binary Black Holes
 * Jooheon Yoo (Cornell): Targeted numerical relativity surrogate waveform model for GW190814
+* Sizheng Ma (Caltech): Cauchy Characteristic Matching (KP01: Poster Session I)
+* Sizheng Ma (Caltech): Gravitational-wave echoes from compact binary coalescence (T09.00008)
