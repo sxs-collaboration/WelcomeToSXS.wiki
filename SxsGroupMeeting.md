@@ -27,6 +27,6 @@ The only rule for the schedule is that speakers on a given date should be from t
 | April 5, 2021       | Sizheng Ma                        | Masha Okounkova                                 |
 | April 26, 2021      | Keefe Mitman                      |                                                 |
 | May 3, 2021         |                                   |                                                 |
-| May 10, 2021        | Jooheon Yoo                       |       Antoni           Ramos-Buades             |
+| May 10, 2021        |                                   |       Antoni           Ramos-Buades             |
 | May 17, 2021        | Ethan Chen                        |                                                 |
 | May 24, 2021        | Ossokine                          | Scott Field                                     |
