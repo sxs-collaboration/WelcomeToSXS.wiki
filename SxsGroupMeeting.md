@@ -29,4 +29,4 @@ The only rule for the schedule is that speakers on a given date should be from t
 | May 3, 2021         |                                   |                                                 |
 | May 10, 2021        |                                   |       Antoni           Ramos-Buades             |
 | May 17, 2021        | Ethan Chen                        |                                                 |
-| May 24, 2021        | Ossokine                          | Scott Field                                     |
+| May 24, 2021        | Ossokine                          |                                                 |
