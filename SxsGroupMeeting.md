@@ -30,3 +30,7 @@ The only rule for the schedule is that speakers on a given date should be from t
 | May 10, 2021        |                                   |       Antoni           Ramos-Buades             |
 | May 17, 2021        | Ethan Chen                        |                                                 |
 | May 24, 2021        | Ossokine                          |                                                 |
+| May 31, 2021        |                                   |                                                 |
+| June 7, 2021        | [Community call][1]               | -                                               |
+
+[1]: https://github.com/sxs-collaboration/nr-community-call/wiki
