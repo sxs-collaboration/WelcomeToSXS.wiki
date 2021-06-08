@@ -20,17 +20,18 @@ The only rule for the schedule is that speakers on a given date should be from t
 
 | Date                |Speaker 1                          | Speaker 2                                       |
 |---------------------|-----------------------------------|-------------------------------------------------|    
-| March 8, 2021       | Akshay Khadse                     | Vijay Varma                                     |
-| March 15, 2021      | Tousif Islam                      | Dante Iozzo                                     |
-| March 22, 2021      | Amelia Henkel                     | Tom Wlodarczyk                                  |
-| March 29, 2021      | Alexander Knight                  | Nikolas Wittek                                  |
-| April 5, 2021       | Sizheng Ma                        | Masha Okounkova                                 |
-| April 26, 2021      | Keefe Mitman                      |                                                 |
-| May 3, 2021         |                                   |                                                 |
-| May 10, 2021        |                                   |       Antoni           Ramos-Buades             |
-| May 17, 2021        | Ethan Chen                        |                                                 |
-| May 24, 2021        | Ossokine                          |                                                 |
-| May 31, 2021        |                                   |                                                 |
 | June 7, 2021        | [Community call][1]               | -                                               |
+| June 14, 2021       |                                   |                                                 |
+| June 21, 2021       |                                   |                                                 |
+| June 28, 2021       |                                   |                                                 |
+| July 5, 2021        | [Community call][1]               | -                                               |
+| July 12, 2021       |                                   |                                                 |
+| July 19, 2021       |                                   |                                                 |
+| July 26, 2021       |                                   |                                                 |
+| August 2, 2021      | [Community call][1]               | -                                               |
+| August 9, 2021      |                                   |                                                 |
+| August 16, 2021     |                                   |                                                 |
+| August 23, 2021     |                                   |                                                 |
+| August 30, 2021     |                                   |                                                 |
 
 [1]: https://github.com/sxs-collaboration/nr-community-call/wiki
