@@ -21,7 +21,7 @@ The only rule for the schedule is that speakers on a given date should be from t
 | Date                |Speaker 1                          | Speaker 2                                       |
 |---------------------|-----------------------------------|-------------------------------------------------|    
 | June 7, 2021        | [Community call][1]               | -                                               |
-| June 21, 2021       |                                   |                                                 |
+| June 21, 2021       |  Sizheng Ma                       |                                                 |
 | June 28, 2021       |                                   |                                                 |
 | July 5, 2021        |[Community call][1]               | -                                               |
 | July 12, 2021       |Keefe Mitman                                 |                                                 |
