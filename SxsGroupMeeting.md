@@ -25,7 +25,7 @@ The only rule for the schedule is that speakers on a given date should be from t
 | June 28, 2021       |                                   |                                                 |
 | July 5, 2021        |[Community call][1]               | -                                               |
 | July 12, 2021       |                                   |                                                 |
-| July 19, 2021       | Keefe Mitman                      |                                                 |
+| July 19, 2021       |                                   |                                                 |
 | July 26, 2021       |                                   |                                                 |
 | August 2, 2021      | [Community call][1]               | -                                               |
 | August 9, 2021      |                                   |                                                 |
