@@ -26,7 +26,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Mondays 13:30 ET (10:30 PT)
   - Cornell undergrad visualization team.
 
-* [SpEC Bugs:](https://meet.google.com/aqq-jxhw-wuq) 
+* [SpEC Bugs:](https://meet.google.com/kro-cjua-wue) 
   Tuesdays 13:00 ET (10:00 PT)
   [(Wiki)](https://wiki.black-holes.org/trac_ticket_meetings/home)
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
