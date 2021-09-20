@@ -50,7 +50,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Cornell undergrad visualization team.
 
 * [Surrogate Models:](https://cornell.zoom.us/j/99927521862?pwd=cFVWcHlLY3ZvMjJQUXV0SlRuTEhKUT09)
-  Tuesdays 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
+  Tuesdays 12:00 ET (9:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
   - Discussions of building surrogate models for numerical relativity simulation output.
  
 
