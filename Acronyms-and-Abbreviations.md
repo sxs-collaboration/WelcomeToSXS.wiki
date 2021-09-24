@@ -18,6 +18,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | CG | Continuous Galerkin |
 | DG | Discontinuous Galerkin |
 | DH | Damped harmonic - the damped harmonic or damped wave gauge condition |
+| EV | Evolution |
 | FD | Finite difference |
 | FOSH | First-order symmetric hyperbolic - refers to a type of evolution system |
 | FOTSOS | First-order time second-order space - refers to a type of evolution system |
