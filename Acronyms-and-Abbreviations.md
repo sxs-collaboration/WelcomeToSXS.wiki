@@ -16,6 +16,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | CCM | Cauchy Characteristic Matching |
 | CCZ4 | Conformally and covariant Z4 formulation (evolution system) |
 | CG | Continuous Galerkin |
+| CSW | Curved scalar wave |
 | DG | Discontinuous Galerkin |
 | DH | Damped harmonic - the damped harmonic or damped wave gauge condition |
 | EV | Evolution |
@@ -29,7 +30,9 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | hp-adaptivity | another name for adaptive mesh refinement. `h` stands for mesh size while `p` for the order of the scheme |
 | HPC | High performance computing |
 | ID | Initial data |
+| KG | Klein-Gordon/scalar wave equation |
 | KST | The Kidder-Scheel-Teukolsky evolution system |
+| M1 | One-moment neutrino handling |
 | MC | Monte Carlo |
 | MCMC | Markov chain Monte Carlo |
 | MHD | Magnetohydrodynamics |
@@ -44,4 +47,5 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | SpEC | Spectral Einstein Code |
 | SpECTRE | It's just a name with capitalization designed to make you suffer :) |
 | SXS | Simulating extreme spacetimes |
+| SW | Scalar wave |
 | XCTS | Extended conformal thin-sandwich - The elliptic equations solved to generate initial data |
