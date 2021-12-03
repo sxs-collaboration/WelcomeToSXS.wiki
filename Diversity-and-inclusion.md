@@ -8,6 +8,6 @@ We are all part of a continuing learning process, and thus aim to host SXS inclu
 
 When introducing yourself, please consider introducing your [preferred pronouns](https://www.cultureamp.com/blog/sharing-gender-pronouns-at-work/). 
 
-We want to be a community of transformative justice and healing. If you witness or are a victim of a discriminatory act within the collaboration, please consider emailing the Ombudsperson (ombudsperson@black-holes.org) or the Student/Postdoc Advocate (sxs-advocate@black-holes.org). We will anonymously communicate with you and work to correct this discrimination. 
+If you witness or are a victim of a discriminatory act within the collaboration, please consider emailing the Ombudsperson (ombudsperson@black-holes.org) or the Student/Postdoc Advocate (sxs-advocate@black-holes.org). We will anonymously communicate with you and work to correct this discrimination. 
 
 It is the firm belief of SXS that Black Lives Matter. 
