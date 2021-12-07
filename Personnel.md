@@ -26,6 +26,7 @@ Institution key:
 | Larry Kidder | he/him | Senior Research Associate | Cornell | Washington University, St. Louis (Cliff Will) | kidder | kidder@astro.cornell.edu  | [kidder](https://github.com/kidder) | Numerical relativity, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
 | [Geoffrey Lovelace](https://geoffrey-lovelace.com) | he/him | Assoc. Prof. | CSUF | Caltech (Kip Thorne, Lee Lindblom, Harald Pfeiffer) | Geoffrey | glovelace@fullerton.edu | [geoffrey4444](https://github.com/geoffrey4444) | Numerical relativity, SpECTRE |
+| [Alex Macedo](https://macedo22.github.io) | she/her | Research Assistant | CSUF |  | Alex Macedo | alexandra.l.macedo@gmail.com | [macedo22](https://github.com/macedo22) | SpECTRE development, Numerical Relativity |
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE |
 | Marlo Morales |  | Undergraduate Student | CSUF |  | Marlo Morales | moralesmarlo@csu.fullerton.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity/Spectre |
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods 
