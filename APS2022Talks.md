@@ -4,3 +4,6 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Keefe Mitman (CalTech):<br>
   The Importance of BMS Frames for Gravitational Wave Modeling
+* Yoonsoo Kim (Caltech):<br>
+  Comparison of shock capturing schemes for the discontinuous Galerkin method in GRMHD
+  
