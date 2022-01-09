@@ -6,4 +6,6 @@ If you plan to submit an abstract, please list your name, institution, and title
   The Importance of BMS Frames for Gravitational Wave Modeling
 * Yoonsoo Kim (Caltech):<br>
   Comparison of shock capturing schemes for the discontinuous Galerkin method in GRMHD
+* Marlo Morales (California State University, Fullerton):<br>
+  A Spherical Black Hole Gauge Transformation in SpECTRE
   
