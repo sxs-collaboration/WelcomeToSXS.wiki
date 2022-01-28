@@ -1,6 +1,8 @@
-## Wheeler
 
+# Computing Resources
 SXS has time on a number of computing clusters and supercomputers that you can use. While each machine has a unique system, the easiest thing to do is to get started with **wheeler**, a cluster at Caltech.
+
+## Wheeler
 
 In order to get an account, email [Mark Scheel](Personnel) your RSA _public_ key (see instructions on how to do this [here](https://github.com/sxs-collaboration/spec/wiki/Configure-your-secure-shell#create-your-keypair)) and a preferred username. 
 
@@ -18,6 +20,27 @@ Etiquette for working on wheeler:
 * When you submit a job, it goes into a queue and is executed when there are enough free nodes. Please do not submit a large number of jobs that fills (or almost fills) the queue all by yourself; doing so increases the queue waiting time for other users.
 * There are a few *debug nodes*: compute nodes with a 2-hour time limit. These should be used for small parallel debugging/test jobs. The idea of the small time limit is so that the debug nodes will become available rather soon even if they are currently in use.
 * Each user has access to two filesystems: /home/\<username> (where you are when you log in), and /panfs/ds08/sxs/\<username>. Your /home directory is for compiling and other tasks without large data sets or massively parallel writes. Please run parallel jobs in your /panfs directory, which is large and is optimized for being written to by many cores simultaneously.
+
+## Caltech Resnick High Performance Computing Center
+
+https://www.hpc.caltech.edu/
+
+#### Getting a guest account (non-Caltech)
+  * Send an e-mail to JoAnn Boyd (joann at caltech.edu) requesting help setting up an account on the Caltech HPC cluster, and asking her what information she needs from you
+  * Complete and sign the two forms that she will e-mail you.
+     * CALTECH GUEST DATA SHEET - HPC Collaborators - REMOTE/ELECTRONIC ACCESS ONLY
+     * CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT FOR GUESTS
+  * You should receive two e-mails within a day or two, one with your Caltech UID, and another with your access.caltech username and link to activate your account.
+  * Click on the link to activate your account
+  * Follow instructions below
+
+#### Getting an account (Caltech and non-Caltech)
+  * If you do not have an access.caltech username, follow the instructions above first.
+  * Send an email to Saul or Mark asking them to add you to our group on the system
+  * You will need to install Duo Mobile on your phone for multi-factor authentication
+  * You will need to install [[http://imss.caltech.edu/help/vpn | the Caltech VPN]] in order to use the cluster
+  * For info on how to login go [[https://hpc.sites.caltech.edu/documentation/faq | here]]
+
 
 ## Frontera
 
