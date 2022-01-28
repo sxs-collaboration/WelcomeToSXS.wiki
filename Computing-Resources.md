@@ -29,3 +29,15 @@ We can use the directory `/scratch3/projects/sxs` which is not purged.
 * If you don't have a directory /scratch3/projects/sxs/USER (where USER is your username), please make one, with permissions 755. You can use the command `mkdir -m755 $USER`.
 
 * If your username is some incomprehensible string (like 'tg875392') , please also add a symlink   /scratch3/projects/sxs/COMPREHENSIBLE_NAME that points to your /scratch3/projects/sxs/USER (where COMPREHENSIBLE_NAME is something that others would recognize as you). For example there is a symlink in /scratch3/projects/sxs called 'mscheel' that points to 'ux450022' which is my username.   This way we all don't need to remember who tg875387 happens to be. You can use the command `ln -s $USER COMPREHENSIBLE_NAME`.
+
+## Expanse
+
+https://www.sdsc.edu/support/user_guides/expanse.html
+
+This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
+
+## Bridges2
+
+https://www.psc.edu/resources/bridges-2/user-guide-2
+
+This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
