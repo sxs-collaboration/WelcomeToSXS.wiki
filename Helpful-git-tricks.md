@@ -10,3 +10,9 @@ git diff :1:Filename :2:Filename   # Compare current branch with common ancestor
 git diff :1:Filename :3:Filename   # Compare merged-in branch with common ancestor
 git log --merge -p Filename        # Show both simultaneously to avoid running two separate commands
 ```
+
+### Rebasing with --onto
+
+Sometimes you have multiple branches that depend on each other, and you need to rebase them onto each other or onto a main branch that has changed.  One way to avoid git conflicts in this situation is to use `git rebase --onto`, which allows you to specify exactly which commits to include in a rebase and where in the commit chain to put them.
+
+[[Here is | https://stackoverflow.com/a/29916361]] a quick guide for using `git rebase --onto`.
