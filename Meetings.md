@@ -27,7 +27,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) 
   Wednesdays 11:00 ET (08:00 PT)
-  [(Wiki)](https://wiki.black-holes.org/vacuum_meetings/home)
+  [(Wiki)](https://github.com/sxs-collaboration/vacuum-call-notes/issues)
   - Discussion of issues related to BBH simulations with SpEC.
 
 * [SXS Executive Committee: ](https://meet.google.com/war-hokn-rhj)
