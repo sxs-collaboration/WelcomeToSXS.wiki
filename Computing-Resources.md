@@ -46,7 +46,7 @@ https://www.hpc.caltech.edu/
 
 https://frontera-portal.tacc.utexas.edu/user-guide/
 ### Allocation
-As of Feb 02 2022, we have 495k node-hours remaining, expiring March 30 2022.  This is shared among (currently) 28 users.
+As of Feb 02 2022, we have 495k node-hours remaining of our 750k node-hour allocation that expires March 30 2022.  This is shared among (currently) 28 users.
 ### Notes
 
 * Files in the scratch partition on Frontera are purged 10 days after the last time accessing them.
@@ -62,8 +62,23 @@ https://www.sdsc.edu/support/user_guides/expanse.html
 
 This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
 
+### Allocation
+As of Feb 02 2022, we have 0 CPU-hours remaining out of our 5.77M CPU-hour allocation which expires Sep 30 2022.
+
 ## Bridges2
 
 https://www.psc.edu/resources/bridges-2/user-guide-2
 
 This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
+
+### Allocation
+As of Feb 02 2022, we have 0 CPU-hours remaining out of our 1.3M CPU-hour allocation which expires Sep 30 2022.
+
+## Stampede2
+
+https://portal.tacc.utexas.edu/user-guides/stampede2
+
+This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
+
+### Allocation
+As of Feb 02 2022, we have 22k node-hours remaining out of our 25k node-hour allocation which expires Sep 30 2022.
