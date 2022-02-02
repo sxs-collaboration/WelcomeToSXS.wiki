@@ -2,6 +2,8 @@
 # Computing Resources
 SXS has time on a number of computing clusters and supercomputers that you can use. While each machine has a unique system, the easiest thing to do is to get started with **wheeler**, a cluster at Caltech.
 
+Note that our group owns (most of) Wheeler, so we can run anything we want there.  For the other machines, our group purchases a certain amount of CPU time (caltech HPC) or our group writes an application for CPU time (all the other machines), so we have only a finite amount of time on those machines.  Therefore please be mindful of your usage.
+
 ## Wheeler
 
 In order to get an account, email [Mark Scheel](Personnel) your RSA _public_ key (see instructions on how to do this [here](https://github.com/sxs-collaboration/spec/wiki/Configure-your-secure-shell#create-your-keypair)) and a preferred username. 
