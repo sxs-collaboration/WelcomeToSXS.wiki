@@ -34,15 +34,15 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Wednesdays 13:30 ET (10:30 PT) 
   - For members of the exec committee. Minutes are available as github issues in [this github repo](https://github.com/sxs-collaboration/exec-committee-minutes) (available to the [sxs github group](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SXS-Github-Group)).
 
-* [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
-  Wednesdays 15:30 ET (12:30 PT) 
-  [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
-  - Updates from everyone working on SpECTRE, followed by technical discussion.
-
 * [Surrogate Models:](https://cornell.zoom.us/j/99927521862?pwd=cFVWcHlLY3ZvMjJQUXV0SlRuTEhKUT09)
   Tuesdays 12:00 ET (9:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
   - Discussions of building surrogate models for numerical relativity simulation output.
- 
+
+* [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
+  Thursdays 13:00 ET (10:00 PT) 
+  [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
+  - Updates from everyone working on SpECTRE, followed by technical discussion.
+
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
   Thursdays 14:00 ET (11:00 PT) 
   - Cornell undergrad visualization team.
