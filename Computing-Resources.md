@@ -45,6 +45,7 @@ https://www.hpc.caltech.edu/
 ## Frontera
 
 https://frontera-portal.tacc.utexas.edu/user-guide/
+* As of Feb 02 2022, we have 495k node-hours remaining, expiring March 30 2022.  This is shared among (currently) 28 users.
 
 * Files in the scratch partition on Frontera are purged 10 days after the last time accessing them.
 We can use the directory `/scratch3/projects/sxs` which is not purged.
