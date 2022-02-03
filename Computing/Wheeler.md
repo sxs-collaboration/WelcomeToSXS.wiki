@@ -1,0 +1,467 @@
+This page contains general info for `wheeler.caltech.edu`. The full
+SLURM documentation can be found here:
+<https://slurm.schedmd.com/documentation.html>
+
+### Compute Nodes
+
+Compute nodes on Wheeler have 24 physical cores and 64GB of RAM.
+
+### Queues
+
+Jobs are sorted into one of two queues: the default `productionQ` with a
+time limit of 24 hrs, and `debug` with a time limit of 2 hrs. There is
+no limit on number of cores, beyond system-wide limits.
+
+### Job Manager
+
+Wheeler uses SLURM instead of PBS, so the job & queue commands are
+different. For a full list of commands, see the [SLURM
+documentation](http://slurm.schedmd.com/quickstart.html). Below is a
+toolbox of commands you will likely use frequently:
+
+    sbatch <job script>          # submit a batch job
+    scancel <job id>             # cancel a job
+    squeue --start               # show estimated start times
+    squeue -u <username>         # query current jobs
+    scontrol show job <job id>   # query details on a job
+    sinfo -a                     # query queue and node statuses
+
+All of these SLURM commands have help flags and man pages: e.g. to print
+a summary of options for `sinfo` use `sinfo -h` and to examine the
+manual use `man sinfo`.
+
+### Interactive Jobs
+
+In addition, to submit an interactive job to the debug queue, use
+
+    srun -p debug -n <number of cores> -t <time in minutes> --pty /bin/bash
+
+You can change the number of processes used on each node by defining
+`--ntasks-per-node`. Note that `<number of cores>` does **NOT** need to
+be a multiple of 24, i.e. you can request a fraction of a node, and the
+time limit cannot exceed 120 minutes for the debug queue.
+
+In order to run an MPI dependent executable, you need to
+
+    export I_MPI_PMI_LIBRARY=/usr/lib64/libpmi.so
+
+and you need to prepend srun in front of the executable you run
+
+Finally, while `qsub -I -q debug` does work, when the job starts you
+will be placed on the head node and then must SSH into the compute node
+allocated. We do not describe how to do this here because the `srun`
+approach is easier and less error-prone.
+
+#### gdb
+
+Within a single-node interactive job, a multithreaded executable can be
+run under gdb using
+
+    srun <srun args> --pty gdb --args <executable> <executable args>
+
+where the `<srun args>` are the same as what would be used to run
+without gdb.
+
+### Ganglia
+
+Ganglia is an online tool to help monitor the status of compute nodes.
+It is currently not working on Wheeler, but may be brought back online
+if there is enough interest. The old link was
+[Ganglia](http://meister.cacr.caltech.edu/ganglia/).
+
+### Email Notification
+
+It is often convenient to be notified via email when your job finishes
+or is aborted. To do this, include the following in your submission
+script:
+
+    #SBATCH --mail-user=USER@EMAIL.com
+    #SBATCH --mail-type=ALL
+
+where `USER@EMAIL.com` is your email address. This will notify you when
+the job starts, if it is aborted, and when it finishes.
+
+### Multiple Job Steps in a Single Job
+
+Sometimes a program cannot effectively parallelize to a full single
+node. This might be because it is using inherently serial algorithms.
+However, it is possible to run several different instances of this
+program doing slightly different work on the same node. Since most HPC
+systems (Wheeler included) require using a full node at a time, these
+smaller serial jobs can pose a real problem in terms of effectively
+using computing resources. To run several instances of the same program
+on the same node on different cores you must make sure that none of the
+job steps/sub-jobs request more than an even split of resources. Or,
+more precisely, the sum of the resources requested by all the job steps
+cannot exceed the total resources requested. For example, by default
+each job step will receive all memory on the node and so multiple job
+steps cannot be run at the same time. The slurm argument
+
+    --mem-per-cpu
+
+allows specifying the amount of memory available per core. Here is an
+example submit script that launches two 12-core job steps:
+
+    #!/bin/bash -
+    #SBATCH -o SpEC.stdout
+    #SBATCH -e SpEC.stdout
+    #SBATCH --ntasks-per-node 24
+    #SBATCH -A sxs
+    #SBATCH --no-requeue
+    #SBATCH -J ID_delta_1_82_
+    #SBATCH --nodes 1
+    #SBATCH -t 01:00:00
+    #SBATCH --mem-per-cpu=2G
+
+    module purge
+    umask 0022
+    set -x
+    # load modules, etc.
+
+
+    # Note that the '&' is used to background each job step that
+    # launches MPI jobs. In this setup the jobs are not explicitly
+    # pinned to specific cores. You can set specific cores to run
+    # on by launching with
+    #  'srun --mpi=pmi2 -n 12 --cpu_bind=map_cpu:0,1,2,3,etc ./Spells'
+    cd ./A0.075
+    DoMultipleRuns -B -c 'mpirun -np 12 ./Spells'
+                   > SpEC.out & 2>&1
+
+
+    cd ../A0.0755
+    DoMultipleRuns -B -c 'mpirun -np 12 ./Spells'
+                   > SpEC.out & 2>&1
+
+    # Wait for the backgrounded jobs to complete
+    wait
+
+The `wait` command at the end of the submit script is important; without
+it the job would end before the backgrounded tasks completed.
+
+### ParaView for Visualizations
+
+ParaView is installed for off-screen rendering using the OSMesa 17.3.3
+backend. Load the ParaView module using `module load paraview/5.6.0`
+(you'll need ParaView 5.6.0 also on your local machine) and if you want
+to run on multiple cores or nodes load the OpenMPI 2.0.1 module using
+`module load openmpi/2.0.1`. ParaView has a python interface, `pvpython`
+and a parallel python interface `pvbatch`. Documentation of the Python
+interface is unfortunately quite sparse, but ParaView has a tracing
+option that will record the python commands corresponding to what you
+are doing in the GUI. To start tracing use `Tools->Start Trace` in the
+ParaView GUI. This way you can locally set up a script working with a
+small data set and once you are happy run it scaled up on Wheeler. Here
+is an example ParaView python script used for SpECTRE:
+
+    from paraview.simple import *
+
+    paraview.simple._DisableFirstRenderCameraReset()
+
+    grmhdxmf = XDMFReader(
+        FileNames=['/home/nils/nils/spectre/FishboneDiskCube/GrMhd.xmf'])
+
+    grmhdxmf.PointArrayStatus = ['ErrorRestMassDensity', 'RestMassDensity']
+
+    # get active source.
+    grmhdxmf = GetActiveSource()
+
+    # Properties modified on grmhdxmf
+    grmhdxmf.GridStatus = ['Evolution']
+
+    # create a new 'Slice'
+    slice1 = Slice(Input=grmhdxmf)
+    slice1.SliceType = 'Plane'
+    slice1.SliceOffsetValues = [0.0]
+
+    # init the 'Plane' selected for 'SliceType'
+    slice1.SliceType.Origin = [0.0, 11.0, 0.0]
+
+    # Properties modified on slice1.SliceType
+    slice1.SliceType.Normal = [0.0, 0.0, 1.0]
+
+    # Properties modified on slice1.SliceType
+    slice1.SliceType.Normal = [0.0, 0.0, 1.0]
+
+    # get active view
+    renderView1 = GetActiveViewOrCreate('RenderView')
+    renderView1.ViewSize = [1920, 1080]
+
+    # get color transfer function/color map for 'RestMassDensity'
+    restMassDensityLUT = GetColorTransferFunction('ErrorRestMassDensity')
+
+    # Rescale transfer function
+    restMassDensityLUT.RescaleTransferFunction(1e-12, 78.0)
+
+    # restMassDensityLUT.UseLogScale = 1
+
+    print("rendering...")
+    # show data in view
+    slice1Display = Show(slice1, renderView1)
+    print("Setting data and camera")
+    # trace defaults for the display properties.
+    slice1Display.Representation = 'Surface'
+    slice1Display.ColorArrayName = ['POINTS', 'ErrorRestMassDensity']
+    slice1Display.LookupTable = restMassDensityLUT
+    slice1Display.OSPRayScaleArray = 'ErrorRestMassDensity'
+    slice1Display.OSPRayScaleFunction = 'PiecewiseFunction'
+    slice1Display.SelectOrientationVectors = 'None'
+    slice1Display.ScaleFactor = 4.0
+    slice1Display.SelectScaleArray = 'ErrorRestMassDensity'
+    slice1Display.GlyphType = 'Arrow'
+    slice1Display.GlyphTableIndexArray = 'ErrorRestMassDensity'
+    slice1Display.DataAxesGrid = 'GridAxesRepresentation'
+    slice1Display.PolarAxes = 'PolarAxesRepresentation'
+    slice1Display.GaussianRadius = 2.0
+    slice1Display.SetScaleArray = ['POINTS', 'ErrorRestMassDensity']
+    slice1Display.ScaleTransferFunction = 'PiecewiseFunction'
+    slice1Display.OpacityArray = ['POINTS', 'ErrorRestMassDensity']
+    slice1Display.OpacityTransferFunction = 'PiecewiseFunction'
+
+    # show color bar/color legend
+    slice1Display.SetScalarBarVisibility(renderView1, True)
+
+    # hide data in view
+    Hide(grmhdxmf, renderView1)
+
+    # current camera placement for renderView1
+    renderView1.CameraPosition = [0.0, 11.0, 50]
+    renderView1.CameraFocalPoint = [0.0, 11.0, 0.0]
+    renderView1.CameraParallelScale = 23.345235059857504
+
+    # update the view to ensure updated data information
+    renderView1.Update()
+
+    WriteImage("./error.jpg", renderView1)
+    print("Image file written")
+
+Since rendering can take quite a while `print` statements are used at
+specific points so the user receives some feedback. To launch the above
+pvpython script in parallel on 10 cores run:
+
+    module purge # Get rid of whatever modules you have loaded
+    module load paraview/5.6.0 openmpi/2.0.1 # Load ParaView and OpenMPI
+    mpirun -n 10 pvbatch ./VisParaView.py
+
+where `VisParaView.py` is the script name on disk. **Please don't run in
+parallel on the login node!**
+
+For those interested in how ParaView was built, see the module files for
+OSMesa and ParaView:
+
+    /usr/local/Modules/modulefiles/visualization/osmesa/17.3.3
+    /usr/local/Modules/modulefiles/visualization/paraview/5.6.0
+
+### ParaView for Remote Visualizations
+
+ParaView server has support for rendering data on Wheeler and sending
+the results to a local machine for viewing. Start `pvserver` on a
+compute node, let's say \`wheeler052\` as a concrete example. That is,
+submit a job that runs `pvserver` in parallel, e.g. using
+`mpirun -n10 pvserver`. Now start a new SSH connection to Wheeler using:
+
+    ssh -L11111:wheeler052:11111 wheeler
+
+where the `11111` are the ports the ParaView server and client will use.
+
+On your local machine open ParaView and select `File->Connect...`.
+Select `Add Server`, give the new server a name, for `ServerType` choose
+`Client/Server`, for `Host` use `localhost`, and for the port use
+`11111` (the port needs to match the first port specified in the `ssh`
+connection). Click `Configure` and set the `Startup Type` to `Manual`.
+Now click `Save`. In the future, to connect to Wheeler select the server
+you just created and click `Connect`. You can now open files on Wheeler
+through the ParaView GUI as if you were working locally on Wheeler. Keep
+in mind that there will be some delay due to internet connectivity and
+due to the amount of data you might be visualizing.
+
+## Disk Quotas
+
+To find out your disk quota on Panasas filesystems (/panfs/ds08/sxs) run
+
+    /usr/local/adm/bin/fs_usage /panfs/ds08/sxs | grep `whoami`
+
+## Globus for File Transfers
+
+Globus (<https://www.globus.org/>) allows users to transfer files
+between various HPC systems and other local endpoints. In Globus
+terminology an endpoint is effectively one system or location where you
+can transfer data to and/or from. All XSEDE machines already have
+endpoints set up so please visit the XSEDE documentation for how to use
+Globus in that environment.
+
+To transfer data to/from Wheeler, you must set up a "Globus Connect
+Personal" (GCP) endpoint on Wheeler. Follow the steps below:
+
+1.  Sign in to the Globus web app, which you can (for example) do using
+    your XSEDE credentials as detailed on the XSEDE portal
+    <https://portal.xsede.org/data-management>. Then generate a setup
+    key for the new GCP endpoint via the web interface. As of this
+    writing (May 7, 2019) it is the first three steps in the
+    Installation instructions
+    <https://docs.globus.org/how-to/globus-connect-personal-linux/>.
+2.  On wheeler, the GCP tools are provided in a module. The endpoint can
+    be set up and started using the command line:
+
+<!-- -->
+
+        - To set up your endpoint run<code>
+
+$ module load globus-personal/2.3.6 $ globusconnectpersonal -setup
+\<YOUR_ENDPOINT_KEY\> \</code\> where you must replace
+`<YOUR_ENDPOINT_KEY>` with the key generated in item 1 above.
+
+        - To start the Globus server run<code>
+
+$ globusconnectpersonal -start -restrict-paths
+"/panfs/ds08/sxs/\<USERNAME\>/,/home/\<USERNAME\>/" & \</code\> where
+you must replace `<USERNAME>` with the output of `whoami`.
+
+At this point you should see Wheeler under the "Administered by You" tab
+in the Endpoints page of the Globus web app. If you click on Wheeler you
+should be able to browse your Wheeler files in the web view. Note that
+unless you disown the `globusconnectpersonal` process or run it in GNU
+screen you will need to remain logged into Wheeler during the transfer.
+You will get transfer speeds from 5-10MB/s, though at the start of the
+transfer it will be closer to 1MB/s.
+
+After you are done transferring data you can stop the server
+with`$ globusconnectpersonal -stop
+`
+
+## Admins
+
+To contact fellow admins email `wheeler-help@caltech.edu`.
+
+### Add Temporary Queues/Partitions
+
+Slurm calls queues "partitions". Partitions are assigned nodes, allowed
+groups/users, time limits, etc. To set up a temporary partition for only
+some users it is easiest to leave the existing partitions as they are
+and use a reservation to block off the desired nodes. What the overall
+procedure looks like is:
+
+1.  Set up a new partition with the desired time limits, etc. (all users
+    is fine here). Choose whichever nodes you want to have in the
+    partition. You can check the queue for nodes that will be available
+    soon and grab those.
+2.  Set up a reservation on the same nodes specifying which users you
+    want to be able to run on the reservation. Make sure that you set
+    the flag `IGNORE_JOBS`, which tells Slurm not to kill any jobs
+    currently using those nodes but to not allow anyone to allocate the
+    nodes.
+3.  Have users submit jobs to the new partition specifying both the
+    partition and reservation. The flags for this are
+    `-p PARTITION_NAME --reservation RESERVATION_NAME`. The reservation
+    name will be the name of the first user of the reservation followed
+    by `_` followed by a number. If no users are specified when the
+    reservation is created it will be named `root_NUMBER`.
+
+**Note:** you can update the partition and reservation later in any way
+you want, you do not need to recreate it.
+
+Now for the more detailed instructions.
+
+1.  To create a new partition run
+    `sudo scontrol create partition PartitionName=PARTITION_NAME Default=no Nodes=LIST_OF_NODES MaxTime=MAX_TIME`.
+    The `LIST_OF_NODES` can be a comma separated list including a range,
+    e.g. `wheeler001,wheeler012,wheeler[013-025]`. The `MAX_TIME` can be
+    in the format `day:hours:minutes:seconds` or `UNLIMITED`. For more
+    details see the [scontrol
+    documentation](https://slurm.schedmd.com/scontrol.html) section on
+    `SPECIFICATIONS FOR CREATE, UPDATE, AND DELETE COMMANDS, PARTITIONS`.
+2.  Next we want to reserve the nodes so that only the users we want can
+    run on them. This is also done using the `scontrol` command. To
+    create the reservation use
+    `sudo scontrol create reservation Reservation=RESERVATION_NAME StartTime=HH:MM:SS Duration=HH:MM:SS Flags=SPEC_NODES,OVERLAP,IGNORE_JOBS Nodes=NODE_LIST`.
+    Instead of supplying a node list, the Slurm documentation says you
+    can also add the flag `PART_NODES` and specify
+    `PartitionName=PARTITION_NAME` to have the nodes associated with a
+    specific partition control the nodes of the reservation.
+3.  Finally, any user who wants to run on the new partition and
+    reservation will need to set `#SBATCH -p PARTITION_NAME` and
+    `#SBATCH --reservation RESERVATION_NAME` in the Slurm submit script.
+
+### Unusable Nodes in DRAIN State
+
+When a node is put up for maintenance it gets put into a `DRAIN` state
+so that no new jobs are run on the node. Sometimes the state isn't
+cleared properly. To check the state of a node run
+`scontrol show node NODE_NAME` where `NODE_NAME` would be, for example,
+`wheeler008`. To check the reason why a node is in a `DRAIN` state run
+`sinfo -R`. To bring a node out of a `DRAIN` state run
+`scontrol update NodeName=NODE_NAME State=UNDRAIN` where the `NODE_NAME`
+would be, for example, `wheeler008`.
+
+### Job stuck in CG State/Node stuck in comp state
+
+Sometimes jobs get stuck as they are completing and will hang in the CG
+state. The only solution I've found is SSHing to the compute node(s) and
+running `systemctl restart slurmd`. Note that this will take a few
+minutes to complete and your terminal will be "stuck" waiting.
+
+### Reviving DOWN nodes
+
+Compute nodes can go down for a variety of reasons. If there is a
+hardware issue then someone on the Caltech HPC team must revive the
+node. However, often a node goes down because of some issue with the
+slurm daemon, slurmd on the node. There is slurm documentation on this
+at: <https://slurm.schedmd.com/troubleshoot.html#nodes> However, there
+are a few subtle differences. To restart the slurm daemon on the node
+you must run `systemctl restart slurmd` instead of the `/etc/init.d/...`
+in the slurm manual. It might take a while to restart the daemon (a
+minute or two), or you may need to kill the process manually and then
+run `systemctl start slurmd`. You can then log out of the compute node
+and set the node back to IDLE by running
+`sudo scontrol update NodeName=wheeler019 State=IDLE Reason="Start node"`.
+The node will be in the `IDLE*` state, where the `*` means the node is
+"unreachable". This is because it might take a few (10-20) minutes for
+slurm to realize the node has returned. The node may even go back to a
+`DOWN*` for a bit before returning to service.
+
+### Config and log locations
+
+The slurm conf file is located at `/etc/slurm/slurm.conf`. The CTLD log
+is located at `/var/log/slurm/slurmctld.log`. The daemon log file is
+located at `/var/log/slurm/slurm.log`. However, the log files seem to
+not always be written (Nils D. doesn't understand this).
+
+### Building Singularity
+
+Singularity needs to be built as root in order for it to work properly,
+but also requires the Go compiler. To build Go follow the installation
+instructions in the Singularity dox. On Wheeler Go was installed inside
+`/usr/local/go` using
+
+    export VERSION=1.13.7 OS=linux ARCH=amd64
+    wget https://dl.google.com/go/go$VERSION.$OS-$ARCH.tar.gz
+    tar xzf go$VERSION.$OS-$ARCH.tar.gz
+
+Note that Go does not need to be installed as root. The Go directory was
+then renamed to being `$VERSION` so that multiple compiler versions can
+be supported via modules. The module was set up in
+`/usr/local/Modules/modulefiles/compilers/go/$VERSION`. Only the `bin`
+directory needs to be appended to the path in the module file.
+
+Singularity was built into `/usr/local/singularity` using
+
+    sudo su
+    export VERSION=3.5.2
+    wget https://github.com/sylabs/singularity/releases/download/v${VERSION}/singularity-${VERSION}.tar.gz
+    tar -xzf singularity-${VERSION}.tar.gz
+    cd ./singularity
+    ./mconfig --prefix=/usr/local/singularity/${VERSION}
+    cd ./builddir
+    make
+    make install
+
+Note that the `sudo su` at the beginning is necessary to set up
+Singularity correctly because it needs to be built as root. The
+Singularity module file is in
+`/usr/local/Modules/modulefiles/tools/singularity/$VERSION`. Only the
+`bin` directory needs to be appended to the path in the module file.
+
+### Mathematica
+
+Mathematica can be run on wheeler by running
+`module load mathematica/11.0` and then executing the command `math`.
