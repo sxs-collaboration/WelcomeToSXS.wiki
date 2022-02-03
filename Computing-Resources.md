@@ -23,6 +23,8 @@ Etiquette for working on wheeler:
 * There are a few *debug nodes*: compute nodes with a 2-hour time limit. These should be used for small parallel debugging/test jobs. The idea of the small time limit is so that the debug nodes will become available rather soon even if they are currently in use.
 * Each user has access to two filesystems: /home/\<username> (where you are when you log in), and /panfs/ds08/sxs/\<username>. Your /home directory is for compiling and other tasks without large data sets or massively parallel writes. Please run parallel jobs in your /panfs directory, which is large and is optimized for being written to by many cores simultaneously.
 
+More complete details about wheeler can be found [here](/sxs-collaboration/WelcomeToSXS/wiki/Wheeler).
+
 ## Caltech Resnick High Performance Computing Center
 
 https://www.hpc.caltech.edu/
