@@ -1,1 +1,1 @@
-Add links to catalog here
+Public access to the SXS catalog is accomplished using the SXS python module.
