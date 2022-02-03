@@ -1,6 +1,7 @@
 # SXS Simulation annex
 
 Low-level access to the SXS catalog (e.g. for adding new simulations) is done through the SimAnnex and CCEAnnex git-annex repositories.
+If you need permission to SimAnnex, contact any of the gitolite-admins (Mark, Larry, Harald, etc.).
 
 ## git-annex
 
@@ -15,3 +16,22 @@ You can get an up-to-date version on linux machines using
 wget https://downloads.kitenet.net/git-annex/linux/current/git-annex-standalone-amd64.tar.gz
 tar xf git-annex-standalone-amd64.tar.gz
 ```
+
+## Setting up SimAnnex
+
+```
+git clone git@sxs-archive.tapir.caltech.edu:SimAnnex
+cd SimAnnex/
+make init     # Does `git annex init` and all other initialization things.
+```
+
+To easily access data by SXSId do: 
+```
+make links
+```
+
+This will create two directories, PrivateLinks and PublicLinks, with symbolic links to different SXSIds.
+
+## Setting up CCEAnnex
+
+The procedure is identical to that of setting up SimAnnex except replace `SimAnnex` with `CCEAnnex` everywhere
