@@ -18,7 +18,7 @@ wget https://downloads.kitenet.net/git-annex/linux/current/git-annex-standalone-
 tar xf git-annex-standalone-amd64.tar.gz
 ```
 
-For our compute clusters, someone has usually installed git-annex, so just use that one. [BFI](https://github.com/sxs-collaboration/BFI) will automatically find and load git-annex on most of our machines.  If you need to do it by hand, here are commands to load git-annex for various machines:
+For our compute clusters, someone has usually installed git-annex, so use that copy. [BFI](https://github.com/sxs-collaboration/BFI) will automatically find and load git-annex on most of our machines.  If you need to do it by hand, here are commands to load git-annex for various machines:
  * wheeler: `module load git-annex/6.20170214`
  * stampede2: `source /home1/00207/ux450022/load_git_annex.src`
  * frontera: `source /home1/00207/ux450022/load_git_annex.src`
