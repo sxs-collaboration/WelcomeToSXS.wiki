@@ -62,4 +62,4 @@ git annex drop <path>
 
 ## Add new data to SimAnnex and CCEAnnex
 
-Please use [BFI](https://github.com/sxs-collaboration/BFI/wiki/Instructions-For-Users) to do this.
+Please use [BFI](https://github.com/sxs-collaboration/BFI/wiki/Archiving-Runs) to do this.
