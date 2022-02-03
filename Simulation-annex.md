@@ -25,7 +25,7 @@ For our compute clusters, someone has usually installed git-annex, so just use t
  * bridges2: `source /jet/home/mscheel/load_git_annex.src`
  * expanse: `source /home/ux450022/load_git_annex.src`
 
-## Setting up SimAnnex
+## Set up a local copy of SimAnnex
 
 ```
 git clone git@sxs-archive.tapir.caltech.edu:SimAnnex
@@ -40,9 +40,9 @@ make links
 
 This will create two directories, PrivateLinks and PublicLinks, with symbolic links to different SXSIds.
 
-## Setting up CCEAnnex
+## Set up a local copy of CCEAnnex
 
-The procedure is identical to that of setting up SimAnnex except replace `SimAnnex` with `CCEAnnex` everywhere
+The procedure is identical to that of setting up a local copy of SimAnnex except replace `SimAnnex` with `CCEAnnex` everywhere
 
 ## Copy data from SimAnnex (or CCEAnnex) to your local machine
 git-annex works differently than plain git: the large files are copied only if you request them individually using `git annex get` (this is a good thing!  You don't want `git clone` trying to copy 50TB to your laptop!)
