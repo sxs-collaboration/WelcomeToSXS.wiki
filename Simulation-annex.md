@@ -37,13 +37,13 @@ This will create two directories, PrivateLinks and PublicLinks, with symbolic li
 The procedure is identical to that of setting up SimAnnex except replace `SimAnnex` with `CCEAnnex` everywhere
 
 ## Copy data from SimAnnex (or CCEAnnex) to your local machine
-git-annex works differently than git: the large files are copied only if you request them (this is a good thing!  You don't want `git clone` trying to copy 50TB to your laptop!)
+git-annex works differently than plain git: the large files are copied only if you request them individually using `git annex get` (this is a good thing!  You don't want `git clone` trying to copy 50TB to your laptop!)
 
 To copy the data onto your local machine, from within the local git repository you set up above, do the following:
 ```
 git pull --rebase
 git annex merge        # updates the git-annex branch, so your repo knows where all the data is
-git annex get <path>   # this command is recursive if <path> is a directory
+git annex get <path>   # this command is recursive if <path> is a directory, so only run on files/dirs you need or you will fill your disk.
 ```
 
 When you are done with the local files, do the following to remove the local copy:
