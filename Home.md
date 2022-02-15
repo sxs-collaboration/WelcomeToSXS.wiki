@@ -32,10 +32,11 @@ If you would like to use SXS computing resources such as wheeler, see [the compu
 ### I want to use or help develop ...
 * [The SXS Catalog of binary waveforms](SXS-Catalog)
 * [SpEC](SpEC) for simulating spacetimes (including merging BH and NS)
-* [SpECTRE](SpECTRE) for simulating spacetimes (presently in development!) 
+* [SpECTRE](SpECTRE) for simulating spacetimes (presently in development!)
+* [SimAnnex](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Simulation-annex) for accessing NR simulations.
 * [scri](scri) for analyzing waveforms
 * [qnm](qnm-(quasinormal-mode-package)) for computing quasi-normal modes
-* [Surrogate models](Surrogate-models) to quickly produce gravitational waveforms
+* [Surrogate models](https://vijayvarma392.github.io/SurrogateMovie/) to quickly produce gravitational waveforms
 
 ### I want to meet up with other SXS people ...
 
