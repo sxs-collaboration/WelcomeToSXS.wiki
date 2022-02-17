@@ -5,7 +5,7 @@ The symptom of most ssh problems is that you are asked for a password that doesn
 git@sxs-archive.tapir.caltech.edu's password:
 ```
 
-## ssh-add -l
+## Troubleshooting ssh problems with ssh-add -l
 
 The first thing I try is typing `ssh-add -l` (where the last character is a lowercase L, not the number 1).  The output should be something like
 ```
