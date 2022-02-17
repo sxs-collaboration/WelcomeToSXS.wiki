@@ -13,7 +13,7 @@ The first thing I try is typing `ssh-add -l` (where the last character is a lowe
 ```
 which identifies a key that your ssh agent holds.  If it says something along the lines of`The agent has no identities` then it is usually one of two problems:
   1. If `ssh-add -l` fails on a machine you are physically touching, then the problem is that you have not enabled your key by typing in a passphrase since the last time you logged in. To fix this, type `ssh-add` and it will prompt you for a passphrase and enable your key.
-  2. If `ssh-add -l` fails on a remote machine (i.e. one that you are not physically touching), then either you have not enabled your key on your *local* machine (i.e. case 1. above, so check `ssh-add -l` on your local machine), or you don't have ssh forwarding working correctly. The usual fix for ssh forwarding problems is to add `ForwardAgent yes` to your `$HOME/.ssh/config` **on your local machine**.  For example:
+  2. If `ssh-add -l` fails on a remote machine (i.e. one that you are not physically touching), then either you have not enabled your key on your *local* machine (i.e. case 1. above, so check `ssh-add -l` on your local machine), or you don't have ssh-agent forwarding working correctly. The usual fix for ssh-agent forwarding problems is to add `ForwardAgent yes` to your `$HOME/.ssh/config` **on your local machine**.  For example:
 
         ```
         Host frontera
