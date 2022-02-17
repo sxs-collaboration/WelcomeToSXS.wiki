@@ -63,4 +63,5 @@ git annex drop <path>
 
 ## Add new data to SimAnnex and CCEAnnex
 
-Please use [BFI](https://github.com/sxs-collaboration/BFI/wiki/Archiving-Runs) to do this.
+Please use [BFI](https://github.com/sxs-collaboration/BFI/wiki/Archiving-Runs) to do this.  
+But if you **really** need to do something manually, you **really** know what you are doing, see [SimAnnex_old_wiki](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/simulation_annex.md#to-addmodify-data-to-the-annex-server).
