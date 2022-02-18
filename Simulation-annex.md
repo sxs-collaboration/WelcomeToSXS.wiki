@@ -32,7 +32,7 @@ git clone git@sxs-archive.tapir.caltech.edu:SimAnnex
 cd SimAnnex/
 make init     # Does `git annex init` and all other initialization things.
 ```
-(Did `git clone` ask for a password? [Check your ssh](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting))
+(:warning: Did `git clone` ask for a password? [Check your ssh.](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) Try `ssh git@sxs-archive.tapir.caltech.edu`: If it asks for a password, your ssh is still wrong.  If it gives you a list of repos you have access to but SimAnnex doesn't have the correct permissions, contact Mark, Larry, or Harald. )
 
 To easily access data by SXSId do: 
 ```
