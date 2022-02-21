@@ -6,6 +6,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | ADM | Arnowitt-Deser-Misner, typically refers to the formulation of Einstein's equations |
 | AH | Apparent horizon |
 | AMR | Adaptive mesh refinement |
+| APS | American Physical Society (may also refer to the APS April Meeting) |
 | BBH | Binary black hole |
 | BC | Boundary condition |
 | BHNS | Black hole neutron star binary; LIGO folks like using NSBH but they are wrong. |
@@ -25,6 +26,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | FOTSOS | First-order time second-order space - refers to a type of evolution system |
 | FV | Finite volume |
 | GH | Generalized harmonic - Evolution system used by SpEC and SpECTRE to solve the Einstein equations |
+| GRHD | General Relativistic Hydrodynamics |
 | GRMHD | General Relativistic Magnetohydrodynamics |
 | GW | Gravitational wave |
 | hp-adaptivity | another name for adaptive mesh refinement. `h` stands for mesh size while `p` for the order of the scheme |
