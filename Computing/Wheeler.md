@@ -465,3 +465,22 @@ Singularity module file is in
 
 Mathematica can be run on wheeler by running
 `module load mathematica/11.0` and then executing the command `math`.
+
+## Building OpenMPI
+The supplied OpenMPI 2.x seem to have bugs in them. An OpenMPI 4.1.2 module is supplied that seems to resolve the issues. You must first build UCX (https://github.com/openucx/ucx). On Wheeler we have 1.12.1. Note that 1.8 contains a "catastrophic" bug. Once UCX is built, you can build OpenMPI 4.1.2 using:
+```
+./configure --prefix=/usr/local/openmpi/4.1.2 \
+            --with-ucx=/usr/local/ucx/1.12.1 \
+            --without-verbs --enable-mca-no-build=btl-uct
+
+make -j12 && make install
+```
+The module must also set the environment variable:
+```
+setenv» UCX_NET_DEVICES mlx4_0:1
+```
+This forces OpenMPI to use the Mellanox InifiniBand rather than ethernet. Finally, in the `etc/openmpi-mca-params.conf` file of the OpenMPI install directory add
+```
+pml = ucx
+```
+to have OpenMPI always use UCX as the backend.
