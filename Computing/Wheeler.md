@@ -479,3 +479,4 @@ After the user is done with ASAN someone with root privileges should SSH back in
 ```
 echo 0 > /proc/sys/vm/overcommit_memory
 ```
+Jobs can request specific nodes using e.g. `--nodelist=wheeler001,wheeler002`.
