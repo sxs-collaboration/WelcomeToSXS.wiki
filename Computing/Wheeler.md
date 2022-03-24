@@ -466,21 +466,16 @@ Singularity module file is in
 Mathematica can be run on wheeler by running
 `module load mathematica/11.0` and then executing the command `math`.
 
-## Building OpenMPI
-The supplied OpenMPI 2.x seem to have bugs in them. An OpenMPI 4.1.2 module is supplied that seems to resolve the issues. You must first build UCX (https://github.com/openucx/ucx). On Wheeler we have 1.12.1. Note that 1.8 contains a "catastrophic" bug. Once UCX is built, you can build OpenMPI 4.1.2 using:
+## Address Sanitizer
+The address sanitizer tries to allocate a huge amount of memory at the beginning of the process. It won't actually use all of it, but some of it. My guess is this is to ensure that it won't run out of memory during memory diagnostics. If `vm.overcommit_memory` is set to `2` then ASAN won't work. You can check this by running:
 ```
-./configure --prefix=/usr/local/openmpi/4.1.2 \
-            --with-ucx=/usr/local/ucx/1.12.1 \
-            --without-verbs --enable-mca-no-build=btl-uct
-
-make -j12 && make install
+cat /proc/sys/vm/overcommit_memory
 ```
-The module must also set the environment variable:
+If this is set to 2, you won't be able to run ASAN. If you have root privileges (or know someone who does and have a good reason to get this _temporarily_ changed) then the person with root privileges can `sudo ssh` into the nodes you want to use and run:
 ```
-setenv» UCX_NET_DEVICES mlx4_0:1
+echo 0 > /proc/sys/vm/overcommit_memory
 ```
-This forces OpenMPI to use the Mellanox InifiniBand rather than ethernet. Finally, in the `etc/openmpi-mca-params.conf` file of the OpenMPI install directory add
+After the user is done with ASAN someone with root privileges should SSH back into the nodes and do
 ```
-pml = ucx
+echo 0 > /proc/sys/vm/overcommit_memory
 ```
-to have OpenMPI always use UCX as the backend.
