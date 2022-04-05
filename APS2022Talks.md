@@ -10,8 +10,11 @@ If you plan to submit an abstract, please list your name, institution, and title
   A Spherical Black Hole Gauge Transformation in SpECTRE
 * Tia Martineau (University of New Hampshire):<br>
   High-accuracy waveforms for black hole-neutron star systems
+* William Throwe (Cornell):<br>
+  Evolution of a magnetized accretion disk using SpECTRE
   
 
 People attending:
 * Nils Deppe
 * Keefe Mitman
+* William Throwe
