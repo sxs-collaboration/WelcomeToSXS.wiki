@@ -9,3 +9,6 @@ If you plan to submit an abstract, please list your name, institution, and title
 * Marlo Morales (California State University, Fullerton):<br>
   A Spherical Black Hole Gauge Transformation in SpECTRE
   
+
+People attending:
+* Nils Deppe
