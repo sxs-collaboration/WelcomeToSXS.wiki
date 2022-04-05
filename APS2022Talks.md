@@ -12,10 +12,12 @@ If you plan to submit an abstract, please list your name, institution, and title
   High-accuracy waveforms for black hole-neutron star systems
 * William Throwe (Cornell):<br>
   Evolution of a magnetized accretion disk using SpECTRE
-  
+* Francois Foucart (UNH): <br>
+  Monte-Carlo transport in neutron star merger simulations
 
 People attending:
 * Nils Deppe
 * Keefe Mitman
 * William Throwe
 * Masha Okounkova (won't be attending but lives in New York City, so can come to dinner / lunch)
+* Francois Foucart
