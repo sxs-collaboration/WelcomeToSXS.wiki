@@ -12,3 +12,4 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 People attending:
 * Nils Deppe
+* Keefe Mitman
