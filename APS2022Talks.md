@@ -18,3 +18,4 @@ People attending:
 * Nils Deppe
 * Keefe Mitman
 * William Throwe
+* Masha Okounkova (won't be attending but lives in New York City, so can come to dinner / lunch)
