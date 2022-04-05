@@ -8,7 +8,7 @@ If you plan to submit an abstract, please list your name, institution, and title
   Comparison of shock capturing schemes for the discontinuous Galerkin method in GRMHD
 * Marlo Morales (California State University, Fullerton):<br>
   A Spherical Black Hole Gauge Transformation in SpECTRE
-* Tia Martineau (University of New Hampshire)
+* Tia Martineau (University of New Hampshire):<br>
   High-accuracy waveforms for black hole-neutron star systems
   
 
