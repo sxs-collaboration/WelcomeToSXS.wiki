@@ -22,3 +22,4 @@ People attending:
 * Masha Okounkova (won't be attending but lives in New York City, so can come to dinner / lunch)
 * Francois Foucart
 * Leo Stein
+* Yoonsoo Kim
