@@ -2,6 +2,7 @@
 
 If you plan to submit an abstract, please list your name, institution, and title here:
 
+* Geoffrey Lovelace, CSU Fullerton, Status of binary-black-hole simulations with SpECTRE”
 * Keefe Mitman (CalTech):<br>
   The Importance of BMS Frames for Gravitational Wave Modeling
 * Yoonsoo Kim (Caltech):<br>
