@@ -15,6 +15,8 @@ If you plan to submit an abstract, please list your name, institution, and title
   Evolution of a magnetized accretion disk using SpECTRE
 * Francois Foucart (UNH): <br>
   Monte-Carlo transport in neutron star merger simulations
+* Tousif Islam (UMass Dartmouth): <br>
+  Re-analyzing GWTC-3 events with a numerical relativity surrogate waveform model
 
 People attending:
 * Nils Deppe
@@ -24,3 +26,4 @@ People attending:
 * Francois Foucart
 * Leo Stein
 * Yoonsoo Kim
+* Tousif Islam
