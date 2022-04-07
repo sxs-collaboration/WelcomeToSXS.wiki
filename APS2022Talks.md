@@ -17,6 +17,8 @@ If you plan to submit an abstract, please list your name, institution, and title
   Monte-Carlo transport in neutron star merger simulations
 * Tousif Islam (UMass Dartmouth): <br>
   Re-analyzing GWTC-3 events with a numerical relativity surrogate waveform model
+* Lorena Magaña Zertuche (Univ. of Mississippi): <br>
+  High Precision Multimode Ringdown Fitting
 
 People attending:
 * Nils Deppe
@@ -27,3 +29,4 @@ People attending:
 * Leo Stein
 * Yoonsoo Kim
 * Tousif Islam
+* Lorena Magaña Zertuche
