@@ -30,3 +30,4 @@ People attending:
 * Yoonsoo Kim
 * Tousif Islam
 * Lorena Magaña Zertuche
+* Larry Kidder
