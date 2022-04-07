@@ -31,3 +31,4 @@ People attending:
 * Tousif Islam
 * Lorena Magaña Zertuche
 * Larry Kidder
+* Jooheon Yoo
