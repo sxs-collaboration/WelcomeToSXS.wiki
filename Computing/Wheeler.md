@@ -482,3 +482,58 @@ echo 2 > /proc/sys/vm/overcommit_memory
 Jobs can request specific nodes using e.g. `--nodelist=wheeler001,wheeler002`.
 
 Some info at: https://github.com/google/sanitizers/wiki/AddressSanitizer (search for `overcommit`)
+
+### Measuring MPI Performance
+
+Depending on the exact MPI installation different hardware backends can be used, with extremely different performance characteristics. When testing an MPI installation, be it an existing module on a system or an installation you are doing, it is important to understand the performance characteristics of the MPI library. Ohio State University, who developed MPICH, has created a set of benchmarks to test the performance of an MPI library. The OSU microbenchmarks are available [here](https://ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/). Below is a plot and the row data of latency and bandwidth measurements on Wheeler. The OpenMPI installation uses [UCX](https://github.com/openucx/ucx), but UCX has some bug in it that prevents Charm++ from running properly. However, UCX is generally one of or the fastest layer to use.
+
+![WheelerLatency](https://user-images.githubusercontent.com/13531030/162264928-25d84384-b704-454a-8707-1f1cc7ac3e78.png)
+
+![WheelerBandwidth](https://user-images.githubusercontent.com/13531030/162264979-390bb5bb-30d7-4238-8108-5b4634af4c72.png)
+
+
+```
+# 0: Packet size
+# 1: OpenMPI bandwidth (MB/s)
+# 2: IntelMPI Bendwidth (MB/s)
+# 3: OpenMPI latency (us)
+# 4: IntelMPI latency (us)
+#
+# Theoretical max on Wheeler with
+# Mellanox SX6025 FDR IB Switch (oPSE) is 7168 MB/s
+#
+# Switch details at:
+# https://network.nvidia.com/related-docs/prod_ib_switch_systems/PB_SX6025.pdf
+#
+# Data obtained used OSU microbenchmarks:
+# ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/
+#
+# OpenMPI launch command:
+#  mpirun -mca btl ^openib -mca pml ucx -x UCX_NET_DEVICES=mlx4_0:1 ...
+#
+# IntelMPI launch command:
+#  mpiexec ...
+1                       2.41     2.08    1.87    2.26
+2                       5.09     4.09    1.80    2.25
+4                      10.30     8.20    1.77    2.25
+8                      20.51    16.99    1.77    2.25
+16                     41.18    32.33    1.77    2.89
+32                     81.40    63.46    1.78    2.89
+64                    159.45   129.67    1.80    2.89
+128                   315.03   255.52    1.87    2.93
+256                   601.62   494.53    1.97    3.01
+512                  1135.19   984.94    2.08    3.13
+1024                 1944.95  1808.88    2.34    3.44
+2048                 3102.21  2976.16    2.87    3.94
+4096                 5274.20  4399.81    3.22    4.40
+8192                 6083.76  5462.46    3.90    5.33
+16384                6204.29  5607.61    5.31    6.90
+32768                6309.14  5855.47    7.94    9.78
+65536                6361.18  5932.48   13.21   15.32
+131072               6368.93  5959.46   23.47   26.48
+262144               5994.83  5209.34   43.75   46.89
+524288               5927.50  5531.01   84.67   88.26
+1048576              5891.17  5670.04  166.84  170.65
+2097152              5878.14  5733.51  331.00  335.70
+4194304              5853.38  5554.40  659.37  665.51
+```
