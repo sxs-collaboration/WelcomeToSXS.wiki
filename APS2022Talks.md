@@ -19,6 +19,8 @@ If you plan to submit an abstract, please list your name, institution, and title
   Re-analyzing GWTC-3 events with a numerical relativity surrogate waveform model
 * Lorena Magaña Zertuche (Univ. of Mississippi): <br>
   High Precision Multimode Ringdown Fitting
+* Sizheng Ma (Caltech): <br>
+  Relativistic effects on neutron star fundamental-mode dynamical tides
 
 People attending:
 * Nils Deppe
@@ -32,3 +34,4 @@ People attending:
 * Lorena Magaña Zertuche
 * Larry Kidder
 * Jooheon Yoo
+* Sizheng Ma
