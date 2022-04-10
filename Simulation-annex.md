@@ -10,13 +10,22 @@ SimAnnex and CCEAnnex use [git-annex](http://git-annex.branchable.com), which al
 #### :warning: Warning! Do not use git-annex version 7 if it is less than 7.20191024 !
 Version 7.x of git-annex broke our workflow (it changed the behavior of `git add`). `git add` was later reverted to its original behavior in git-annex 7.20191024.  So please type `git annex version` and if the version is 7.x and younger than 7.20191024, do not use it; instead upgrade to at least 7.20191024 or downgrade to version 6.x or 5.x
 
-#### installation
+#### Installation
+
+##### Linux
 To install git-annex, usually `apt`, `yum`, or the equivalent will work (but **check the version**).
 You can get an up-to-date version on linux machines using
 ```
 wget https://downloads.kitenet.net/git-annex/linux/current/git-annex-standalone-amd64.tar.gz
 tar xf git-annex-standalone-amd64.tar.gz
 ```
+
+##### MacOs
+```
+brew install git-annex
+```
+
+##### HPC
 
 For our compute clusters, someone has usually installed git-annex, so use that copy. [BFI](https://github.com/sxs-collaboration/BFI) will automatically find and load git-annex on most of our machines.  If you need to do it by hand, here are commands to load git-annex for various machines:
  * wheeler: `module load git-annex/6.20170214`
