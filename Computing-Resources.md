@@ -14,7 +14,7 @@ Once you have an account, you can ssh into `wheeler.caltech.edu` from the termin
 
 substituting in your username (note that you can also add wheeler to your `.ssh/config` file to make the login process easier).
 
-There are detailed instructions about wheeler on [this wiki](https://wiki.black-holes.org/howto/wheeler/general_info?s[]=wheeler) (you will need to a member of the [SXS Github](SXS-Github-Group) to gain access). 
+There are detailed instructions about wheeler on [this wiki](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Wheeler). 
 
 Etiquette for working on wheeler:
 * Wheeler consists of many *nodes* (think of a node as a separate computer; nodes are linked together). One node (the one you login to) is the *head node* and should be used only for compiling, launching jobs, and running small non-intense tests.  We all share the head node so one person can slow it down for everyone.
