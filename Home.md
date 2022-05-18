@@ -31,6 +31,8 @@ If you would like to use SXS computing resources such as wheeler, see [the compu
 * [LIGO and Waveforms](LIGO-and-Waveforms)
 
 ### I want to use or help develop ...
+
+* [Projects wiki](https://github.com/sxs-collaboration/projects-sxs/wiki): We have a separate private wiki for tracking what projects are/were in progress
 * [The SXS Catalog of binary waveforms](SXS-Catalog)
 * [SpEC](SpEC) for simulating spacetimes (including merging BH and NS)
 * [SpECTRE](SpECTRE) for simulating spacetimes (presently in development!)
