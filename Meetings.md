@@ -11,6 +11,10 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
+* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
+  Mondays 13:00 ET (10:00 PT)
+  - Cornell undergrad visualization team.
+
 * [SpEC Hydro:](https://meet.google.com/cao-aduv-pou)
   Mondays 14:00 ET (11:00 PT)
   [(Wiki)](https://wiki.black-holes.org/hydro_meetings/home)
@@ -22,13 +26,17 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Tuesdays 14:00 ET (11:00 PT)
+  Tuesdays 13:00 ET (10:00 PT)
   - Cornell undergrad visualization team.
 
 * [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) 
   Wednesdays 11:00 ET (08:00 PT)
   [(Wiki)](https://github.com/sxs-collaboration/vacuum-call-notes)
   - Discussion of issues related to BBH simulations with SpEC.
+
+* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
+  Wednesdays 13:00 ET (10:00 PT)
+  - Cornell undergrad visualization team.
 
 * [SXS Executive Committee: ](https://meet.google.com/war-hokn-rhj)
   Wednesdays 13:30 ET (10:30 PT) 
@@ -44,7 +52,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Thursdays 14:00 ET (11:00 PT) 
+  Fridays 13:30 ET (10:30 PT) 
   - Cornell undergrad visualization team.
 
 Note that some google meet links are used for more than one meeting. Also, the links are always open, so people are welcome to hop into a link to discuss things, at times when a meeting is not scheduled.
