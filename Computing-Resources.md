@@ -49,6 +49,7 @@ https://www.hpc.caltech.edu/
 ## Frontera
 
 [User guide](https://frontera-portal.tacc.utexas.edu/user-guide/)
+
 To get an account send Larry Kidder your TACC User Portal username (not your XSEDE User Portal username)
 
 ### Allocation
@@ -68,6 +69,7 @@ We can use the directory `/scratch3/projects/sxs` which is not purged.
 [User guide](https://www.sdsc.edu/support/user_guides/expanse.html)
 
 This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+
 To get an account let your advisor know your XSEDE User Portal username
 
 ### Allocation
@@ -78,6 +80,7 @@ As of June 15 2022, we have 4.5 M CPU-hours remaining out of our 9.77M CPU-hour 
 [User guide](https://www.psc.edu/resources/bridges-2/user-guide-2)
 
 This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+
 To get an account let your advisor know your XSEDE User Portal username
 
 ### Allocation
@@ -88,6 +91,7 @@ As of June 15 2022, we have 3.6 M CPU-hours remaining out of our 5.3M CPU-hour a
 [User guide](https://portal.tacc.utexas.edu/user-guides/stampede2)
 
 This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+
 To get an account let your advisor know your XSEDE User Portal username
 
 ### Allocation
@@ -98,6 +102,7 @@ As of June 15 2022, we have 60k node-hours remaining out of our 65k node-hour al
 [User guide](https://www.rcac.purdue.edu/knowledge/anvil)
 
 This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+
 To get an account let your advisor know your XSEDE User Portal username
 
 ### Allocation
