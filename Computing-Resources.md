@@ -67,7 +67,7 @@ https://www.sdsc.edu/support/user_guides/expanse.html
 This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
 
 ### Allocation
-As of Feb 02 2022, we have 0 CPU-hours remaining out of our 5.77M CPU-hour allocation which expires Sep 30 2022.
+As of June 15 2022, we have 4.5 M CPU-hours remaining out of our 9.77M CPU-hour allocation which expires Sep 30 2022.
 
 ## Bridges2
 
@@ -76,7 +76,7 @@ https://www.psc.edu/resources/bridges-2/user-guide-2
 This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
 
 ### Allocation
-As of Feb 02 2022, we have 0 CPU-hours remaining out of our 1.3M CPU-hour allocation which expires Sep 30 2022.
+As of June 15 2022, we have 3.6 M CPU-hours remaining out of our 5.3M CPU-hour allocation which expires Sep 30 2022.
 
 ## Stampede2
 
@@ -85,4 +85,4 @@ https://portal.tacc.utexas.edu/user-guides/stampede2
 This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
 
 ### Allocation
-As of Feb 02 2022, we have 22k node-hours remaining out of our 25k node-hour allocation which expires Sep 30 2022.
+As of June 15 2022, we have 60k node-hours remaining out of our 65k node-hour allocation which expires Sep 30 2022.
