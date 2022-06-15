@@ -48,9 +48,12 @@ https://www.hpc.caltech.edu/
 
 ## Frontera
 
-https://frontera-portal.tacc.utexas.edu/user-guide/
+[User guide](https://frontera-portal.tacc.utexas.edu/user-guide/)
+To get an account send Larry Kidder your TACC User Portal username (not your XSEDE User Portal username)
+
 ### Allocation
-As of Feb 02 2022, we have 495k node-hours remaining of our 750k node-hour allocation that expires March 30 2022.  This is shared among (currently) 28 users.
+As of Jun 15 2022, we have 323k node-hours remaining of our 330k node-hour allocation that expires May 30 2023.  This is shared among (currently) 45 users.
+
 ### Notes
 
 * Files in the scratch partition on Frontera are purged 10 days after the last time accessing them.
@@ -62,27 +65,40 @@ We can use the directory `/scratch3/projects/sxs` which is not purged.
 
 ## Expanse
 
-https://www.sdsc.edu/support/user_guides/expanse.html
+[User guide](https://www.sdsc.edu/support/user_guides/expanse.html)
 
-This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
+This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+To get an account let your advisor know your XSEDE User Portal username
 
 ### Allocation
 As of June 15 2022, we have 4.5 M CPU-hours remaining out of our 9.77M CPU-hour allocation which expires Sep 30 2022.
 
 ## Bridges2
 
-https://www.psc.edu/resources/bridges-2/user-guide-2
+[User guide](https://www.psc.edu/resources/bridges-2/user-guide-2)
 
-This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
+This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+To get an account let your advisor know your XSEDE User Portal username
 
 ### Allocation
 As of June 15 2022, we have 3.6 M CPU-hours remaining out of our 5.3M CPU-hour allocation which expires Sep 30 2022.
 
 ## Stampede2
 
-https://portal.tacc.utexas.edu/user-guides/stampede2
+[User guide](https://portal.tacc.utexas.edu/user-guides/stampede2)
 
-This is one of the machines accessed through the XSEDE program, https://portal.xsede.org
+This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+To get an account let your advisor know your XSEDE User Portal username
 
 ### Allocation
 As of June 15 2022, we have 60k node-hours remaining out of our 65k node-hour allocation which expires Sep 30 2022.
+
+## Anvil
+
+[User guide](https://www.rcac.purdue.edu/knowledge/anvil)
+
+This is one of the machines accessed through the [XSEDE program](https://portal.xsede.org)
+To get an account let your advisor know your XSEDE User Portal username
+
+### Allocation
+As of June 15 2022, we have 1.4M CPU-hours remaining out of our 1.4M CPU-hour allocation which expires Sep 30 2022.
