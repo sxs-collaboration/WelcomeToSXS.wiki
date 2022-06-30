@@ -41,11 +41,12 @@ You can change the number of processes used on each node by defining
 be a multiple of 24, i.e. you can request a fraction of a node, and the
 time limit cannot exceed 120 minutes for the debug queue.
 
-In order to run an MPI dependent executable, you need to
+In order to run an OpenMPI-dependent executable, you might need to
 
     export I_MPI_PMI_LIBRARY=/usr/lib64/libpmi.so
 
-and you need to prepend srun in front of the executable you run
+and you need to prepend srun in front of the executable you run. You
+shouldn't need this for Intel MPI.
 
 Finally, while `qsub -I -q debug` does work, when the job starts you
 will be placed on the head node and then must SSH into the compute node
