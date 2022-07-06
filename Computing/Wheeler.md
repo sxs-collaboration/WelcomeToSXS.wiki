@@ -53,6 +53,22 @@ will be placed on the head node and then must SSH into the compute node
 allocated. We do not describe how to do this here because the `srun`
 approach is easier and less error-prone.
 
+### Jupyter Notebook
+
+Jupyter notebooks can be launched on Wheeler and then viewed locally on one's desktop via the following.
+
+On Wheeler, ssh into a compute node, and then run:
+
+    jupyter notebook --no-browser --port=<PORT> --ip=0.0.0.0
+
+where <PORT> is the port you would like to be on, e.g., 8888. Locally, run:
+
+    ssh -NfL <PORT>:<NODE>:<PORT> <USERNAME>@wheeler.caltech.edu
+
+where <NODE> is the compute node you ssh'd into on Wheeler, e.g., wheeler014.
+Finally, type `localhost:<PORT>` into your favorite browser. If it asks for a password,
+this is simply the token printed out when running `jupyter notebook` on Wheeler.
+
 #### gdb
 
 Within a single-node interactive job, a multithreaded executable can be
