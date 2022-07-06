@@ -67,7 +67,7 @@ where `<PORT>` is the port you would like to be on, e.g., 8888. Locally, run:
 
 where `<NODE>` is the compute node you ssh'd into on Wheeler, e.g., wheeler014.
 Finally, type `localhost:<PORT>` into your favorite browser. If it asks for a password,
-this is the token printed out when running `jupyter notebook` on Wheeler.
+this is the token printed when running `jupyter notebook` on Wheeler.
 
 #### gdb
 
