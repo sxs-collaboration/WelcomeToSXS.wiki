@@ -10,6 +10,7 @@ Institution key:
 | SSU | Sonoma State University |
 | UIUC | University of Illinois Urbana-Champaign |
 | UW Bothwell | University of Washington - Bothwell |
+| WSU | Washington State University |
 
 | Name  | Pronouns | Position | Institution | PhD Institution / advisor | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
