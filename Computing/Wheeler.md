@@ -159,10 +159,10 @@ it the job would end before the backgrounded tasks completed.
 ### ParaView for Visualizations
 
 ParaView is installed for off-screen rendering using the OSMesa 17.3.3
-backend. Load the ParaView module using `module load paraview/5.6.0`
-(you'll need ParaView 5.6.0 also on your local machine) and if you want
-to run on multiple cores or nodes load the OpenMPI 2.0.1 module using
-`module load openmpi/2.0.1`. ParaView has a python interface, `pvpython`
+backend. Load the ParaView module using `module load paraview/5.10.1`
+(you'll need ParaView 5.10.1 also on your local machine) and if you want
+to run on multiple cores or nodes load the IMPI 2017.1 module using
+`module load impi/2017.1`. ParaView has a python interface, `pvpython`
 and a parallel python interface `pvbatch`. Documentation of the Python
 interface is unfortunately quite sparse, but ParaView has a tracing
 option that will record the python commands corresponding to what you
@@ -257,7 +257,7 @@ specific points so the user receives some feedback. To launch the above
 pvpython script in parallel on 10 cores run:
 
     module purge # Get rid of whatever modules you have loaded
-    module load paraview/5.6.0 openmpi/2.0.1 # Load ParaView and OpenMPI
+    module load paraview/5.10.1 impi/2017.1 # Load ParaView and OpenMPI
     mpirun -n 10 pvbatch ./VisParaView.py
 
 where `VisParaView.py` is the script name on disk. **Please don't run in
@@ -272,12 +272,11 @@ OSMesa and ParaView:
 ### ParaView for Remote Visualizations
 
 ParaView server has support for rendering data on Wheeler and sending
-the results to a local machine for viewing. Start `pvserver` on a
-compute node, let's say \`wheeler052\` as a concrete example. That is,
-submit a job that runs `pvserver` in parallel, e.g. using
-`mpirun -n10 pvserver`. Now start a new SSH connection to Wheeler using:
+the results to a local machine for viewing. Start `pvserver` in serial on the
+login node (`pvserver` does not currently work on the compute nodes), e.g. using
+`pvserver`. Now start a new SSH connection to Wheeler using:
 
-    ssh -L11111:wheeler052:11111 wheeler
+    ssh -L11111:wheeler:11111 wheeler
 
 where the `11111` are the ports the ParaView server and client will use.
 
@@ -296,7 +295,7 @@ due to the amount of data you might be visualizing.
 
 To find out your disk quota on Panasas filesystems (/panfs/ds08/sxs) run
 
-    /usr/local/adm/bin/fs_usage /panfs/ds08/sxs | grep `whoami`
+    /usr/local/adm/bin/fs_usage /panfs/ds09/sxs | grep `whoami`
 
 ## Globus for File Transfers
 
