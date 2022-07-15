@@ -6,7 +6,7 @@ The SpEC code repository is available on [github](https://github.com/sxs-collabo
 
 * For scientific details, a lot of the papers [listed on the numerical relativity page](Numerical-Relativity) describe methods that are used in SpEC. 
 
-* For visualizing SpEC volume data with ParaView, see [this guide](SpEC-Paraview)
+* For visualizing SpEC volume data with ParaView, see [this guide](SpEC-Paraview).
 
 * To contribute to SpEC, see [these instructions](https://github.com/sxs-collaboration/spec/wiki/Contributing-to-SpEC).
 
