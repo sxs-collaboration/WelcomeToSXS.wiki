@@ -7,6 +7,6 @@ _This page has been migrated from the old wiki, so this page is primarily target
   - [[Producing Stills from Vtk Files|paraview_PvdtoStills]]
      * [[Guide: Black Hole Binary Visualization|paraview_PvdtoStills_SurfaceData]]
      * [[Guide: Neutron Star Visualization|paraview_PvdtoStills_VolumeData]]
-  - [[Combining Stills into a Final Movie|paraview_CombiningStills]]
+  - [[Combining Stills into a Final Movie|Paraview: Combining Stills]]
   - [[Posting visualizations to the wiki | paraview_wiki_viz]]
   - [[Walkthroughs of specific visualization tasks | paraview_walkthroughs]]
