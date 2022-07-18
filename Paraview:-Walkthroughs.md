@@ -15,8 +15,8 @@ their data and how to run the script.
 
 ## Vacuum
 
--   [Generating and Plotting Vortex Tendex
-    Lines](Parview: Vortex and Tendex):
+-   [[Generating and Plotting Vortex Tendex
+    Lines | Paraview: Vortex and Tendex]]:
     Generating vortex and tendex lines using inbuilt SpEC observers.
 -   [Horizon surface
     movies](Paraview: Horizon Surfaces):
