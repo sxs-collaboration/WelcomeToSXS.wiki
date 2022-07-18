@@ -107,14 +107,7 @@ cases, it is useful to only plot a constant duration part of the past
 trajectory. For example, if one only shows the last 200M of the
 trajectory, then this is about a quarter of an orbit \~50 orbits before
 merger, but is more than a full orbit near merger; this gives the viewer
-an extra indication that the orbit is speeding up. Here are two example
-images:
-
-<img
-src="/media/documentation/howto/visualization/pvdtostills/frame.0089.png"
-width="400" alt="frame.0089.png" /> <img
-src="/media/documentation/howto/visualization/pvdtostills/frame.0156.png"
-width="400" alt="frame.0156.png" />
+an extra indication that the orbit is speeding up. 
 
 These images were generated from Horizons.h5 and HorizonsDump.h5 as
 follows:
@@ -136,11 +129,7 @@ move off the first time-step.
 
 At this point, you should see the entire previous trajectory in
 Paraview's default (and awful) color-scheme. To continue, set
-custom-range \[-200, 0\] on the colormap. Now open the color-map editor:
-
-<img
-src="/media/documentation/howto/visualization/pvdtostills/colorbar-editor.png"
-width="800" alt="colorbar-editor.png" />
+custom-range \[-200, 0\] on the colormap. Now open the color-map editor
 
 Make the following changes:
 
