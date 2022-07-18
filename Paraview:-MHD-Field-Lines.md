@@ -1,14 +1,7 @@
 # Animating magnetic field lines in a moving fluid
 
 This page will guide you through the process of creating animations of
-magnetic field lines from MHD simulations. The output will look like the
-following:
-
-<video width="640" height="480" controls="controls" loop="loop">
-  <source src="/media/userlogs/curran/curran-journal-20130521-movie-1.mp4" type="video/mp4; codecs=avc1.4D401F" />
-  <source src="/media/userlogs/curran/curran-journal-20130521-movie-1.webm" type="video/webm; codecs=vp8" />
-  <a href="/media/userlogs/curran/curran-journal-20130521-movie-1.mp4">curran-journal-20130521-movie-1.mp4</a>
-</video>
+magnetic field lines from MHD simulations. 
 
 ## Simulation
 
