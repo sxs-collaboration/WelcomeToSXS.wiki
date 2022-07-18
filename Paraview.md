@@ -4,7 +4,6 @@ _This page has been migrated from the old wiki, so this page is primarily target
 
   - [[Getting the Visualization Program (Paraview)| Paraview: Installation]]
   - [[Converting Dumped Data to Vtk Files (which are necessary for using Paraview)|Paraview: Dump to Pvd]]
-  - [[Producing Stills from Vtk Files|Paraview: Pvd to Stills]]
   - [[Guide: Black Hole Binary Visualization | Paraview: Black Holes]]
   - [[Guide: Neutron Star Visualization|Paraview: Neutron Stars]]
   - [[Combining Stills into a Final Movie|Paraview: Combining Stills]]
