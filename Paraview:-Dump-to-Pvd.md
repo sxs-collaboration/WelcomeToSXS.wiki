@@ -1,3 +1,63 @@
+## Dumping vtk files of a slice directly during a simulation
+
+As an alternative to producing vtk files via postprocessing of dump
+data, you may output these files directly while your simulation is
+running. This is accomplished via the Interpolate2DSliceToVtk observer
+which will create vtk files and the corresponding pvd file for a slice
+through the simulation which you may specify. This can be useful for
+test runs since slices take up much less space than complete volume data
+but can still provide diagnostic information.
+
+To set this up, first prepare all the necessary files (primarily .input)
+for your simulation. Among these should be Observers.input which will
+contain instructions for how the simulation should output its data for
+later visualization. This is what requires modification to use
+Interpolate2DSliceToVtk. The file probably contains a line reading
+"Observers = " followed by a number of observers. To tell the simulation
+to use Interpolate2DSliceToVtk, add the following to the list of
+observers:
+
+    Interpolate2DSliceToVtk(
+      Input = [name of input variable];
+      Coords = [desired coordinate system];
+      Basename = [desired output directory];
+      Origin = [centre of slice];
+      NormalVec = [normal to slice];
+      NumOfPointsPerM = [points per unit coordinate];
+      Size = [points in each direction from Origin];
+      SizeInCoords = [turns Size into units in each direction, optional];
+      SpatialCoordMap = [optional spatial coordinate map];
+      TopologicalInterpolator = [desired topological interpolator];
+    )
+
+If you are unsure what a valid choice for one of the parameters is, you
+can substitute in gibberish and the simulation will tell you what the
+available options are.
+
+As an example, the following could be used on black hole binary data:
+
+    Interpolate2DSliceToVtk(
+      Input = SpatialRicciScalar;
+      Coords = GridToInertial::MappedCoords;
+      Basename = SpatialRicciScalar;
+      Origin = 0, 0, 0;
+      NormalVec = 0, 0, 1;
+      NumOfPointsPerM = 4;
+      Size = 30;
+      SizeInCoords = true;
+      SpatialCoordMap = GridToInertial::SpatialCoordMap;
+      TopologicalInterpolator = Spectral;
+    )
+
+Note that the choice of TopologicalInterpolator will depend on the data
+you are observing. For black hole binary data, the Spectral interpolator
+is required. For hydro data, one of the available hydro observers should
+be used, such as FVPolynomial.
+
+Running your simulation with this observer will create a directory named
+Basename within which the desired vtk and pvd will be produced. These
+can then be visualized with Paraview.
+
 ## Turning Dumped Files into Vtk Files - (Deprecated)
 
 Both ParaView and VisIt (an alternative visualization software)
