@@ -8,5 +8,5 @@ _This page has been migrated from the old wiki, so this page is primarily target
      * [[Guide: Black Hole Binary Visualization|paraview_PvdtoStills_SurfaceData]]
      * [[Guide: Neutron Star Visualization|paraview_PvdtoStills_VolumeData]]
   - [[Combining Stills into a Final Movie|paraview_CombiningStills]]
-  * [[Posting visualizations to the wiki | paraview_wiki_viz]]
-  * [[Walkthroughs of specific visualization tasks | paraview_walkthroughs]]
+  - [[Posting visualizations to the wiki | paraview_wiki_viz]]
+  - [[Walkthroughs of specific visualization tasks | paraview_walkthroughs]]
