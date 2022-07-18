@@ -94,3 +94,65 @@ this script; surface data is just not large enough. How long rendering
 the images takes depends mainly on how many timesteps there are, but
 usually takes around an hour.
 
+### Plotting trajectories for inspiraling binaries
+
+**Note:** Please ask Harald for anything unclear here. This can be
+easily scripted, so if you would like to volunteer (or know a
+volunteer), please just script this and let Harald know (or just let
+Harald know).
+
+For inspirals with many orbits and/or for precessing binaries, showing
+the entire past trajectory often results in quite messy images. In such
+cases, it is useful to only plot a constant duration part of the past
+trajectory. For example, if one only shows the last 200M of the
+trajectory, then this is about a quarter of an orbit \~50 orbits before
+merger, but is more than a full orbit near merger; this gives the viewer
+an extra indication that the orbit is speeding up. Here are two example
+images:
+
+<img
+src="/media/documentation/howto/visualization/pvdtostills/frame.0089.png"
+width="400" alt="frame.0089.png" /> <img
+src="/media/documentation/howto/visualization/pvdtostills/frame.0156.png"
+width="400" alt="frame.0156.png" />
+
+These images were generated from Horizons.h5 and HorizonsDump.h5 as
+follows:
+
+    STEP=200 # this controls the frequency of the output frames.  
+    ConvertH5TrajectoryToVtk -s ${STEP} Horizons.h5 AhA.dir/CoordCenterInertial.dat TrajAhA
+    ConvertH5TrajectoryToVtk -s ${STEP} Horizons.h5 AhB.dir/CoordCenterInertial.dat TrajAhB
+    ConvertH5SurfaceToVtk -s ${STEP} -v HorizonsDump.h5
+
+ConvertH5TrajectoryToVtk inserts a dataset 'age' into the VTK-output.
+For each frame, this gives the age relative to the current time of each
+point of the trajectory. The idea is now to use this 'age' dataset to
+set color and opacity of the trajectory:
+
+Load `TrajAhA` and `TrajAhB` into Paraview, apply `ExtractSurface` to
+both, respectively, and set `ColorBy` to age. At the first time-step,
+the Trajectories are empty, so you may generate a Paraview error. If so,
+move off the first time-step.
+
+At this point, you should see the entire previous trajectory in
+Paraview's default (and awful) color-scheme. To continue, set
+custom-range \[-200, 0\] on the colormap. Now open the color-map editor:
+
+<img
+src="/media/documentation/howto/visualization/pvdtostills/colorbar-editor.png"
+width="800" alt="colorbar-editor.png" />
+
+Make the following changes:
+
+-   Check `Enable Opacity`
+-   Adjust the opacity profile to be fully opaque for the right half of
+    the 'Mapping Data', then falling to zero on left edge.
+-   Adjust colors to be either entirely uniform, or shift the
+    color-changes to the very left (where the low opacity renders them
+    invisible anyway)
+-   S `Line Width` on both trajectories as desired. It has to be set
+    based on the desired output rendering, and the exact choice requires
+    trial and error. For output rendering at width 2000pixels, 10 and 3
+    are reasonable starting points, for AhA and AhB, respectively.
+
+Finally, add black hole horizons or neutron stars as desired.
