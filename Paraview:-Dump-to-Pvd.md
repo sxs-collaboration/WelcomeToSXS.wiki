@@ -58,6 +58,88 @@ Running your simulation with this observer will create a directory named
 Basename within which the desired vtk and pvd will be produced. These
 can then be visualized with Paraview.
 
+## How To Write HDF5 Files In Parallel
+
+In order to take advantage of the parallel IO capabilities of
+DumpTensors, only a few additional options must be specified in the
+Observers.input file of a given run. Below is a list of the options for
+the DumpTensors observer, short descriptions of each, and the default
+values for each.
+
+-Input - This is the name of the tensor that is being dumped. This is a
+required option and therefore has no default value.
+
+-Parallel - If true, distributes the IO of H5 files onto a specified
+number of processors. Default value is true.
+
+-FileNames - Optional. The name of the resulting XDMF file (if
+produced). Default value is the name given for Input.
+
+-AxisLabels - Optional. Default value is the empty string.
+
+-H5 - Optional. Default value is true.
+
+-H5Prefix - Optional. The base name of the H5 files to be produced.
+Default value is “UntitledTensor”.
+
+-Xdmf - Optional. If true, XdmfOutput will produce an XDMF file. This is
+necessary in order to visualize the data in the H5 files. Default value
+is true.
+
+-XdmfCoords - Optional. The coordinates to use for the XDMF file.
+Default value is “GlobalCoords”. !MangleFileNames - Optional. Default
+value is false.
+
+## An Example
+
+Below is an example of an input file that specifies the parallel output
+of H5 files and an XDMF file for a simple scalar wave simulation.
+
+    Observers =
+      Add(
+        ObservationTrigger = EveryDeltaT(DeltaT=0.01);
+        Observers =
+          DumpTensors(Input=g;Parallel=true;H5Prefix=DumpTensorTest;Xdmf=true),
+      )
+    ;
+
+To test out DumpTensors on a simple scalar wave, see the wiki entry
+“Running a Scalar Wave Example in SpEC”. Follow the instructions to
+setup the evolution. Once all of the necessary evolution files are in a
+directory, change the Observers.input file to allow for parallel IO (see
+above example). You may also alter the other input files to your liking
+to change the number of time steps, the amplitude of the wave, the type
+of subdomain, etc. Once all of the input files are in order, run the
+following command in the directory containing them (or create a run.sh
+file containing the command and run that):
+
+    mpirun -npernode <N> EvolveHyperbolicSystem
+
+Where \<N\> is the number of processors that you wish to use for file
+IO. Each zwicky node has 12 processors, so if N\>12, you will need to
+get additional nodes. It is important to note that, when you are
+specifying the size and extents of your domain, that you must have more
+subdomains than processors for DumpTensors to work properly. Otherwise,
+some processors will be left without any subdomains to work on.
+
+Once EvolveHyperbolicSystem finishes, you should be left with several H5
+files (one per time step of the simulation) and a single XDMF file (of
+file type .xmf) in your run directory (of xdmf=true). If you wish to
+look at the contents of an H5 file, run the following command:
+
+    H5dump <filename>.h5 >> temp.txt
+
+This will create a .txt file called temp.txt that will contain an ASCII
+version of the contents of \<filename\>.h5. Note that the tensor
+components are presented as separate scalar datasets.
+
+## Visualization
+
+If you wish to visualize the H5 files produced, simply open the .xmf
+file produced by the run in Paraview. Once the .xmf file is open in
+Paraview, you may select which tensor components you wish to color code
+and visualize.
+
 ## Turning Dumped Files into Vtk Files - (Deprecated)
 
 Both ParaView and VisIt (an alternative visualization software)
