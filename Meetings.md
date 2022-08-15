@@ -7,7 +7,7 @@ Our meetings are hosted on google meet. To attend meetings, you need to be signe
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
-  Mondays 11:00 ET (08:00 PT)
+  Mondays 13:00 ET (10:00 PT)
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Updates from everyone working on SpECTRE, followed by technical discussion.
 
