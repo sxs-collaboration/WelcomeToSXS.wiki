@@ -27,9 +27,9 @@ git-annex-shell: Action blocked by GIT_ANNEX_SHELL_LIMITED
 failed
 get: 1 failed
 ```
-A working version of git-annex are available on Wheeler:
+A working version of git-annex is available on Wheeler:
 ```
-/home/scheel/src/git-annex-standalone-10.20220223-amd64.tar.gz
+/home/scheel/src/git-annex-standalone-8.20200309-amd64.tar.gz
 ```
 
 #### Installation
