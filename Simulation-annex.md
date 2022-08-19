@@ -10,6 +10,28 @@ SimAnnex and CCEAnnex use [git-annex](http://git-annex.branchable.com), which al
 #### :warning: Warning! Do not use git-annex version 7 if it is less than 7.20191024 !
 Version 7.x of git-annex broke our workflow (it changed the behavior of `git add`). `git add` was later reverted to its original behavior in git-annex 7.20191024.  So please type `git annex version` and if the version is 7.x and younger than 7.20191024, do not use it; instead upgrade to at least 7.20191024 or downgrade to version 6.x or 5.x
 
+#### :warning: Warning! Some versions of git-annex 10 do not work!
+
+With some versions of git-annex you get the error:
+```
+get Private/CSUFBBH_3/1023/Lev3/rhOverM_Asymptotic_GeometricUnits_CoM.h5 (from meistri...) 
+git-annex-shell: Action blocked by GIT_ANNEX_SHELL_LIMITED
+
+  Transfer failed
+
+  Unable to access these remotes: meistri
+
+  No other repository is known to contain the file.
+
+  (Note that these git remotes have annex-ignore set: origin)
+failed
+get: 1 failed
+```
+A working version of git-annex are available on Wheeler:
+```
+/home/scheel/src/git-annex-standalone-10.20220223-amd64.tar.gz
+```
+
 #### Installation
 
 ##### Linux
