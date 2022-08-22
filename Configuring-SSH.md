@@ -70,13 +70,6 @@ Host wheeler
   HostName wheeler.caltech.edu
 ```
 
-**Note)** New versions of OSs may deprecate ssh-rsa by default. In this case, your remote machine will still ask for password. If you try `ssh -v -v <remote machine>` on local machine, the error message you get would include `send_pubkey_test: no mutual signature algorithm`. 
-
-Add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the ssh terminal command, or add 
-```
-PubkeyAcceptedKeyTypes ssh-rsa
-```
-to your `~/.ssh/config` in the section for Wheeler.
 
 ## Troubleshooting
 See [SSH troubleshooting](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) page of our Wiki.
