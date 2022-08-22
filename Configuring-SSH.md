@@ -72,5 +72,7 @@ Host wheeler
 
 
 ## Troubleshooting
-See [SSH troubleshooting](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) page of our Wiki.
+* See [SSH troubleshooting](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) page of our Wiki.
 
+## See also
+* [GitHub docs on SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
