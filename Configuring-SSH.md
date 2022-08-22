@@ -78,6 +78,6 @@ PubkeyAcceptedKeyTypes ssh-rsa
 ```
 to your `~/.ssh/config` in the section for Wheeler.
 
+## Troubleshooting
+See [SSH troubleshooting](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) page of our Wiki.
 
-## More information
-For more details on SSH, including additional config file options, see our [advanced SSH](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/howto/sxs-archive/sxspublickey.md) page.
