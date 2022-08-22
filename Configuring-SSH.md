@@ -30,7 +30,7 @@ It's okay to have separate private keys on different machines where your fingers
 
 ## Share your public key
 
-### Access to clusters
+#### Access to clusters
 
 You will need your public key to access computer clusters. Follow the instructions on the HPC system you want to access. By copying your public key into clusters, you can achieve password-less remote access!
 
@@ -39,9 +39,22 @@ You will need your public key to access computer clusters. Follow the instructio
 * If you want to add a new key for remote access (e.g. setting up SSH on a new laptop you just bought :partying_face:) and you already have a key to access those remote machines, add your new public key to `~/.ssh/authorized_keys` of the remote machine.
 
 
-### Access to SXS repositories / Github? (Help Kyle)
+#### Access to SXS repositories / Github? (Help Kyle)
 
 [Follow these instructions to add you public ssh key to your GitHub account.](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) You can add multiple public keys to your account (e.g. for your laptop in home, desktop in office, etc.)
+
+
+## Using `ssh-agent`
+
+Now you should be able to log in to the remote machine without your password---though, with your passphrase. We'll now set up the local computer to 'remember' your key in its memory, so that you can `ssh` without entering a password or passphrase.
+
+Run
+```
+ssh-add
+```
+and you will be prompted for your passphrase. You won't need to enter the passphrase again until the next time you log in.
+
+You shouldn't do this on an untrusted machine. If someone manages to get root on that machine, it's conceivable (though unlikely) that they could decrypt your key. Or, they could just login as you and use your decrypted key.
 
 
 ## Configuring SSH
