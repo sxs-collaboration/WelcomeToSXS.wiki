@@ -6,7 +6,7 @@ Note that our group owns (most of) Wheeler, so we can run anything we want there
 
 ## Wheeler
 
-In order to get an account, email [Mark Scheel](Personnel) your RSA _public_ key (see instructions on how to do this [here](https://github.com/sxs-collaboration/spec/wiki/Configure-your-secure-shell#create-your-keypair)) and a preferred username. 
+In order to get an account, email [Mark Scheel](Personnel) your RSA _public_ key (see instructions on how to do this [here](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Configuring-SSH#create-your-keypair)) and a preferred username. 
 
 Once you have an account, you can ssh into `wheeler.caltech.edu` from the terminal using 
 
