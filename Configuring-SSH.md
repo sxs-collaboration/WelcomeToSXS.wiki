@@ -1,0 +1,70 @@
+To access computer clusters from local machines (e.g. laptops) to run code or do remote visualizations, you will need to use the _secure shell_ or SSH. SSH allows to securely login to other machines and to copy files around (see, for example, [OpenSSH](http://www.openssh.com/) for more detailed information).
+
+The most important feature for everyday's use of SSH is that no passwords are necessary once you have completed setting up the public-private key authentication. Besides this large convenience payoff, you also enjoy extra security. You must also have keys in order to access the SpEC or SpECTRE code, Wheeler cluster, and some other machines as well.  This page describes how to have SSH authentication set up.
+
+Assuming you are running Linux or Mac OS X on your laptop or workstation, `ssh` should already be available in terminal.  Here's what you need to do to start using it.
+
+
+## Create your keypair
+> If you already have an SSH keypair, skip to [Share your public key](#share-your-public-key).
+
+This step should be done only on a machine where your hands are physically touching the keyboard. **Don't do this on remote machines**, since it's a security risk.
+
+To start using SSH, generate a keypair as follows
+```
+cd ~/.ssh
+ssh-keygen -t rsa -C "<your-email-address>"
+```
+with the placeholder `<your-email-address>` replaced with your own information. If the directory `~/.ssh` doesn't exist, create it.
+
+This will ask for a passphrase, which is just a long password where spaces are allowed.  You will need to type your passphrase only once in a while on your machine, so make it good and long. **Do not use an empty passphrase.**
+
+When the program finishes, it will have created two files inside `~/.ssh` directory:
+
+* `id_rsa` : this is _private key_, and you should keep it private. Don't give it to anyone or copy it to another machine.
+* `id_rsa.pub` :  this is _public key_.  This is what you will give to the administrators of any systems or copy into remote machines you would like to use. Your public key is not sensitive and you can freely distribute it, post it on the web, or print it out on flyers and put them on the bulletin board.
+
+It's okay to have separate private keys on different machines where your fingers are physically touching the keyboard (one on your desktop, one on your laptop, etc). However, again, **you should not create a private key on (or copy a private key to) any remote machine**.
+
+> For ssh access between remote machines, use SSH agent forwarding.
+
+## Share your public key
+
+### Access to clusters
+
+You will need your public key to access computer clusters. Follow the instructions on the HPC system you want to access. By copying your public key into clusters, you can achieve password-less remote access!
+
+* If you need an access and you have never logged in before, email your public key to Mark, Harald, or Larry, (as an attachment please, no copy-n-paste).
+
+* If you want to add a new key for remote access (e.g. setting up SSH on a new laptop you just bought :partying_face:) and you already have a key to access those remote machines, add your new public key to `~/.ssh/authorized_keys` of the remote machine.
+
+
+### Access to SXS repositories / Github? (Help Kyle)
+
+[Follow these instructions to add you public ssh key to your GitHub account.](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) You can add multiple public keys to your account (e.g. for your laptop in home, desktop in office, etc.)
+
+
+## Configuring SSH
+
+You can customize your SSH experience by editing the file `~/.ssh/config` on all computers you use (locally or remotely).  Here is a basic configuration file well-suited for working with SXS systems:
+```
+Host *
+  ServerAliveInterval 300
+  ForwardX11 yes
+  ForwardAgent yes
+
+Host wheeler
+  HostName wheeler.caltech.edu
+```
+
+**Note)** New versions of OSs may deprecate ssh-rsa by default. In this case, your remote machine will still ask for password. If you try `ssh -v -v <remote machine>` on local machine, the error message you get would include `send_pubkey_test: no mutual signature algorithm`. 
+
+Add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the ssh terminal command, or add 
+```
+PubkeyAcceptedKeyTypes ssh-rsa
+```
+to your `~/.ssh/config` in the section for Wheeler.
+
+
+## More information
+For more details on SSH, including additional config file options, see our [advanced SSH](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/howto/sxs-archive/sxspublickey.md) page.
