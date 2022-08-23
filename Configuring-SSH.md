@@ -11,7 +11,7 @@ Assuming you are running Linux or Mac OS X on your laptop or workstation, `ssh` 
 This step should be done only on a machine where your hands are physically touching the keyboard. **Don't do this on remote machines**, since it's a security risk.
 
 To start using SSH, there are two ways to generate a keypair:
-1. Using a legacy RSA method. Lot's of older systems (like Wheeler) may require this type of keypair. However, lots of newer systems may require a more modern keypair (like ed25519).
+1. Using a legacy RSA method. Lot's of older systems (like Wheeler, CCEAnnex, SimAnnex) may require this type of keypair. However, lots of newer systems may require a more modern keypair (like ed25519).
 ```
 cd ~/.ssh
 ssh-keygen -t rsa -C "<your-email@example.com>"
