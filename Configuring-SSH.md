@@ -17,6 +17,7 @@ cd ~/.ssh
 ssh-keygen -t rsa -C "<your-email@example.com>"
 ```
 with the placeholder `<your-email@example.com>` replaced with your own information. If the directory `~/.ssh` doesn't exist, create it.
+
 2. Use `ed25519`. This is the method that [GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) recommends for creating a keypair.
 ```
 ssh-keygen -t ed25519 -C "<your_email@example.com>"
@@ -54,7 +55,7 @@ You will need your public key to access computer clusters. Follow the instructio
 
 Now you should be able to log in to the remote machine without your password --- but you still need your passphrase. We'll now set up the local computer to 'remember' your key in its memory, so that you can `ssh` without entering a password or passphrase.
 
-On your _local_ computer, run
+On your **local** computer, run
 ```
 ssh-add
 ```
