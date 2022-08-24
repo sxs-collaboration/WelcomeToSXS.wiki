@@ -4,9 +4,11 @@ SXS has time on a number of computing clusters and supercomputers that you can u
 
 Note that our group owns (most of) Wheeler, so we can run anything we want there.  For the other machines, our group purchases a certain amount of CPU time (caltech HPC) or our group writes an application for CPU time (all the other machines), so we have only a finite amount of time on those machines.  Therefore please be mindful of your usage.
 
+Before you access any of our computing resources, it is a good idea to check that you have SSH keys set up, as many of the machines we have access to use them. If you have never set up SSH keys before, or need a refresher on how they work, follow the instructions on [Configuring SSH keys](Configuring-SSH).
+
 ## Wheeler
 
-In order to get an account, email [Mark Scheel](Personnel) your RSA _public_ key (see instructions on how to do this [here](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Configuring-SSH#create-your-keypair)) and a preferred username. 
+In order to get an account, email [Mark Scheel](Personnel) your _public_ SSH key and a preferred username. 
 
 Once you have an account, you can ssh into `wheeler.caltech.edu` from the terminal using 
 
