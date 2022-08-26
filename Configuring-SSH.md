@@ -66,15 +66,28 @@ You shouldn't do this on an untrusted machine. If someone manages to get root on
 
 ## Configuring SSH
 
-You can customize your SSH experience by editing the file `~/.ssh/config` on all computers you use (locally or remotely).  Here is a basic configuration file well-suited for working with SXS systems:
+You can customize your SSH experience by editing the file `~/.ssh/config` on all computers you use.  Here is an example of configuration file with common options:
 ```
 Host *
   ServerAliveInterval 300
   ForwardX11 yes
-  ForwardAgent yes
 
 Host wheeler
   HostName wheeler.caltech.edu
+  User my_account_name
+```
+
+The first block (`Host *`) sets default options for all hosts.
+* "ServerAliveInterval 300" option prevents timeouts (connection killed because nothing has been sent over it for a while). This command will ping the server every 300 seconds (in this case) to keep the connection active.
+* "ForwardX11 yes" allows the remote machine to open X11 windows on your local machine.
+
+Next, there are host-specific options with the full host name. `Host wheeler` block allows you to replace a full `ssh` command
+```
+ssh my_account_name@wheeler.caltech.edu
+```
+with a simpler one
+```
+ssh wheeler
 ```
 
 
