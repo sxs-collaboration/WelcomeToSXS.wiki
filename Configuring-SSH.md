@@ -96,3 +96,4 @@ ssh wheeler
 
 ## See also
 * [GitHub docs on SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+* [SXS wiki on ssh keys](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/howto/sxs-archive/sxspublickey.md)
