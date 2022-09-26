@@ -28,9 +28,9 @@ which identifies a key that your ssh agent holds.  If it says something along th
 
 ## Remote machine still asking for password?
 
-New versions of OSs on your local machine may deprecate using `rsa` for `ssh-keygen` by default. In this case, the remote machine (if it has an old key) will still ask for password. If you type `ssh -vv <remote machine>` on local machine, the error message you get would include a phrase `send_pubkey_test: no mutual signature algorithm`. 
+New versions of OSs on your local machine may deprecate using `rsa` for `ssh-keygen` by default. In this case, the remote machine (if it has an old key) will still ask for a password. If you type `ssh -vv <remote machine>` on the local machine, the error message you get would include a phrase `send_pubkey_test: no mutual signature algorithm`. 
 
-Add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command, or add 
+The solution is to add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command, or add 
 ```
 PubkeyAcceptedKeyTypes ssh-rsa
 ```
