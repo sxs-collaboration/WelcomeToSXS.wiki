@@ -442,6 +442,60 @@ is located at `/var/log/slurm/slurmctld.log`. The daemon log file is
 located at `/var/log/slurm/slurm.log`. However, the log files seem to
 not always be written (Nils D. doesn't understand this).
 
+### Modules not found on compute node
+
+The compute nodes (and login node) all should have `/usr/local` symlinked to `/home/_SYS_/usr_local`. To do this:
+
+```
+cd /usr; mv local local_ORIG; ln -s /home/_SYS_/usr_local local
+```
+
+Not having this correct will result in being unable to load modules.
+
+### panfs not mounted
+
+The `/etc/fstab` should be something like:
+
+```
+#
+# /etc/fstab
+# Created by anaconda on Fri May 20 20:01:43 2022
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk'
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info
+#
+/dev/mapper/vg00-lv_root /                       xfs     defaults        0 0
+UUID=70322a03-e113-42c3-82ff-4dad195856b3 /boot                   ext4    defaults        1 2
+/dev/mapper/vg00-lv_scratch /scratch                xfs     defaults        0 0
+/dev/mapper/vg00-lv_tmp /tmp                    xfs     defaults        0 0
+/dev/mapper/vg00-lv_var /var                    xfs     defaults        0 0
+/dev/mapper/vg00-lv_varlog /var/log                xfs     defaults        0 0
+/dev/mapper/vg00-lv_varspool /var/spool              xfs     defaults        0 0
+/dev/mapper/vg00-lv_vartmp /var/tmp                xfs     defaults        0 0
+UUID=21ae7bb6-56c8-45f1-b795-86aa69428fdd swap                    swap    defaults        0 0
+#
+tmpfs                                           /dev/shm                tmpfs   defaults                0 0
+#
+172.16.20.1:/home                               /home                   nfs     defaults                0 0
+#
+panfs://panasas-wheeler/Support         /panfs/ds09/support     panfs   rw,auto,_netdev,callback-network-allow=192.168.132.0/24,rmlist=(192.168.202.87;192.168.202.71;192.168.202.65)   0 0
+panfs://panasas-wheeler/SXS             /panfs/ds09/sxs         panfs   rw,auto,_netdev,callback-network-allow=192.168.132.0/24,rmlist=(192.168.202.87;192.168.202.71;192.168.202.65)   0 0
+panfs://panasas-wheeler/Hopkins         /panfs/ds09/hopkins     panfs   rw,auto,_netdev,callback-network-allow=192.168.132.0/24,rmlist=(192.168.202.87;192.168.202.71;192.168.202.65)   0 0
+panfs://panasas-wheeler/Fuller          /panfs/ds09/fuller      panfs   rw,auto,_netdev,callback-network-allow=192.168.132.0/24,rmlist=(192.168.202.87;192.168.202.71;192.168.202.65)   0 0
+```
+
+You need tho right paths and IP addresses for `panfs`. Make sure the directory `/panfs/ds09` exists. These should be directories, not symlinks.
+
+```
+for x in support sxs hopkins fuller;
+do
+    mkdir /pandfs/ds09/$x
+    mount /panfs/ds09/$x
+done
+```
+
+To be sure things are mounted on reboot, reboot the node.
+
 ### Building Singularity
 
 Singularity needs to be built as root in order for it to work properly,
