@@ -96,3 +96,15 @@ git annex drop <path>
 
 Please use [BFI](https://github.com/sxs-collaboration/BFI/wiki/Archiving-Runs) to do this.  
 But if you **really** need to do something manually, you **really** know what you are doing, see [SimAnnex_old_wiki](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/simulation_annex.md#to-addmodify-data-to-the-annex-server).
+
+## Checking size of annex
+
+To check locally use:
+```
+git annex info --fast --in here ./
+```
+To check a remote, like Meistri use:
+```
+git annex info --fast --in meistri ./
+```
+Note: The path can be anything inside the annex.
