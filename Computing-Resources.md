@@ -44,8 +44,8 @@ https://www.hpc.caltech.edu/
   * If you do not have an access.caltech username, follow the instructions above first.
   * Send an email to Saul or Mark asking them to add you to our group on the system
   * You will need to install Duo Mobile on your phone for multi-factor authentication
-  * You will need to install [[http://imss.caltech.edu/help/vpn | the Caltech VPN]] in order to use the cluster
-  * For info on how to login go [[https://hpc.sites.caltech.edu/documentation/faq | here]]
+  * You will need to install [the Caltech VPN](https://www.imss.caltech.edu/services/wired-wireless-remote-access/Virtual-Private-Network-VPN) in order to use the cluster
+  * For info on how to login go [here](https://www.hpc.caltech.edu/documentation/faq/how-do-i-login-cluster)
 
 
 ## Frontera
