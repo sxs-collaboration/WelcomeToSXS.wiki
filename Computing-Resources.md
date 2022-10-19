@@ -31,6 +31,10 @@ More complete details about wheeler can be found [here](/sxs-collaboration/Welco
 
 https://www.hpc.caltech.edu/
 
+#### Limits:
+* We currently have about 6 million CPU-h per year on this machine (for the entire sxs group combined).
+* Every user has a home directory with a 50GB quota; use it for things like compiling. We have a disk quota of 167TB on `/central/groups/sxs` (for the entire sxs group, not per user). Look at the file `/central/groups/imss_admin/group_usage/sxs_usage` to see everyone's usage. **Please remove files you don't need**; if the disk fills up, then nobody can run anything.
+
 #### Getting a guest account (non-Caltech)
   * Send an e-mail to JoAnn Boyd (joann at caltech.edu) requesting help setting up an account on the Caltech HPC cluster, and asking her what information she needs from you
   * Complete and sign the two forms that she will e-mail you.
