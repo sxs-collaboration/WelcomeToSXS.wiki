@@ -31,7 +31,7 @@ which identifies a key that your ssh agent holds.  If you get output similar to 
 
 Running `ls -ld $HOME/.ssh` should reveal permissions `drwx------`.  Similarly, running `ls -l $HOME/.ssh` should reveal that all the private files (your private keys, `authorized_keys`, `known_hosts`) should have permissions `-rw-------`.  If you see different permissions than these, then ssh will probably fail, because it is a security risk (because, for example, everyone might be able read your private key which makes it not very private). Your public keys and config file will probably have permissions `-rw-r--r--`.
 
-## Remote machine still asking for password?
+## Deprecated key types
 
 If `ssh-add -l` gives reasonable output but the remote machine still asks for a password, the next thing I try is `ssh -vv <remote_machine>` on my local machine.  The `-vv` option gives a lot of output that can usually tell you what is wrong.
 
