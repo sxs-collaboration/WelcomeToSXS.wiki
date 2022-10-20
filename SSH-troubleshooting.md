@@ -4,6 +4,7 @@ The symptom of most ssh problems is that you are asked for a password that doesn
 [scheel@frontera]$ git clone git@sxs-archive.tapir.caltech.edu:SimAnnex
 git@sxs-archive.tapir.caltech.edu's password:
 ```
+Unfortunately there are many possible causes of such a problem.  So the main strategy is to test each step of the ssh connection process individually (using some of the tips below) and eventually find out which step doesn't work and then fix it.
 
 ## Troubleshooting ssh problems with ssh-add -l
 
@@ -20,7 +21,7 @@ which identifies a key that your ssh agent holds.  If you get output similar to 
           ForwardAgent yes
         ```
 
-        Instead of enabling ssh forwarding for each machine individually, you can also enable it for all machines by adding the following to your `$HOME/.ssh/config`:
+        Instead of enabling ssh forwarding for each machine individually, you can also enable it for all machines by adding the following to the end of your `$HOME/.ssh/config`:
         ```
         Host *
            ForwardAgent yes
