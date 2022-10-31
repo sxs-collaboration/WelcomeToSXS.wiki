@@ -126,7 +126,7 @@ Getting git-annex must be done from the command line.
 
 1. cd ~
 2. use wget to download git-annex-standalone-amd64.tar.gz from https://downloads.kitenet.net/git-annex/linux/current/ 
-3. run tarx xzf git-annex-standalone-amd64.tar.gz && rm git-annex-standalone-amd64.tar.gz
+3. run `tarx xzf git-annex-standalone-amd64.tar.gz && rm git-annex-standalone-amd64.tar.gz`
 4. Edit ~/.bashrc to have:
   ```
   export GIT_ANNEX_LD_LIBRARY_PATH=$HOME/git-annex.linux/lib/x86_64-linux-gnu/
