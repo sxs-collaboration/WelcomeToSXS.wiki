@@ -111,7 +111,7 @@ Note: The path can be anything inside the annex.
 
 # Cornell Mirrors
 
-There are mirrors of both the SimAnnex (not yet completed as of Oct. 31, 2022) and CCEAnnex at Cornell. These are behind a VPN and can only be accessed on the Cornell campus/VPN network. They are designed to serve more as a secure backup than a second access point to the data. Thus, the instructions here will detail the setup and maintenance of the machines rather than retrieving data from them.
+There are mirrors of both the SimAnnex (not yet completed as of Oct. 31, 2022) and CCEAnnex at Cornell. These are behind a VPN and can only be accessed on the Cornell astronomy/VPN network. They are designed to serve more as a secure backup than a second access point to the data. Thus, the instructions here will detail the setup and maintenance of the machines rather than retrieving data from them.
 
 The SimAnnex is at: `sxs-annex.astro.cornell.edu` with location `/volume1/sxs-annex/SimAnnex`
 The CCEAnnex is at: `sxs-annex8.astro.cornell.edu` with location `/volume1/sxs-annex/CCEAnnex`
