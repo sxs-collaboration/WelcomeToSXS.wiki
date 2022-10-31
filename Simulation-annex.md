@@ -128,10 +128,12 @@ Getting git-annex must be done from the command line.
 2. use wget to download git-annex-standalone-amd64.tar.gz from https://downloads.kitenet.net/git-annex/linux/current/ 
 3. run tarx xzf git-annex-standalone-amd64.tar.gz && rm git-annex-standalone-amd64.tar.gz
 4. Edit ~/.bashrc to have:
-export GIT_ANNEX_LD_LIBRARY_PATH=$HOME/git-annex.linux/lib/x86_64-linux-gnu/
-export GIT_ANNEX_DIR=$HOME/git-annex.linux
-export PATH="$PATH:$HOME/git-annex.linux/"
-alias git="LC_ALL=C git"
+  ```
+  export GIT_ANNEX_LD_LIBRARY_PATH=$HOME/git-annex.linux/lib/x86_64-linux-gnu/
+  export GIT_ANNEX_DIR=$HOME/git-annex.linux
+  export PATH="$PATH:$HOME/git-annex.linux/"
+  alias git="LC_ALL=C git"
+  ```
 5. log out and log back in
 6. Set up SSH keys, e.g. `ssh-keygen -t rsa -b 4096 -C "nd357@cornell.edu"`
    No need to have a password protected SSH key here, that can actually cause problems since we will have a cron job pulling the latest Annex periodically.
