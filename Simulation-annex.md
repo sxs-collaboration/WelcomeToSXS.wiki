@@ -113,7 +113,17 @@ Note: The path can be anything inside the annex.
 
 There are mirrors of both the SimAnnex (not yet completed as of Oct. 31, 2022) and CCEAnnex at Cornell. These are behind a VPN and can only be accessed on the Cornell campus/VPN network. They are designed to serve more as a secure backup than a second access point to the data. Thus, the instructions here will detail the setup and maintenance of the machines rather than retrieving data from them.
 
-To configure git-annex:
+The SimAnnex is at: `sxs-annex.astro.cornell.edu` with location `/volume1/sxs-annex/SimAnnex`
+The CCEAnnex is at: `sxs-annex8.astro.cornell.edu` with location `/volume1/sxs-annex/CCEAnnex`
+
+You can access their web interface on port 5001, e.g. `sxs-annex.astro.cornell.edu:5001`. Again, you need to be on the VPN.
+
+When first setting up the Synology box, you must enable SSH access. SSH keys may be used.
+
+Getting git-annex must be done from the command line.
+
+**Note** that you need a git-annex compatible with the copy at Caltech (see near the top of this wiki).
+
 1. cd ~
 2. use wget to download git-annex-standalone-amd64.tar.gz from https://downloads.kitenet.net/git-annex/linux/current/ 
 3. run tarx xzf git-annex-standalone-amd64.tar.gz && rm git-annex-standalone-amd64.tar.gz
@@ -123,8 +133,8 @@ export GIT_ANNEX_DIR=$HOME/git-annex.linux
 export PATH="$PATH:$HOME/git-annex.linux/"
 alias git="LC_ALL=C git"
 5. log out and log back in
-6. set up SSH keys, e.g. ssh-keygen -t rsa -b 4096 -C "nd357@cornell.edu"
-    No need to have a password protected SSH key here
+6. Set up SSH keys, e.g. `ssh-keygen -t rsa -b 4096 -C "nd357@cornell.edu"`
+   No need to have a password protected SSH key here, that can actually cause problems since we will have a cron job pulling the latest Annex periodically.
 7. Make sure the SSH key has access to the SimAnnex and CCEAnnex
 8. In the web interface of the Synology boxes, create a shared drive at `/volume1` named `sxs-annex`.
 9. In an SSH session `cd /volume1/sxs-annex`.
