@@ -51,6 +51,10 @@ https://www.hpc.caltech.edu/
   * You will need to install [the Caltech VPN](https://www.imss.caltech.edu/services/wired-wireless-remote-access/Virtual-Private-Network-VPN) in order to use the cluster
   * For info on how to login go [here](https://www.hpc.caltech.edu/documentation/faq/how-do-i-login-cluster)
 
+#### Compute time usage:
+  * For the entire group: `sreport  -T gres/gpu,cpu   cluster accountutilizationbyuser start=01/01/18T00:00:00 end=now    -t hours account=<group-account-name>`
+  * For you: `sreport  -T gres/gpu,cpu   cluster accountutilizationbyuser start=01/01/18T00:00:00 end=now    -t hours user=<USER>`
+
 
 ## Frontera
 
