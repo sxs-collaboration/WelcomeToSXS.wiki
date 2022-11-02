@@ -53,7 +53,7 @@ https://www.hpc.caltech.edu/
 
 #### Compute time usage:
   * For the entire group: `sreport  -T gres/gpu,cpu   cluster accountutilizationbyuser start=01/01/18T00:00:00 end=now    -t hours account=<group-account-name>`
-  * For you: `sreport  -T gres/gpu,cpu   cluster accountutilizationbyuser start=01/01/18T00:00:00 end=now    -t hours user=<USER>`
+  * For you: `sreport  -T gres/gpu,cpu   cluster accountutilizationbyuser start=01/01/18T00:00:00 end=now    -t hours user=$USER`
 
 
 ## Frontera
