@@ -153,3 +153,7 @@ git annex merge
 git annex get ./
 ```
 Under the `General` settings for the task the `User` is `sxsadmin2` since this is the owner of the annex. The Schedule settings are `Run on the following days: Sunday` with `First run time: 00:00`, `Frequency: Every day`, and `Last run time: 00:00`. If the task does not complete successfully it will email Nils Deppe, Larry Kidder, Mark Scheel, and Saul Teukolsky.
+
+You can view the logs by logging into the Synology/annex, then in `Control Panel`->`Task Scheduler` select the `Pull CCEAnnex` task, click the `Action` drop down, and select `View Result`.
+
+Note: In Control Panel`->`Task Scheduler`->`Settings` the logs are being written to `/volume1/sxs-annex/CronJobLogs` in case you need to find them manually.
