@@ -155,4 +155,4 @@ Under the `General` settings for the task the `User` is `sxsadmin2` since this i
 
 You can view the logs by logging into the Synology/annex, then in `Control Panel`->`Task Scheduler` select the `Pull CCEAnnex` task, click the `Action` drop down, and select `View Result`.
 
-Note: In Control Panel`->`Task Scheduler`->`Settings` the logs are being written to `/volume1/sxs-annex/CronJobLogs` in case you need to find them manually.
+Note: In `Control Panel`->`Task Scheduler`->`Settings` the logs are being written to `/volume1/sxs-annex/CronJobLogs` in case you need to find them manually.
