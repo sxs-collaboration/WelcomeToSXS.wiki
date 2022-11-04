@@ -125,22 +125,21 @@ Getting git-annex must be done from the command line.
 **Note** that you need a git-annex compatible with the copy at Caltech (see near the top of this wiki).
 
 1. cd ~
-2. use wget to download git-annex-standalone-amd64.tar.gz from https://downloads.kitenet.net/git-annex/linux/current/ 
-3. run `tarx xzf git-annex-standalone-amd64.tar.gz && rm git-annex-standalone-amd64.tar.gz`
-4. Edit ~/.bashrc to have:
+2. Follow the installation instructions above to get a version of git-annex that works with the Caltech annexes.
+3. Edit ~/.bashrc to have:
   ```
   export GIT_ANNEX_LD_LIBRARY_PATH=$HOME/git-annex.linux/lib/x86_64-linux-gnu/
   export GIT_ANNEX_DIR=$HOME/git-annex.linux
   export PATH="$PATH:$HOME/git-annex.linux/"
   alias git="LC_ALL=C git"
   ```
-5. log out and log back in
-6. Set up SSH keys, e.g. `ssh-keygen -t rsa -b 4096 -C "nd357@cornell.edu"`
+4. log out and log back in
+5. Set up SSH keys, e.g. `ssh-keygen -t rsa -b 4096 -C "nd357@cornell.edu"`
    No need to have a password protected SSH key here, that can actually cause problems since we will have a cron job pulling the latest Annex periodically.
-7. Make sure the SSH key has access to the SimAnnex and CCEAnnex
-8. In the web interface of the Synology boxes, create a shared drive at `/volume1` named `sxs-annex`.
-9. In an SSH session `cd /volume1/sxs-annex`.
-10. Clone the annex you want, and follow the usual annex setup instructions
+6. Make sure the SSH key has access to the SimAnnex and CCEAnnex
+7. In the web interface of the Synology boxes, create a shared drive at `/volume1` named `sxs-annex`.
+8. In an SSH session `cd /volume1/sxs-annex`.
+9. Clone the annex you want, and follow the usual annex setup instructions
 
 ### Periodic Backups
 
