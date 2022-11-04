@@ -141,3 +141,15 @@ Getting git-annex must be done from the command line.
 8. In the web interface of the Synology boxes, create a shared drive at `/volume1` named `sxs-annex`.
 9. In an SSH session `cd /volume1/sxs-annex`.
 10. Clone the annex you want, and follow the usual annex setup instructions
+
+### Periodic Backups
+
+The Annex at Cornell will automatically initiate a copy of any new data once a week, Sunday at 00:00 Eastern. This is set up in the Synology interface: `Control Panel`->`Task Scheduler` under the task named `Pull CCEAnnex` (there is a `Pull SimAnnex` for the sim annex). The body of that task is:
+```sh
+. $HOME/.bashrc
+cd /volume1/sxs-annex/CCEAnnex
+git pull --rebase
+git annex merge
+git annex get ./
+```
+Under the `General` settings for the task the `User` is `sxsadmin2` since this is the owner of the annex. The Schedule settings are `Run on the following days: Sunday` with `First run time: 00:00`, `Frequency: Every day`, and `Last run time: 00:00`. If the task does not complete successfully it will email Nils Deppe, Larry Kidder, Mark Scheel, and Saul Teukolsky.
