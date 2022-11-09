@@ -16,7 +16,7 @@ Institution key:
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Luisa Buchman | she/her | Aff. Asst. Prof. | UW Bothell | UW (Seattle) with Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
 | Katerina Chatziioannou | she/her | Asst. Prof. | Caltech | Montana State | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis |
-| Himanshu Chaudhary | he/him | PhD Student | Caltech | Caltech | Himanshu Chaudhary | hchaudha@caltech.edu | [GitHimanshuc](https://github.com/GitHimanshuc) | Gauge conditions |
+| Himanshu Chaudhary | he/him | PhD Student | Caltech | Caltech (Saul) | Himanshu Chaudhary | hchaudha@caltech.edu | [GitHimanshuc](https://github.com/GitHimanshuc) | NR, Gauge conditions |
 | Nils Deppe | he/him | postdoc | Caltech | Cornell | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods |
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | [Nils Fischer](https://nilsleiffischer.de) | he/him | PhD student | AEI Potsdam | | nfischer | nils.fischer@aei.mpg.de | [nilsleiffischer](https://github.com/nilsleiffischer) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
