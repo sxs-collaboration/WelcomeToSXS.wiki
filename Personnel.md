@@ -39,6 +39,7 @@ Institution key:
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
 | Serguei Ossokine | he/him | Scientific programmer | AEI | CITA w/ Harald |Sergei| serguei.ossokine@aei.mpg.de | SergeiOssokine| Num Rel, LIGO wf + PE
 | Rob Owen | he/him | Assoc. Prof. | Oberlin College | Caltech | Rob Owen | rowen@oberlin.edu | roboberlin | Horizon structure, gauge invariant quantities
+| Michael Pajkos | he/him | postdoc | Caltech | Michigan St. (Sean Couch) | Mike Pajkos | mpajkos@caltech.edu | pajkosmi | Supernova theory, (relativistic) multiphysics codes, GWs
 | Harald Pfeiffer | he/him | Prof | AEI | Cornell w/ Saul | Harald Pfeiffer | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
 | Hannes Rüter | he/him | postdoc | University of Coimbra | Friedrich Schiller University Jena | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
