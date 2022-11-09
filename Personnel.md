@@ -29,6 +29,7 @@ Institution key:
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
 | [Geoffrey Lovelace](https://geoffrey-lovelace.com) | he/him | Assoc. Prof. | CSUF | Caltech (Kip Thorne, Lee Lindblom, Harald Pfeiffer) | Geoffrey | glovelace@fullerton.edu | [geoffrey4444](https://github.com/geoffrey4444) | Numerical relativity, SpECTRE |
 | [Alex Macedo](https://macedo22.github.io) | she/her | Research Assistant | CSUF |  | Alex Macedo | alexandra.l.macedo@gmail.com | [macedo22](https://github.com/macedo22) | SpECTRE development, Numerical Relativity |
+| [Lorena Magaña Zertuche](https://github.com/lmagana3) | she/her | Graduate Student | U. of Mississippi | U. of Mississippi with Leo Stein | Lorena Magaña Zertuche | lmaganaz@go.olemiss.edu | lmagana3 | QNMs, wf modeling, LIGO, LISA, machine learning |
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE |
 | Marlo Morales |  | Research Assistant | WSU |  | Marlo Morales | marlo.ramomorales@wsu.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity, SpECTRE / SPEC |
 | Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
