@@ -26,6 +26,7 @@ Institution key:
 | Francois Hebert | he/him | postdoc | Caltech | Cornell | francois | fhebert@caltech.edu | [fmahebert](https://github.com/fmahebert) | discontinuous Galerkin and limiters / lensing |
 | Dante Iozzo | he/him | Graduate Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
 | Larry Kidder | he/him | Senior Research Associate | Cornell | Washington University, St. Louis (Cliff Will) | kidder | kidder@astro.cornell.edu  | [kidder](https://github.com/kidder) | Numerical relativity, SpECTRE | 
+| Yoonsoo Kim | he/him | Graduate Student | Caltech | Caltech (Saul) | Yoonsoo | ykim7@caltech.edu  | [yoonso0-0](https://github.com/yoonso0-0) | Relativistic astro, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
 | [Geoffrey Lovelace](https://geoffrey-lovelace.com) | he/him | Assoc. Prof. | CSUF | Caltech (Kip Thorne, Lee Lindblom, Harald Pfeiffer) | Geoffrey | glovelace@fullerton.edu | [geoffrey4444](https://github.com/geoffrey4444) | Numerical relativity, SpECTRE |
 | [Alex Macedo](https://macedo22.github.io) | she/her | Research Assistant | CSUF |  | Alex Macedo | alexandra.l.macedo@gmail.com | [macedo22](https://github.com/macedo22) | SpECTRE development, Numerical Relativity |
