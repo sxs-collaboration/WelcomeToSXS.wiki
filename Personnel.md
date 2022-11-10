@@ -33,7 +33,7 @@ Institution key:
 | [Alex Macedo](https://macedo22.github.io) | she/her | Research Assistant | CSUF |  | Alex Macedo | alexandra.l.macedo@gmail.com | [macedo22](https://github.com/macedo22) | SpECTRE development, Numerical Relativity |
 | [Lorena Magaña Zertuche](https://github.com/lmagana3) | she/her | Graduate Student | U. of Mississippi | U. of Mississippi with Leo Stein | Lorena Magaña Zertuche | lmaganaz@go.olemiss.edu | lmagana3 | QNMs, wf modeling, LIGO, LISA, machine learning |
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE |
-| Marlo Morales |  | Research Assistant | WSU |  | Marlo Morales | marlo.ramomorales@wsu.edu | [MarloMo](https://github.com/MarloMo) | Numerical Relativity, SpECTRE / SPEC |
+| [Marlo Morales](https://physics.wsu.edu/people/grad-directory/m-morales/) |  | Graduate Research Assistant | WSU |  | Marlo Morales | marlo.ramomorales@wsu.edu | [MarloMo](https://github.com/MarloMo) | Higher order boundary conditions improvements in SPEC |
 | Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods
 | Kyle Nelli | he/him | PhD Student | Caltech | Caltech (Saul) | Kyle Nelli | knelli@caltech.edu | [knelli2](https://github.com/knelli2) | SpECTRE and BBH
