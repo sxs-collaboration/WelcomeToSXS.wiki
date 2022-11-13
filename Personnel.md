@@ -49,3 +49,4 @@ Institution key:
 |Saul Teukolsky | he/him | Prof | Cornell & Caltech | |teukolsky | saul@astro.cornell.edu | teukolsky | | 
 | [Nils Vu](https://nilsvu.de) | he/him | Postdoc | Caltech | AEI Potsdam / Harald Pfeiffer | nilsvu | nilsvu@caltech.edu | [nilsvu](https://github.com/nilsvu) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Akshay Khadse | he/him | Graduate Student | U. of Mississippi | U. of Mississippi | akhadse | akhadse@go.olemiss.edu | [akhadse](https://github.com/akhadse) | Numerical Relativity, Gravitational waves, Machine Learning |
+| Antoni Ramos-Buades | he/him | postdoc | AEI Potsdam | U. of the Balearic Islands/Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
