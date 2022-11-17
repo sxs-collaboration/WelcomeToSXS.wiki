@@ -293,7 +293,7 @@ due to the amount of data you might be visualizing.
 
 ## Disk Quotas
 
-To find out your disk quota on Panasas filesystems (/panfs/ds08/sxs) run
+To find out your disk quota on Panasas filesystems (/panfs/ds09/sxs) run
 
     /usr/local/adm/bin/fs_usage /panfs/ds09/sxs | grep `whoami`
 
