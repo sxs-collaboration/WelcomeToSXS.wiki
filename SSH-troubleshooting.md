@@ -36,8 +36,9 @@ Running `ls -ld $HOME/.ssh` should reveal permissions `drwx------`.  Similarly, 
 If `ssh-add -l` gives reasonable output but the remote machine still asks for a password, the next thing I try is `ssh -vv <remote_machine>` on my local machine.  The `-vv` option gives a lot of output that can usually tell you what is wrong.
 
 One common scenario: new versions of OSs on your local machine may deprecate using `rsa` for `ssh-keygen` by default. In this case, the remote machine (if it has an old key) will still ask for a password. If you type `ssh -vv <remote_machine>` on the local machine, the error message you get would include a phrase `send_pubkey_test: no mutual signature algorithm`. 
-The solution is to add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command, or add 
+One solution is to add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command, or add 
 ```
 PubkeyAcceptedKeyTypes ssh-rsa
 ```
 to your local `~/.ssh/config` in the section for the remote machine you are accessing.
+Alternatively, create a new SSH key using the newer and more secure `ed25519` method. GitHub provides [instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
