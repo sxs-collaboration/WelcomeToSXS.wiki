@@ -55,6 +55,7 @@ For our compute clusters, someone has usually installed git-annex, so use that c
  * frontera: `source /home1/00207/ux450022/load_git_annex.src`
  * bridges2: `source /jet/home/mscheel/load_git_annex.src`
  * expanse: `source /home/ux450022/load_git_annex.src`
+ * anvil: `source /home/x-mscheel/load_git_annex.src`
 
 ## Set up a local copy of SimAnnex
 
