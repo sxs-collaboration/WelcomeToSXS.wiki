@@ -41,4 +41,4 @@ One solution is to add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command,
 PubkeyAcceptedKeyTypes ssh-rsa
 ```
 to your local `~/.ssh/config` in the section for the remote machine you are accessing.
-Alternatively, create a new SSH key using the newer and more secure `ed25519` method. GitHub provides [instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+Alternatively, create a new SSH key using the newer and more secure `ed25519` method **unless you are trying to access CCEAnnex, SimAnnex, or Wheeler**, which doesn't recognize ed25519 keys. GitHub provides [instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
