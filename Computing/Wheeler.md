@@ -69,6 +69,19 @@ where `<NODE>` is the compute node you ssh'd into on Wheeler, e.g., wheeler014.
 Finally, type `localhost:<PORT>` into your favorite browser. If it asks for a password,
 this is the token printed when running `jupyter notebook` on Wheeler.
 
+### Parallel Bilby
+
+For running parallel bilby on Wheeler, you need to have the following modules loaded:
+
+    gcc/9.3.0 impi/2017.1 python/3.8.7 
+
+and should create a python venv (and activate it) before installing parallel bilby and its dependencies
+
+    python -m venv /path/to/python_venv
+    source /path/to/python_venv/bin/activate
+
+If you don't do this, then MPI interoperablitiy issue will cause your multi-node jobs to run forever or crash.
+
 #### gdb
 
 Within a single-node interactive job, a multithreaded executable can be
