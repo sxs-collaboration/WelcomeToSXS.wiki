@@ -306,9 +306,15 @@ due to the amount of data you might be visualizing.
 
 ## Disk Quotas
 
-To find out your disk quota on Panasas filesystems (/panfs/ds09/sxs) run
+To find out your disk usage on Panasas filesystems (/panfs/ds09/sxs) run
 
     /usr/local/adm/bin/fs_usage /panfs/ds09/sxs | grep `whoami`
+
+You can figure out your quota using
+
+    /usr/local/bin/pan_quota  -u `id -u`
+
+Note that you must be on `/panfs` somewhere for the command to succeed.
 
 ## Globus for File Transfers
 
