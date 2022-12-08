@@ -312,7 +312,7 @@ To find out your disk usage on Panasas filesystems (/panfs/ds09/sxs) run
 
 You can figure out your quota using
 
-    /usr/local/bin/pan_quota  -u `id -u`
+    /usr/local/bin/pan_quota
 
 Note that you must be on `/panfs` somewhere for the command to succeed.
 
