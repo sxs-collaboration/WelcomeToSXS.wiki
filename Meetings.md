@@ -38,9 +38,9 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Wednesdays 14:30 ET (11:30 PT)
   - Cornell undergrad visualization team.
 
-* [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
+* [SpECTRE Tech:](https://meet.google.com/tcr-kfpa-ewz)
   Thursdays 13:00 ET (10:00 PT) 
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
-  - Updates from everyone working on SpECTRE, followed by technical discussion.
+  - Technical questions about developing SpECTRE code.
 
 Note that some google meet links are used for more than one meeting. Also, the links are always open, so people are welcome to hop into a link to discuss things, at times when a meeting is not scheduled.
