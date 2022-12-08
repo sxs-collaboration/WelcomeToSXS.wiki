@@ -41,6 +41,6 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
 * [SpECTRE Tech:](https://meet.google.com/tcr-kfpa-ewz)
   Thursdays 13:00 ET (10:00 PT) 
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
-  - Technical questions about developing SpECTRE code.
+  - Technical questions by anyone writing SpECTRE code.
 
 Note that some google meet links are used for more than one meeting. Also, the links are always open, so people are welcome to hop into a link to discuss things, at times when a meeting is not scheduled.
