@@ -37,6 +37,7 @@ Institution key:
 | [Marlo Morales](https://physics.wsu.edu/people/grad-directory/m-morales/) |  | Graduate Research Assistant | WSU | Dr. Matthew Duez  | Marlo | marlo.ramomorales@wsu.edu | [MarloMo](https://github.com/MarloMo) | Higher order boundary conditions / SpEC |
 | Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods
+| [Peter James (PJ) Nee](https://www.aei.mpg.de/person/124907/339565) | he/him | PhD Student | AEI | AEI (Harald Pfeiffer) | Peter James Nee | peter.nee@aei.mpg.de | [PunJustice](https://github.com/PunJustice) | Numerical Relativity, Vacuum Simulations
 | Kyle Nelli | he/him | PhD Student | Caltech | Caltech (Saul) | Kyle Nelli | knelli@caltech.edu | [knelli2](https://github.com/knelli2) | SpECTRE and BBH
 | [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
