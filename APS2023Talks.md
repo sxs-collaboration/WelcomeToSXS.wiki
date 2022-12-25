@@ -6,5 +6,8 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Name (Institution): Title
 
+Celeste-Melize Ferrus (Flatiron Institute): Research Associate
+
+
 People attending:
 * Name
