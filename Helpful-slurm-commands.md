@@ -6,8 +6,8 @@ Details of all slurm commands can be [looked up online](https://slurm.schedmd.co
 The documentation supplied by each compute cluster is pretty good here (if not, please add to this wiki!).
 
 - To cancel all jobs of a user, do `scancel -u $USER`
-- To start a job, do `sbatch Submit.sh`. If you'd like to know when it's done or when it fails, do `sbatch --mail-user=YOUR_EMAIL --mail-type=END --mail-type=FAIL Submit.sh`
-- If you forget what a long running job was, do `scontrol show jobid JOB_ID`, where JOB_ID is the jobid of the job of interest
+- To start a job, do `sbatch Submit.sh`. If you'd like to know when it's done or when it fails, do `sbatch --mail-user=$YOUR_EMAIL --mail-type=END --mail-type=FAIL Submit.sh`
+- If you forget what a long running job was, do `scontrol show jobid $JOB_ID`, where $JOB_ID is the jobid of the job of interest
 
 ## Querying user limits on queues (which are called 'partitions' by slurm)
 This is something that you won't use every day, but can be important when debugging slurm problems. 
