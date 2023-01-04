@@ -2,6 +2,16 @@ This page contains general info for `wheeler.caltech.edu`. The full
 SLURM documentation can be found here:
 <https://slurm.schedmd.com/documentation.html>
 
+### SSH RSA Keys
+
+Newer version of OpenSSH have reduced support for RSA keys and this makes Wheeler unhappy. If you are having trouble SSHing in, pleas make sure you have
+
+```
+PubkeyAcceptedKeyTypes ssh-rsa
+```
+
+set in your `~/.ssh/config` for Wheeler.
+
 ### Compute Nodes
 
 Compute nodes on Wheeler have 24 physical cores and 64GB of RAM.
