@@ -6,8 +6,9 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Name (Institution): Title
 
-Celeste-Melize Ferrus (Flatiron Institute): Undetermined as of now
+* Celeste-Melize Ferrus (Flatiron Institute): Undetermined as of now
 
+* Michael Pajkos (Caltech): _Characterizing the Directional Dependence of Gravitational Wave Emission from Core-collapse Supernovae_
 
 People attending:
 * Name
