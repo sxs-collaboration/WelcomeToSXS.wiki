@@ -20,5 +20,7 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Yoonsoo Kim (Caltech) : Progress in GRMHD simulations with SpECTRE
 
+* Sarah Habib (Caltech) : _Improving Eccentricity Reduction in SpEC_
+
 People attending:
 * Name
