@@ -18,5 +18,7 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Tia Martineau (UNH): Behavior of dynamical ejecta from black hole-neutron star binaries near neutron star disruption limit
 
+* Yoonsoo Kim (Caltech) : Progress in GRMHD simulations with SpECTRE
+
 People attending:
 * Name
