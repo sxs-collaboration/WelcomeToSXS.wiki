@@ -8,6 +8,8 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Celeste-Melize Ferrus (Flatiron Institute): Undetermined as of now
 
+* Francois Foucart (UNH): Implementation of Monte-Carlo radiation transport for the treatment of neutrinos in the SpEC merger code
+
 * Michael Pajkos (Caltech): _Characterizing the Directional Dependence of Gravitational Wave Emission from Core-collapse Supernovae_
 
 People attending:
