@@ -22,5 +22,7 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Sarah Habib (Caltech) : _Improving Eccentricity Reduction for Black Hole Binaries in SpEC_
 
+* Himanshu Chaudhary (Caltech) : _Gauge conditions for Generalized Harmonic Evolution that reduce the deformations of the apparent horizon_
+
 People attending:
 * Name
