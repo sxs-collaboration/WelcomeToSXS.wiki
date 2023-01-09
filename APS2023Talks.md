@@ -14,5 +14,7 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Michael Pajkos (Caltech): _Characterizing the Directional Dependence of Gravitational Wave Emission from Core-collapse Supernovae_
 
+* Amelia Henkel (UNH): A Detailed Study of the Impact of Mass Ejecta and Velocity Profiles on Kilonova Properties with GEMMA
+
 People attending:
 * Name
