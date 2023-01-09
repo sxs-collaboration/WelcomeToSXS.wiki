@@ -16,6 +16,10 @@ set in your `~/.ssh/config` for Wheeler.
 
 Compute nodes on Wheeler have 24 physical cores and 64GB of RAM.
 
+##### Bad Nodes for MPI Jobs
+
+Certain nodes have been found to never execute MPI code. These nodes are wheeler061,wheeler063,wheeler099,wheeler105,wheeler110,wheeler126. (January 9th, 2023).
+
 ### Queues
 
 Jobs are sorted into one of two queues: the default `productionQ` with a
