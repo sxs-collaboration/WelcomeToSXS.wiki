@@ -10,6 +10,8 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Francois Foucart (UNH): Implementation of Monte-Carlo radiation transport for the treatment of neutrinos in the SpEC merger code
 
+* Keefe Mitman (Caltech): _Nonlinearities in Black Hole Ringdowns_
+
 * Michael Pajkos (Caltech): _Characterizing the Directional Dependence of Gravitational Wave Emission from Core-collapse Supernovae_
 
 People attending:
