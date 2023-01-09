@@ -16,5 +16,7 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Amelia Henkel (UNH): A Detailed Study of the Impact of Mass Ejecta and Velocity Profiles on Kilonova Properties with GEMMA
 
+* Tia Martineau (UNH): Behavior of dynamical ejecta from black hole-neutron star binaries near neutron star disruption limit
+
 People attending:
 * Name
