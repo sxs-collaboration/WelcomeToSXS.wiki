@@ -6,7 +6,6 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Name (Institution): Title
 
-* Celeste-Melize Ferrus (Flatiron Institute): Undetermined as of now
 
 * Francois Foucart (UNH): Implementation of Monte-Carlo radiation transport for the treatment of neutrinos in the SpEC merger code
 
