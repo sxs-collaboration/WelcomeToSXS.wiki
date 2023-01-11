@@ -23,5 +23,6 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Himanshu Chaudhary (Caltech) : _Gauge conditions for Generalized Harmonic Evolution that reduce the deformations of the apparent horizon_
 
+* Isaac Legred (Caltech) : _Simulating neutron stars with flexible equation of state parametrizations in SpECTRE_
 People attending:
 * Name
