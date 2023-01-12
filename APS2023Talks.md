@@ -27,5 +27,8 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 * Hengrui Zhu (Princeton) : _Excitation And Fitting Of A Ringing Black Hole_
 
+* Lorena Magaña Zertuche (UMiss) : _A Surrogate Model for Ringdown_
+
+
 People attending:
 * Name
