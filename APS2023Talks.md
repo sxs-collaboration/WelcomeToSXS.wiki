@@ -26,5 +26,6 @@ If you plan to submit an abstract, please list your name, institution, and title
 * Isaac Legred (Caltech) : _Simulating neutron stars with flexible equation of state parametrizations in SpECTRE_
 
 * Hengrui Zhu (Princeton) : _Excitation And Fitting Of A Ringing Black Hole_
+
 People attending:
 * Name
