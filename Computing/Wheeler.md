@@ -567,7 +567,7 @@ Singularity module file is in
 ### Mathematica
 
 Mathematica can be run on wheeler by running
-`module load mathematica/11.0` and then executing the command `math`.
+`module load mathematica/11.0` and then executing the command `math`. But you may need to put `!mathematica.caltech.edu` in your `.Mathematica/Licensing/mathpass` file to avoid activation key issues.
 
 ## Address Sanitizer
 The address sanitizer tries to allocate a huge amount of memory at the beginning of the process. It won't actually use all of it, but some of it. My guess is this is to ensure that it won't run out of memory during memory diagnostics. If `vm.overcommit_memory` is set to `2` then ASAN won't work. You can check this by running:
