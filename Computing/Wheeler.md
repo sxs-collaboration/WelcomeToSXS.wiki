@@ -4,13 +4,13 @@ SLURM documentation can be found here:
 
 ### SSH RSA Keys
 
-Newer version of OpenSSH have reduced support for RSA keys and this makes Wheeler unhappy. If you are having trouble SSHing in, pleas make sure you have
+Newer version of OpenSSH have reduced support for RSA keys and this makes Wheeler unhappy. If you are having trouble SSHing in, please make sure you have
 
 ```
 PubkeyAcceptedKeyTypes ssh-rsa
 ```
 
-set in your `~/.ssh/config` for Wheeler.
+set in your `~/.ssh/config` for Wheeler, or that you are using a newer ed25519 key.
 
 ### Compute Nodes
 
