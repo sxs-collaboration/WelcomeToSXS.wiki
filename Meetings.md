@@ -34,13 +34,13 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Wednesdays 13:30 ET (10:30 PT) 
   - For members of the exec committee. Minutes are available as github issues in [this github repo](https://github.com/sxs-collaboration/exec-committee-minutes) (available to the [sxs github group](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SXS-Github-Group)).
 
-* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Wednesdays 14:30 ET (11:30 PT)
-  - Cornell undergrad visualization team.
-
 * [SpECTRE Tech:](https://meet.google.com/tcr-kfpa-ewz)
   Thursdays 13:00 ET (10:00 PT) 
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Technical questions by anyone writing SpECTRE code.
+
+* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
+  Fridays 16:00 ET (13:00 PT)
+  - Cornell undergrad visualization team.
 
 Note that some google meet links are used for more than one meeting. Also, the links are always open, so people are welcome to hop into a link to discuss things, at times when a meeting is not scheduled.
