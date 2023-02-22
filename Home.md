@@ -42,6 +42,7 @@ If you would like to use SXS computing resources such as wheeler, see [the compu
 * [Paraview](paraview) for visualizing simulations
 * [qnm](qnm-(quasinormal-mode-package)) for computing quasi-normal modes
 * [Surrogate models](https://vijayvarma392.github.io/SurrogateMovie/) to quickly produce gravitational waveforms
+* [ColorMaps](colormaps) for ParaView and matplotlib that are perceptually uniform, colorblind friendly, and grey scale friendly.
 
 ### I want to meet up with other SXS people ...
 
