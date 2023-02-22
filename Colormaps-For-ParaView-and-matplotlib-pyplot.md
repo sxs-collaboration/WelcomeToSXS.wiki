@@ -3,6 +3,7 @@ You've done fantastic science, awesome! Now it's time to make plots and share yo
 # This is the 'deep' color palette from the 'seaborn' package. It's a variation
 # of matplotlib's default, but slightly more muted and more colorblind friendly.
 # To increase colorblind friendliness further we skip the orange color.
-axes.prop_cycle: cycler('color', ['4c72b0', '55a868', 'c44e52', '8172b3', '937860', 'da8bc3', '8c8c8c', 'ccb974', '64b5cd'])
+axes.prop_cycle: cycler('color', ['4c72b0', '55a868', 'c44e52', '8172b3',
+                                  '937860', 'da8bc3', '8c8c8c', 'ccb974', '64b5cd'])
 ```
 Seaborn also has a "colorblind" palette described [here](https://seaborn.pydata.org/tutorial/color_palettes.html#qualitative-color-palettes).
