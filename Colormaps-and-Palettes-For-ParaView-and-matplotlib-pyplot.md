@@ -8,6 +8,6 @@ axes.prop_cycle: cycler('color', ['4c72b0', '55a868', 'c44e52', '8172b3',
                                   '937860', 'da8bc3', '8c8c8c', 'ccb974', '64b5cd'])
 ```
 
-> https://github.com/sxs-collaboration/spectre/blob/develop/src/Visualization/Python/plots.mplstyle
+> From: https://github.com/sxs-collaboration/spectre/blob/develop/src/Visualization/Python/plots.mplstyle
 
 Seaborn also has a "colorblind" palette described [here](https://seaborn.pydata.org/tutorial/color_palettes.html#qualitative-color-palettes).
