@@ -15,3 +15,4 @@ Seaborn also has a "colorblind" palette described [here](https://seaborn.pydata.
 There are applications that allow you to have your computer display what one with a specific colorblindness would see. Two examples are:
 - [Color Oracle](https://colororacle.org/)
 - [Sim Daltonism](https://apps.apple.com/us/app/sim-daltonism/id693112260?mt=12)
+- On recent versions of macOS you can enable a filter in `System Settings-> Accessibility -> Display -> Color Filters`. Just make sure to increase intensity to the maximum.
