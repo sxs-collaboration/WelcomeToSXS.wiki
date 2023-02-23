@@ -641,3 +641,26 @@ Depending on the exact MPI installation different hardware backends can be used,
 2097152              5878.14  5733.51  331.00  335.70
 4194304              5853.38  5554.40  659.37  665.51
 ```
+
+### Changing user /panfs quotas
+
+In order to be able to change user quotas, you must have permission to `ssh admin@panasas-wheeler` You will not actually ssh there explicitly; you will run commands on Wheeler and the ssh will happen in the background (kind of like `git pull` and `git push` from/to a remote). To change quotas:
+* Make sure `/usr/local/adm/bin` is in your $PATH on wheeler.
+* On wheeler, pull all the current quotas to a (previously nonexistent) file. Here we will name the file `quotas_OLD`:
+```
+wheeler> get_panasas_quotas quotas_OLD
+```
+The above command will print something like `Successfully copied the limits file contents to /tmp/quotas`. You can ignore that message: `/tmp/quotas` is a file on `panasas-wheeler` (not on wheeler) that is temporarily generated as part of the `get_panasas_quotas` command.
+* Copy the quotas file so you have a backup in case you do something wrong:
+```
+wheeler> cp quotas_OLD quotas_NEW
+```
+* Edit `quotas_NEW` to change whatever quotas you want, using vi, emacs, etc. Each line in `quotas_NEW` looks like
+```
+user uid:17625 /SXS  1.8T 2T 0 0 scurtis@hpc.caltech.edu =
+```
+where columns 4 and 5 are the soft and hard quotas, and the email field is always `<USERNAME>@hpc.caltech.edu` and not the user's actual email.  **The soft quota should be 90% of the hard quota**.
+* Push `quotas_NEW` to the server:
+```
+wheeler> set_panasas_quotas quotas_NEW
+```
