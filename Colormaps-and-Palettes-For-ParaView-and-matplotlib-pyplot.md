@@ -11,3 +11,7 @@ axes.prop_cycle: cycler('color', ['4c72b0', '55a868', 'c44e52', '8172b3',
 > From: https://github.com/sxs-collaboration/spectre/blob/develop/src/Visualization/Python/plots.mplstyle
 
 Seaborn also has a "colorblind" palette described [here](https://seaborn.pydata.org/tutorial/color_palettes.html#qualitative-color-palettes).
+
+There are applications that allow you to have your computer display what one with a specific colorblindness would see. Two examples are:
+- [Color Oracle](https://colororacle.org/)
+- [Sim Daltonism](https://apps.apple.com/us/app/sim-daltonism/id693112260?mt=12)
