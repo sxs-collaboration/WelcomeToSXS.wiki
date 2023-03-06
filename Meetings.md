@@ -43,4 +43,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Fridays 16:00 ET (13:00 PT)
   - Cornell undergrad visualization team.
 
+* NR Community Call: [Wiki](https://github.com/sxs-collaboration/nr-community-call/wiki), [Zoom](https://mpi-aei.zoom.us/j/98949704345) First Monday of the month at 9am Pacific time
+  - Recent developments across the whole NR community
+
 Note that some google meet links are used for more than one meeting. Also, the links are always open, so people are welcome to hop into a link to discuss things, at times when a meeting is not scheduled.
