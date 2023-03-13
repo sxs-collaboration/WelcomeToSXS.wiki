@@ -4,8 +4,7 @@ You've done fantastic science, awesome! Now it's time to make plots and share yo
 # This is the 'deep' color palette from the 'seaborn' package. It's a variation
 # of matplotlib's default, but slightly more muted and more colorblind friendly.
 # To increase colorblind friendliness further we skip the orange color.
-axes.prop_cycle: cycler('color', ['4c72b0', '55a868', 'c44e52', '8172b3',
-                                  '937860', 'da8bc3', '8c8c8c', 'ccb974', '64b5cd'])
+axes.prop_cycle: cycler('color', ['4c72b0', '55a868', 'c44e52', '8172b3', '937860', 'da8bc3', '8c8c8c', 'ccb974', '64b5cd'])
 ```
 
 > From: https://github.com/sxs-collaboration/spectre/blob/develop/src/Visualization/Python/plots.mplstyle
@@ -16,3 +15,6 @@ There are applications that allow you to have your computer display what one wit
 - [Color Oracle](https://colororacle.org/)
 - [Sim Daltonism](https://apps.apple.com/us/app/sim-daltonism/id693112260?mt=12)
 - On recent versions of macOS you can enable a filter in `System Settings-> Accessibility -> Display -> Color Filters`. Just make sure to increase intensity to the maximum.
+
+## Changing the default `matplotlib` colormap
+To ensure that you always have colorblind-friendly palette when using `matplotlib`, there's an easy way to edit the default colormap so you don't have to copy/paste the above block of python code into every one of your scripts. There is a `matplotlib` config file located at `~/.config/matplotlib/matplotlibrc`. If this file doesn't exit, you'll need to create it. Then, just copy/paste the above block of code into the `~/.config/matplotlib/matplotlibrc` and your default color map should now be colorblind-friendly!
