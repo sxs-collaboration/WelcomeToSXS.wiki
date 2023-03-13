@@ -18,7 +18,9 @@ axes.prop_cycle: cycler('color', ['4c72b0', '55a868', 'c44e52', '8172b3',
 
 > From: https://github.com/sxs-collaboration/spectre/blob/develop/src/Visualization/Python/plots.mplstyle
 
-Seaborn also has a "colorblind" palette described [here](https://seaborn.pydata.org/tutorial/color_palettes.html#qualitative-color-palettes).
+More color palettes:
+- Seaborn also has a "colorblind" palette described [here](https://seaborn.pydata.org/tutorial/color_palettes.html#qualitative-color-palettes).
+- black/orange/blue from https://jfly.uni-koeln.de/color/
 
 ### Changing the default `matplotlib` colormap
 
