@@ -463,7 +463,7 @@ in the slurm manual. It might take a while to restart the daemon (a
 minute or two), or you may need to kill the process manually and then
 run `systemctl start slurmd`. You can then log out of the compute node
 and set the node back to IDLE by running
-`sudo scontrol update NodeName=wheeler019 State=IDLE Reason="Start node"`.
+`sudo /panfs/ds09/support/slurm/install/current/bin/scontrol update NodeName=wheeler019 State=IDLE Reason="Start node"`.
 The node will be in the `IDLE*` state, where the `*` means the node is
 "unreachable". This is because it might take a few (10-20) minutes for
 slurm to realize the node has returned. The node may even go back to a
