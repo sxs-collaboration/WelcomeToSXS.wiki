@@ -22,7 +22,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [SpEC Bugs:](https://meet.google.com/kro-cjua-wue) 
   Tuesdays 13:00 ET (10:00 PT)
-  [(Wiki)](https://wiki.black-holes.org/trac_ticket_meetings/home)
+  [(SXS PRs minus spectre PRs)](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Asxs-collaboration+-repo%3Asxs-collaboration%2Fspectre)
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
 
 * [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) 
