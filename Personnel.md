@@ -14,6 +14,7 @@ Institution key:
 
 | Name  | Pronouns | Position | Institution | PhD Institution / advisor | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Marceline Bonilla | she/her | post doc | CSUF | Cornell (Saul) | Marcie | marceline.bonilla@black-holes.org | [mar-celine](https://github.com/mar-celine) | Computational Domain; Beyond GR |
 | Luisa Buchman | she/her | Aff. Asst. Prof. | UW Bothell | UW (Seattle) with Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
 | Katerina Chatziioannou | she/her | Asst. Prof. | Caltech | Montana State | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis |
 | Himanshu Chaudhary | he/him | PhD Student | Caltech | Caltech (Saul) | Himanshu Chaudhary | hchaudha@caltech.edu | [GitHimanshuc](https://github.com/GitHimanshuc) | NR, Gauge conditions |
