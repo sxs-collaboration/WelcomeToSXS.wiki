@@ -3,6 +3,8 @@
 Low-level access to the SXS catalog (e.g. for adding new simulations) is done through the SimulationAnnex and CCEAnnex git-annex repositories.
 If you need permission to SimulationAnnex, contact any of the gitolite-admins (Mark, Larry, Harald, etc.).
 
+:warning: There have been several versions of the SimulationAnnex repo. The repo formerly known as `SimulationAnnex` before May 2019 is now called `SimulationAnnexPreMay2019` and is readonly.  The repo formerly known as `SimAnnex` that was used between May 2019 and June 2023 is now called `SimAnnexPreJune2023` and is readonly.  The new `SimulationAnnex` repo was created in early 2023 and made live in June 2023.
+
 ## git-annex
 
 SimulationAnnex and CCEAnnex use [git-annex](http://git-annex.branchable.com), which allows you to deal with large files in git without having to keep full copies of the large files in every clone of the repo and in every branch.  In git-annex, small files are treated as in plain git, as is metadata for large files.  Special 'git annex' commands are used to retrieve, modify, and push large files.
