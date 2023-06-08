@@ -1,11 +1,11 @@
 # SXS Simulation annex
 
-Low-level access to the SXS catalog (e.g. for adding new simulations) is done through the SimAnnex and CCEAnnex git-annex repositories.
-If you need permission to SimAnnex, contact any of the gitolite-admins (Mark, Larry, Harald, etc.).
+Low-level access to the SXS catalog (e.g. for adding new simulations) is done through the SimulationAnnex and CCEAnnex git-annex repositories.
+If you need permission to SimulationAnnex, contact any of the gitolite-admins (Mark, Larry, Harald, etc.).
 
 ## git-annex
 
-SimAnnex and CCEAnnex use [git-annex](http://git-annex.branchable.com), which allows you to deal with large files in git without having to keep full copies of the large files in every clone of the repo and in every branch.  In git-annex, small files are treated as in plain git, as is metadata for large files.  Special 'git annex' commands are used to retrieve, modify, and push large files.
+SimulationAnnex and CCEAnnex use [git-annex](http://git-annex.branchable.com), which allows you to deal with large files in git without having to keep full copies of the large files in every clone of the repo and in every branch.  In git-annex, small files are treated as in plain git, as is metadata for large files.  Special 'git annex' commands are used to retrieve, modify, and push large files.
 
 #### :warning: Warning! Do not use git-annex version 7 if it is less than 7.20191024 !
 Version 7.x of git-annex broke our workflow (it changed the behavior of `git add`). `git add` was later reverted to its original behavior in git-annex 7.20191024.  So please type `git annex version` and if the version is 7.x and younger than 7.20191024, do not use it; instead upgrade to at least 7.20191024 or downgrade to version 6.x or 5.x
@@ -57,14 +57,14 @@ For our compute clusters, someone has usually installed git-annex, so use that c
  * expanse: `source /home/ux450022/load_git_annex.src`
  * anvil: `source /home/x-mscheel/load_git_annex.src`
 
-## Set up a local copy of SimAnnex
+## Set up a local copy of SimulationAnnex
 
 ```
-git clone git@sxs-archive.tapir.caltech.edu:SimAnnex
-cd SimAnnex/
+git clone git@sxs-archive.tapir.caltech.edu:SimulationAnnex
+cd SimulationAnnex/
 make init     # Does `git annex init` and all other initialization things.
 ```
-:warning: Did `git clone` ask for a password? [Check your ssh.](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) You might have forgotten to forward your SSH keys to the supercomputer (the `-A` flag to `ssh`). Try `ssh git@sxs-archive.tapir.caltech.edu`: If it asks for a password, your ssh is still wrong.  If it gives you a list of repos you have access to but SimAnnex doesn't have the correct permissions, contact Mark, Larry, or Harald.
+:warning: Did `git clone` ask for a password? [Check your ssh.](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) You might have forgotten to forward your SSH keys to the supercomputer (the `-A` flag to `ssh`). Try `ssh git@sxs-archive.tapir.caltech.edu`: If it asks for a password, your ssh is still wrong.  If it gives you a list of repos you have access to but SimulationAnnex doesn't have the correct permissions, contact Mark, Larry, or Harald.
 
 To easily access data by SXSId do: 
 ```
@@ -75,9 +75,9 @@ This will create two directories, PrivateLinks and PublicLinks, with symbolic li
 
 ## Set up a local copy of CCEAnnex
 
-The procedure is identical to that of setting up a local copy of SimAnnex except replace `SimAnnex` with `CCEAnnex` everywhere
+The procedure is identical to that of setting up a local copy of SimulationAnnex except replace `SimulationAnnex` with `CCEAnnex` everywhere
 
-## Copy data from SimAnnex (or CCEAnnex) to your local machine
+## Copy data from SimulationAnnex (or CCEAnnex) to your local machine
 git-annex works differently than plain git: the large files are copied only if you request them individually using `git annex get` (this is a good thing!  You don't want `git clone` trying to copy 50TB to your laptop!)
 
 To copy the data onto your local machine, from within the local git repository you set up above, do the following:
@@ -93,10 +93,10 @@ git annex merge
 git annex drop <path>
 ```
 
-## Add new data to SimAnnex and CCEAnnex
+## Add new data to SimulationAnnex and CCEAnnex
 
 Please use [BFI](https://github.com/sxs-collaboration/BFI/wiki/Archiving-Runs) to do this.  
-But if you **really** need to do something manually, you **really** know what you are doing, see [SimAnnex_old_wiki](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/simulation_annex.md#to-addmodify-data-to-the-annex-server).
+But if you **really** need to do something manually, you **really** know what you are doing, see [SimulationAnnex_old_wiki](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/simulation_annex.md#to-addmodify-data-to-the-annex-server).
 
 ## Checking size of annex
 
@@ -112,9 +112,9 @@ Note: The path can be anything inside the annex.
 
 # Cornell Mirrors
 
-There are mirrors of both the SimAnnex (not yet completed as of Oct. 31, 2022) and CCEAnnex at Cornell. These are behind a VPN and can only be accessed on the Cornell astronomy/VPN network. They are designed to serve more as a secure backup than a second access point to the data. Thus, the instructions here will detail the setup and maintenance of the machines rather than retrieving data from them.
+There are mirrors of both the SimulationAnnex (not yet completed as of Oct. 31, 2022) and CCEAnnex at Cornell. These are behind a VPN and can only be accessed on the Cornell astronomy/VPN network. They are designed to serve more as a secure backup than a second access point to the data. Thus, the instructions here will detail the setup and maintenance of the machines rather than retrieving data from them.
 
-The SimAnnex is at: `sxs-annex.astro.cornell.edu` with location `/volume1/sxs-annex/SimAnnex`
+The SimulationAnnex is at: `sxs-annex.astro.cornell.edu` with location `/volume1/sxs-annex/SimulationAnnex`
 The CCEAnnex is at: `sxs-annex8.astro.cornell.edu` with location `/volume1/sxs-annex/CCEAnnex`
 
 You can access their web interface on port 5001, e.g. `sxs-annex.astro.cornell.edu:5001`. Again, you need to be on the VPN.
@@ -137,14 +137,14 @@ Getting git-annex must be done from the command line.
 4. log out and log back in
 5. Set up SSH keys, e.g. `ssh-keygen -t rsa -b 4096 -C "nd357@cornell.edu"`
    No need to have a password protected SSH key here, that can actually cause problems since we will have a cron job pulling the latest Annex periodically.
-6. Make sure the SSH key has access to the SimAnnex and CCEAnnex
+6. Make sure the SSH key has access to the SimulationAnnex and CCEAnnex
 7. In the web interface of the Synology boxes, create a shared drive at `/volume1` named `sxs-annex`.
 8. In an SSH session `cd /volume1/sxs-annex`.
 9. Clone the annex you want, and follow the usual annex setup instructions
 
 ### Periodic Backups
 
-The Annex at Cornell will automatically initiate a copy of any new data once a week, Sunday at 00:00 Eastern. This is set up in the Synology interface: `Control Panel`->`Task Scheduler` under the task named `Pull CCEAnnex` (there is a `Pull SimAnnex` for the sim annex). The body of that task is:
+The Annex at Cornell will automatically initiate a copy of any new data once a week, Sunday at 00:00 Eastern. This is set up in the Synology interface: `Control Panel`->`Task Scheduler` under the task named `Pull CCEAnnex` (there is a `Pull SimulationAnnex` for the sim annex). The body of that task is:
 ```sh
 . $HOME/.bashrc
 cd /volume1/sxs-annex/CCEAnnex
