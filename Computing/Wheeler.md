@@ -28,7 +28,10 @@ Certain nodes have been found to never execute MPI code. These nodes are (as of 
 
 Also, I (Kyle Nelli) just ran an 8-node job on Wheeler that was considerably slower than an identical job run on a different 8 nodes. The offending 8 nodes were wheeler[017-021,101-103]. Not sure which of these are the bad ones though. (January 19th, 2023)
 
-You can avoid bad nodes by, e.g. `#SBATCH --exclude=wheeler061,wheeler063` in your batch script.  The syntax `#SBATCH --exclude=wheeler[061-063]` also works.
+You can avoid bad nodes by, e.g. `#SBATCH --exclude=wheeler061,wheeler063` in your batch script.  The syntax `#SBATCH --exclude=wheeler[061-063]` also works and will ignore nodes 061, 062, and 063.
+
+#### Mitigating some bad nodes
+ * I (Mark) put wheeler099 into a DOWN state on Jun 23, 2023.  (Lets see if it stays that way) (Of course this doesn't fix the problem)
 
 ### Queues
 
