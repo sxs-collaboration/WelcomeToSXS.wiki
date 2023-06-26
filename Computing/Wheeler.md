@@ -19,12 +19,12 @@ Compute nodes on Wheeler have 24 physical cores and 64GB of RAM.
 ### :warning: Some wheeler nodes do not work properly. It is not clear why.
 
 Certain nodes have been found to never execute MPI code. These nodes are (as of January 9th, 2023)
-* wheeler061
+* wheeler061 (But worked fine for FLASH on June 23, 2023)
 * wheeler063
 * wheeler099
-* wheeler105
-* wheeler110
-* wheeler126.
+* wheeler105 (But worked fine for SpEC on June 23, 2023)
+* wheeler110 (But worked fine for SpEC on June 23, 2023)
+* wheeler126 (But worked fine for SpEC on June 23, 2023)
 
 Also, I (Kyle Nelli) just ran an 8-node job on Wheeler that was considerably slower than an identical job run on a different 8 nodes. The offending 8 nodes were wheeler[017-021,101-103]. Not sure which of these are the bad ones though. (January 19th, 2023)
 
