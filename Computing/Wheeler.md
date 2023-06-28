@@ -59,9 +59,17 @@ manual use `man sinfo`.
 
 ### Interactive Jobs
 
-In addition, to submit an interactive job to the debug queue, use
+In addition, to submit an interactive job to the debug queue, use *one* of the following commands (see warning :warning: below)
 
     srun -p debug -n <number of cores> -t <time in minutes> --pty /bin/bash
+
+or
+
+    srun -p debug -N <number of nodes> -c <number of cores per node> -t <time in minutes> --pty /bin/bash
+
+:warning: For running SpEC, which assumes one mpi rank per core, use the `-n` option.
+For running SpECTRE, which assumes on mpi rank per node, use the `-c` option. Using the
+wrong option can result in MPI hangs. :warning:
 
 You can change the number of processes used on each node by defining
 `--ntasks-per-node`. Note that `<number of cores>` does **NOT** need to
