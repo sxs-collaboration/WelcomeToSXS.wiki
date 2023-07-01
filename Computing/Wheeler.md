@@ -371,21 +371,21 @@ Personal" (GCP) endpoint on Wheeler. Follow the steps below:
     Installation instructions
     <https://docs.globus.org/how-to/globus-connect-personal-linux/>.
 2.  On wheeler, the GCP tools are provided in a module. The endpoint can
-    be set up and started using the command line:
+    be set up and started using the command line To set up your endpoint run
 
-<!-- -->
+```sh
+module load globus-personal/2.3.6
+globusconnectpersonal -setup <YOUR_ENDPOINT_KEY>
+```
 
-        - To set up your endpoint run<code>
+where you must replace `<YOUR_ENDPOINT_KEY>` with the key generated in item 1 above.
+To start the Globus server run
 
-$ module load globus-personal/2.3.6 $ globusconnectpersonal -setup
-\<YOUR_ENDPOINT_KEY\> \</code\> where you must replace
-`<YOUR_ENDPOINT_KEY>` with the key generated in item 1 above.
+```sh
+globusconnectpersonal -start -restrict-paths "/panfs/ds09/sxs/<USERNAME>/,/home/<USERNAME>/" &
+```
 
-        - To start the Globus server run<code>
-
-$ globusconnectpersonal -start -restrict-paths
-"/panfs/ds08/sxs/\<USERNAME\>/,/home/\<USERNAME\>/" & \</code\> where
-you must replace `<USERNAME>` with the output of `whoami`.
+where you must replace `<USERNAME>` with the output of `whoami`.
 
 At this point you should see Wheeler under the "Administered by You" tab
 in the Endpoints page of the Globus web app. If you click on Wheeler you
