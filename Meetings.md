@@ -17,7 +17,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Discussion of matter simulations (e.g. BHNS, NSNS) using SpEC.
 
 * [Surrogate Models:](https://cornell.zoom.us/j/99927521862?pwd=cFVWcHlLY3ZvMjJQUXV0SlRuTEhKUT09)
-  Tuesdays 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
+  Every other Thursday 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
   - Discussions of building surrogate models for numerical relativity simulation output.
 
 * [SpEC Bugs:](https://meet.google.com/kro-cjua-wue) 
