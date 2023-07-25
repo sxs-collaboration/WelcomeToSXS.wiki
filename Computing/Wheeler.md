@@ -188,15 +188,12 @@ example submit script that launches two 12-core job steps:
     # launches MPI jobs. In this setup the jobs are not explicitly
     # pinned to specific cores. You can set specific cores to run
     # on by launching with
-    #  'srun --mpi=pmi2 -n 12 --cpu_bind=map_cpu:0,1,2,3,etc ./Spells'
+    #  'srun --mpi=pmi2 -n 12 --cpu_bind=map_cpu:0,1,2,3,etc MyExecutable'
     cd ./A0.075
-    DoMultipleRuns -B -c 'mpirun -np 12 ./Spells'
-                   > SpEC.out & 2>&1
-
+    mpirun -np 12 MyExecutable >Output.out 2>&1 &
 
     cd ../A0.0755
-    DoMultipleRuns -B -c 'mpirun -np 12 ./Spells'
-                   > SpEC.out & 2>&1
+    mpirun -np 12 MyExecutable >Output.out 2>&1 &
 
     # Wait for the backgrounded jobs to complete
     wait
