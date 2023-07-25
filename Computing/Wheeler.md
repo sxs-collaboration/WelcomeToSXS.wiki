@@ -201,6 +201,20 @@ example submit script that launches two 12-core job steps:
 The `wait` command at the end of the submit script is important; without
 it the job would end before the backgrounded tasks completed.
 
+In order to achieve good performance when running multiple executables on a single
+node they must all have their own dedicated cores. For MPI executables `mpirun` can pin
+executables to cores. For single or multithreaded applications `taskset` can be used.
+For SpECTRE or other Charm++-based executables (e.g. SpECTRE CCE) you can use
+```
+{spectre_build_dir}/bin/CharacteristicExtract ++ppn 1 +setcpuaffinity \
+    +pemap some_number1 \
+    +commap some_number2 2>&1 &
+```
+In this example CCE is run on 2 cores, 1 communication core and 1 worker core. The `+pemap`
+specifies which core(s) the worker(s) should use, while `+commap` specifies which core(s)
+the communication thread(s) should be placed on. See the Charm++ manual for more details.
+
+
 ### ParaView for Visualizations
 
 ParaView is installed for off-screen rendering using the OSMesa 17.3.3
