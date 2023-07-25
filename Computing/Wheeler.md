@@ -214,6 +214,49 @@ In this example CCE is run on 2 cores, 1 communication core and 1 worker core. T
 specifies which core(s) the worker(s) should use, while `+commap` specifies which core(s)
 the communication thread(s) should be placed on. See the Charm++ manual for more details.
 
+Similarly, you can even run 24 serial jobs in parallel:
+
+    #!/bin/bash -
+    #SBATCH -o SpEC.stdout
+    #SBATCH -e SpEC.stdout
+    #SBATCH --ntasks-per-node 24
+    #SBATCH -A sxs
+    #SBATCH --no-requeue
+    #SBATCH -J ID_delta_1_82_
+    #SBATCH --nodes 1
+    #SBATCH -t 01:00:00
+    #SBATCH --mem-per-cpu=2G
+
+    # load modules, etc.
+
+    # Now run 24 serial jobs in parallel, each in the background with `&`
+    MyExecutable0 >Output0.out 2>&1 &
+    MyExecutable1 >Output1.out 2>&1 &
+    MyExecutable2 >Output2.out 2>&1 &
+    MyExecutable3 >Output3.out 2>&1 &
+    MyExecutable4 >Output4.out 2>&1 &
+    MyExecutable5 >Output5.out 2>&1 &
+    MyExecutable6 >Output6.out 2>&1 &
+    MyExecutable7 >Output7.out 2>&1 &
+    MyExecutable8 >Output8.out 2>&1 &
+    MyExecutable9 >Output9.out 2>&1 &
+    MyExecutable10 >Output10.out 2>&1 &
+    MyExecutable11 >Output11.out 2>&1 &
+    MyExecutable12 >Output12.out 2>&1 &
+    MyExecutable13 >Output13.out 2>&1 &
+    MyExecutable14 >Output14.out 2>&1 &
+    MyExecutable15 >Output15.out 2>&1 &
+    MyExecutable16 >Output16.out 2>&1 &
+    MyExecutable17 >Output17.out 2>&1 &
+    MyExecutable18 >Output18.out 2>&1 &
+    MyExecutable19 >Output19.out 2>&1 &
+    MyExecutable20 >Output20.out 2>&1 &
+    MyExecutable21 >Output21.out 2>&1 &
+    MyExecutable22 >Output22.out 2>&1 &
+    MyExecutable23 >Output23.out 2>&1 &
+
+    # Wait for the backgrounded jobs to complete
+    wait
 
 ### ParaView for Visualizations
 
