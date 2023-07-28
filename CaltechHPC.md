@@ -1,8 +1,10 @@
 Documentation: https://www.hpc.caltech.edu
 
+SXS software: `module use /central/groups/sxs/modules`
+
 ## Running ParaView scripts
 
-
+Load the `paraview/5.11.1-egl` module. Then use `pvpython` to render.
 
 ## Running ParaView interactively (GUI)
 
