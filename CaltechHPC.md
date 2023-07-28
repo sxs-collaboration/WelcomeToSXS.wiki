@@ -1,8 +1,12 @@
 Documentation: https://www.hpc.caltech.edu
 
-## Running ParaView
+## Running ParaView scripts
 
-One way of running ParaView is with the interactive desktops:
+
+
+## Running ParaView interactively (GUI)
+
+One way of running ParaView interactively is with the interactive desktop:
 
 1. Login to https://interactive.hpc.caltech.edu/.
 2. Request an interactive desktop on a compute node.
@@ -13,3 +17,5 @@ One way of running ParaView is with the interactive desktops:
   ```
 
   The `--mesa` tells ParaView to use the CPU for rendering instead of GPUs. Please update this Wiki if you figure out how to use the GPU.
+
+Alternatively, we can try running a `pvserver` on a compute node and connecting to it from the GUI running on your local machine. This needs some SSH port forwarding from `localhost` to the compute node.
