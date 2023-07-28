@@ -1,5 +1,3 @@
-# CaltechHPC
-
 Documentation: https://www.hpc.caltech.edu
 
 ## Running ParaView
