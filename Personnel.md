@@ -46,7 +46,7 @@ Institution key:
 | Rob Owen | he/him | Assoc. Prof. | Oberlin College | Caltech | Rob Owen | rowen@oberlin.edu | roboberlin | Horizon structure, gauge invariant quantities
 | Michael Pajkos | he/him | postdoc | Caltech | Michigan St. (Sean Couch) | Mike Pajkos | mpajkos@caltech.edu | pajkosmi | Supernova theory, (relativistic) multiphysics codes, GWs
 | Harald Pfeiffer | he/him | Prof | AEI | Cornell w/ Saul | Harald Pfeiffer | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
-| Hannes Rüter | he/him | postdoc | University of Coimbra | Friedrich Schiller University Jena | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
+| Hannes Rüter | he/him | postdoc | Instituto Superior Tecnico / University of Lisbon | Friedrich Schiller University Jena | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 |Saul Teukolsky | he/him | Prof | Cornell & Caltech | |teukolsky | saul@astro.cornell.edu | teukolsky | | 
