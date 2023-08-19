@@ -23,6 +23,7 @@ Institution key:
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Matt Giesler | he/him | postdoc | Cornell | Caltech | matt | mgiesler@cornell.edu | mgiesler | BHs/GWs/SpEC |
+| Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
 | Roland Haas | he/him | research staff | UIUC | | rhaas | rhaas@illinois.edu | [rhaas80](https://github.com/rhaas80) | NS simulations |
 | Francois Hebert | he/him | postdoc | Caltech | Cornell | francois | fhebert@caltech.edu | [fmahebert](https://github.com/fmahebert) | discontinuous Galerkin and limiters / lensing |
 | Sophie Hourihane | she/they | Graduate student | Caltech | Caltech (Katerina Chatziiouannou) | Sophie Hourihane | sohour@caltech.edu | [sophiehourihane](https://github.com/sophiehourihane) | Eccentric waveforms |
@@ -37,7 +38,7 @@ Institution key:
 | [Lorena Magaña Zertuche](https://github.com/lmagana3) | she/her | Graduate Student | U. of Mississippi | U. of Mississippi with Leo Stein | Lorena Magaña Zertuche | lmaganaz@go.olemiss.edu | lmagana3 | QNMs, wf modeling, LIGO, LISA, machine learning |
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Graduate Student | Caltech | Caltech with Saul | keefemitman | kmitman@caltech.edu | keefemitman | Memory Effects; CCE |
 | [Marlo Morales](https://physics.wsu.edu/people/grad-directory/m-morales/) |  | Graduate Research Assistant | WSU | Dr. Matthew Duez  | Marlo | marlo.ramomorales@wsu.edu | [MarloMo](https://github.com/MarloMo) | Higher order boundary conditions / SpEC |
-| Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
+| [Elias R. Most](https://eliasrolandmost.com)|he/him | Asst. Prof.| Caltech | Frankfurt w/ Rezzolla|  Elias Most | emost@caltech.edu | ermost | Relativistic Astrophysics, Numerical Relativity|
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods
 | [Peter James (PJ) Nee](https://www.aei.mpg.de/person/124907/339565) | he/him | PhD Student | AEI | AEI (Harald Pfeiffer) | Peter James Nee | peter.nee@aei.mpg.de | [PunJustice](https://github.com/PunJustice) | Numerical Relativity, Vacuum Simulations
 | Kyle Nelli | he/him | PhD Student | Caltech | Caltech (Saul) | Kyle Nelli | knelli@caltech.edu | [knelli2](https://github.com/knelli2) | SpECTRE and BBH
