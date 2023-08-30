@@ -19,7 +19,7 @@ Institution key:
 | Luisa Buchman | she/her | Aff. Asst. Prof. | UW Bothell | UW (Seattle) with Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
 | Katerina Chatziioannou | she/her | Asst. Prof. | Caltech | Montana State | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis |
 | Himanshu Chaudhary | he/him | PhD Student | Caltech | Caltech (Saul) | Himanshu Chaudhary | hchaudha@caltech.edu | [GitHimanshuc](https://github.com/GitHimanshuc) | NR, Gauge conditions |
-| Nils Deppe | he/him | postdoc | Caltech | Cornell | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods |
+| Nils Deppe | he/him | Asst. Prof. | Cornell | Cornell (Saul) | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods/BNS/CCSN/Disks |
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Matt Giesler | he/him | postdoc | Cornell | Caltech | matt | mgiesler@cornell.edu | mgiesler | BHs/GWs/SpEC |
