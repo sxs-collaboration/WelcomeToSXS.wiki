@@ -56,3 +56,4 @@ Institution key:
 | Akshay Khadse | he/him | Graduate Student | U. of Mississippi | U. of Mississippi | akhadse | akhadse@go.olemiss.edu | [akhadse](https://github.com/akhadse) | Numerical Relativity, Gravitational waves, Machine Learning |
 | Antoni Ramos-Buades | he/him | postdoc | AEI Potsdam | U. of the Balearic Islands/Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell (Saul) | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
+| Alex Pandya | he/him | Postdoc | Cornell | Princeton (Frans Pretorius) | Alex Pandya | alex.pandya@cornell.edu  | aapandy2 | Numerical Relativity, Relativistic Hydrodynamics |
