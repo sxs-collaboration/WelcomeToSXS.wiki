@@ -19,6 +19,7 @@ If you would like to use SXS computing resources such as wheeler, see [the compu
 * [SXS Meetings](Meetings)
 * [SXS Github](SXS-Github-Group)
 * [SXS Computing Resources](Computing-Resources)
+* [SXS Mailing lists](SXS-Mailing-Lists)
 * [Inclusion and Diversity within SXS](Diversity-and-inclusion)
 * [Acronyms and Abbreviations](Acronyms-and-Abbreviations)
 * [SXS Logos](https://github.com/sxs-collaboration/WelcomeToSXS/tree/master/SXS%20Logos)
