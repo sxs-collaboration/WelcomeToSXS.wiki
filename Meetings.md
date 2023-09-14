@@ -21,10 +21,18 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - [SXS PRs minus SpECTRE PRs](https://github.com/pulls?page=1&q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Asxs-collaboration+-repo%3Asxs-collaboration%2Fspectre+-repo%3Asxs-collaboration%2Fspectre_vizualization)
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
 
+* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
+  Tuesdays 11:40 ET (08:40 PT)
+  - Cornell undergrad visualization team.
+
 * [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) 
   Wednesdays 11:00 ET (08:00 PT)
   [(Wiki)](https://github.com/sxs-collaboration/vacuum-call-notes)
   - Discussion of issues related to BBH simulations with SpEC.
+
+* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
+  Thursdays 09:00 ET (06:00 PT)
+  - Cornell undergrad visualization team.
 
 * [Surrogate Models:](https://meet.google.com/vaz-wefm-poa)
   Every other Thursday 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
@@ -38,10 +46,6 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
 * [SXS Executive Committee: ](https://meet.google.com/war-hokn-rhj)
   Thursdays 14:30 ET (11:30 PT) 
   - For members of the exec committee. Minutes are available as github issues in [this github repo](https://github.com/sxs-collaboration/exec-committee-minutes) (available to the [sxs github group](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SXS-Github-Group)).
-
-* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Fridays 16:00 ET (13:00 PT)
-  - Cornell undergrad visualization team.
 
 * NR Community Call: [Wiki](https://github.com/sxs-collaboration/nr-community-call/wiki), [Zoom](https://mpi-aei.zoom.us/j/98949704345); First Monday of the month at 9am Pacific time
   - Recent developments across the whole NR community
