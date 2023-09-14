@@ -16,10 +16,6 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   [(Wiki)](https://wiki.black-holes.org/hydro_meetings/home)
   - Discussion of matter simulations (e.g. BHNS, NSNS) using SpEC.
 
-* [Surrogate Models:](https://cornell.zoom.us/j/99927521862?pwd=cFVWcHlLY3ZvMjJQUXV0SlRuTEhKUT09)
-  Every other Thursday 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
-  - Discussions of building surrogate models for numerical relativity simulation output.
-
 * [SpEC Bugs:](https://meet.google.com/kro-cjua-wue) 
   Tuesdays 13:00 ET (10:00 PT)
   - [SXS PRs minus SpECTRE PRs](https://github.com/pulls?page=1&q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Asxs-collaboration+-repo%3Asxs-collaboration%2Fspectre+-repo%3Asxs-collaboration%2Fspectre_vizualization)
@@ -29,6 +25,10 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   Wednesdays 11:00 ET (08:00 PT)
   [(Wiki)](https://github.com/sxs-collaboration/vacuum-call-notes)
   - Discussion of issues related to BBH simulations with SpEC.
+
+* [Surrogate Models:](meet.google.com/vaz-wefm-poa)
+  Every other Thursday 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
+  - Discussions of building surrogate models for numerical relativity simulation output.
 
 * [SpECTRE Tech:](https://meet.google.com/tcr-kfpa-ewz)
   Thursdays 13:15 ET (10:15 PT) 
