@@ -148,24 +148,30 @@ the job starts, if it is aborted, and when it finishes.
 
 ### Multiple Job Steps in a Single Job
 
-Sometimes a program cannot effectively parallelize to a full single
-node. This might be because it is using inherently serial algorithms.
-However, it is possible to run several different instances of this
-program doing slightly different work on the same node. Since most HPC
-systems (Wheeler included) require using a full node at a time, these
-smaller serial jobs can pose a real problem in terms of effectively
-using computing resources. To run several instances of the same program
-on the same node on different cores you must make sure that none of the
-job steps/sub-jobs request more than an even split of resources. Or,
-more precisely, the sum of the resources requested by all the job steps
-cannot exceed the total resources requested. For example, by default
-each job step will receive all memory on the node and so multiple job
-steps cannot be run at the same time. The slurm argument
+By default, every job on wheeler reserves an integer number of nodes, where each node has 24 cores.  By default, you cannot request part of a node. So what do you do if you want to run a job that takes fewer than 24 cores? Please **do not** just run that job on a 24-core node without thinking; by default if you run (for example) a 4-core job on a 24-core node, then 20 cores are doing nothing, and nobody else (including other jobs owned by you) can use them.  So here's what you do:
 
-    --mem-per-cpu
+#### Method 1: request part of a node
 
-allows specifying the amount of memory available per core. Here is an
-example submit script that launches two 12-core job steps:
+The reason that you normally cannot request part of a node is that slurm assumes your job needs all the RAM on the node, which for wheeler is 48GB. However, if you tell slurm that you need less memory than the full 48GB, then slurm will allow your job to run on part of a node. The option for doing this is `#SBATCH --mem-per-cpu=2G` which specifies the amount of RAM per core.  Since there are 24 cores on a node, 2G per core means 48G on the whole node.  If you need less memory than 2G please use that number instead.
+
+Here's an example script that uses 12 cores (`--ntasks-per-node 12`) and uses `--mem-per-cpu` to allow more than once job to run.
+
+    #!/bin/bash -
+    #SBATCH -o SpEC.stdout
+    #SBATCH -e SpEC.stdout
+    #SBATCH --ntasks-per-node 12
+    #SBATCH -A sxs
+    #SBATCH --no-requeue
+    #SBATCH -J ID_delta_1_82_
+    #SBATCH --nodes 1
+    #SBATCH -t 01:00:00
+    #SBATCH --mem-per-cpu=2G
+
+    mpirun -np 12 MyExecutable >Output.out 2>&1
+
+#### Method 2: Run multiple jobs in the same slurm script
+
+Here is an example submit script that launches two 12-core job steps together:
 
     #!/bin/bash -
     #SBATCH -o SpEC.stdout
@@ -182,7 +188,6 @@ example submit script that launches two 12-core job steps:
     umask 0022
     set -x
     # load modules, etc.
-
 
     # Note that the '&' is used to background each job step that
     # launches MPI jobs. In this setup the jobs are not explicitly
@@ -213,50 +218,6 @@ For SpECTRE or other Charm++-based executables (e.g. SpECTRE CCE) you can use
 In this example CCE is run on 2 cores, 1 communication core and 1 worker core. The `+pemap`
 specifies which core(s) the worker(s) should use, while `+commap` specifies which core(s)
 the communication thread(s) should be placed on. See the Charm++ manual for more details.
-
-Similarly, you can even run 24 serial jobs in parallel:
-
-    #!/bin/bash -
-    #SBATCH -o SpEC.stdout
-    #SBATCH -e SpEC.stdout
-    #SBATCH --ntasks-per-node 24
-    #SBATCH -A sxs
-    #SBATCH --no-requeue
-    #SBATCH -J ID_delta_1_82_
-    #SBATCH --nodes 1
-    #SBATCH -t 01:00:00
-    #SBATCH --mem-per-cpu=2G
-
-    # load modules, etc.
-
-    # Now run 24 serial jobs in parallel, each in the background with `&`
-    MyExecutable0 >Output0.out 2>&1 &
-    MyExecutable1 >Output1.out 2>&1 &
-    MyExecutable2 >Output2.out 2>&1 &
-    MyExecutable3 >Output3.out 2>&1 &
-    MyExecutable4 >Output4.out 2>&1 &
-    MyExecutable5 >Output5.out 2>&1 &
-    MyExecutable6 >Output6.out 2>&1 &
-    MyExecutable7 >Output7.out 2>&1 &
-    MyExecutable8 >Output8.out 2>&1 &
-    MyExecutable9 >Output9.out 2>&1 &
-    MyExecutable10 >Output10.out 2>&1 &
-    MyExecutable11 >Output11.out 2>&1 &
-    MyExecutable12 >Output12.out 2>&1 &
-    MyExecutable13 >Output13.out 2>&1 &
-    MyExecutable14 >Output14.out 2>&1 &
-    MyExecutable15 >Output15.out 2>&1 &
-    MyExecutable16 >Output16.out 2>&1 &
-    MyExecutable17 >Output17.out 2>&1 &
-    MyExecutable18 >Output18.out 2>&1 &
-    MyExecutable19 >Output19.out 2>&1 &
-    MyExecutable20 >Output20.out 2>&1 &
-    MyExecutable21 >Output21.out 2>&1 &
-    MyExecutable22 >Output22.out 2>&1 &
-    MyExecutable23 >Output23.out 2>&1 &
-
-    # Wait for the backgrounded jobs to complete
-    wait
 
 ### ParaView for Visualizations
 
