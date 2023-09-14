@@ -68,7 +68,7 @@ or
     srun -p debug -N <number of nodes> -c <number of cores per node> -t <time in minutes> --pty /bin/bash
 
 :warning: For running SpEC, which assumes one mpi rank per core, use the `-n` option.
-For running SpECTRE, which assumes on mpi rank per node, use the `-c` option. Using the
+For running SpECTRE, which assumes one mpi rank per node, use the `-c` option. Using the
 wrong option can result in MPI hangs. :warning:
 
 You can change the number of processes used on each node by defining
@@ -148,7 +148,7 @@ the job starts, if it is aborted, and when it finishes.
 
 ### Multiple Job Steps in a Single Job
 
-By default, every job on wheeler reserves an integer number of nodes, where each node has 24 cores.  By default, you cannot request part of a node. So what do you do if you want to run a job that uses fewer than 24 cores? Please **do not** just run that job on a 24-core node without thinking; by default if you run (for example) a 4-core job on a 24-core node, then 20 cores will be doing nothing, and nobody else (including other jobs owned by you) can use them.  So here's what you do:
+By default, every job on wheeler reserves an integer number of nodes, where each node has 24 cores.  By default, you cannot request part of a node. So what do you do if you want to run a job that uses fewer than 24 cores? Please **do not** just run that job on a 24-core node without thinking; by default if you run (for example) a 4-core job on a 24-core node, then 20 cores will be doing nothing, and nobody else can use them (including other jobs owned by you).  So here's what you do:
 
 #### Method 1: request part of a node
 
