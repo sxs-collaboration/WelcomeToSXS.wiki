@@ -148,13 +148,13 @@ the job starts, if it is aborted, and when it finishes.
 
 ### Multiple Job Steps in a Single Job
 
-By default, every job on wheeler reserves an integer number of nodes, where each node has 24 cores.  By default, you cannot request part of a node. So what do you do if you want to run a job that takes fewer than 24 cores? Please **do not** just run that job on a 24-core node without thinking; by default if you run (for example) a 4-core job on a 24-core node, then 20 cores are doing nothing, and nobody else (including other jobs owned by you) can use them.  So here's what you do:
+By default, every job on wheeler reserves an integer number of nodes, where each node has 24 cores.  By default, you cannot request part of a node. So what do you do if you want to run a job that uses fewer than 24 cores? Please **do not** just run that job on a 24-core node without thinking; by default if you run (for example) a 4-core job on a 24-core node, then 20 cores will be doing nothing, and nobody else (including other jobs owned by you) can use them.  So here's what you do:
 
 #### Method 1: request part of a node
 
 The reason that you normally cannot request part of a node is that slurm assumes your job needs all the RAM on the node, which for wheeler is 48GB. However, if you tell slurm that you need less memory than the full 48GB, then slurm will allow your job to run on part of a node. The option for doing this is `#SBATCH --mem-per-cpu=2G` which specifies the amount of RAM per core.  Since there are 24 cores on a node, 2G per core means 48G on the whole node.  If you need less memory than 2G please use that number instead.
 
-Here's an example script that uses 12 cores (`--ntasks-per-node 12`) and uses `--mem-per-cpu` to allow more than once job to run.
+Here's an example script that uses 12 cores (`--ntasks-per-node 12`) and uses `--mem-per-cpu` to allow more than one slurm job to run on the same node.
 
     #!/bin/bash -
     #SBATCH -o SpEC.stdout
