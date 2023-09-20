@@ -47,4 +47,4 @@ Similar to the above problem, sometimes you get an error `no matching host key t
 ```
 HostKeyAlgorithms=+ssh-rsa
 ```
-to your .ssh/config
+to your .ssh/config . Note that if you need the `HostKeyAlgorithms` line, you will most likely also need the `PubkeyAcceptedKeyTypes` line.
