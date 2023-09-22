@@ -57,3 +57,4 @@ Institution key:
 | Antoni Ramos-Buades | he/him | postdoc | AEI Potsdam | U. of the Balearic Islands/Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell (Saul) | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
 | Alex Pandya | he/him | Postdoc | Cornell | Princeton (Frans Pretorius) | Alex Pandya | alex.pandya@cornell.edu  | aapandy2 | Numerical Relativity, Relativistic Hydrodynamics |
+|Pavan Chawhan| he/him  | Graduate Student | WSU | Dr. Matthew Duez  | Pavan | pavan.chawhan@wsu.edu | [Pavan7411](https://github.com/Pavan7411) | Neutron Stars |
