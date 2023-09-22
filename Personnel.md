@@ -19,6 +19,7 @@ Institution key:
 | Luisa Buchman | she/her | Aff. Asst. Prof. | UW Bothell | UW (Seattle) with Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
 | Katerina Chatziioannou | she/her | Asst. Prof. | Caltech | Montana State | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis |
 | Himanshu Chaudhary | he/him | PhD Student | Caltech | Caltech (Saul) | Himanshu Chaudhary | hchaudha@caltech.edu | [GitHimanshuc](https://github.com/GitHimanshuc) | NR, Gauge conditions |
+|Pavan Chawhan| he/him  | Graduate Student | WSU | Dr. Matthew Duez  | Pavan | pavan.chawhan@wsu.edu | [Pavan7411](https://github.com/Pavan7411) | Neutron Stars |
 | Nils Deppe | he/him | Asst. Prof. | Cornell | Cornell (Saul) | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods/BNS/CCSN/Disks |
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
@@ -57,4 +58,3 @@ Institution key:
 | Antoni Ramos-Buades | he/him | postdoc | AEI Potsdam | U. of the Balearic Islands/Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell (Saul) | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
 | Alex Pandya | he/him | Postdoc | Cornell | Princeton (Frans Pretorius) | Alex Pandya | alex.pandya@cornell.edu  | aapandy2 | Numerical Relativity, Relativistic Hydrodynamics |
-|Pavan Chawhan| he/him  | Graduate Student | WSU | Dr. Matthew Duez  | Pavan | pavan.chawhan@wsu.edu | [Pavan7411](https://github.com/Pavan7411) | Neutron Stars |
