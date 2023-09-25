@@ -152,7 +152,7 @@ By default, every job on wheeler reserves an integer number of nodes, where each
 
 #### Method 1: request part of a node
 
-The reason that you normally cannot request part of a node is that slurm assumes your job needs all the RAM on the node, which for wheeler is 48GB. However, if you tell slurm that you need less memory than the full 48GB, then slurm will allow your job to run on part of a node. The option for doing this is `#SBATCH --mem-per-cpu=2G` which specifies the amount of RAM per core.  Since there are 24 cores on a node, 2G per core means 48G on the whole node.  If you need less memory than 2G please use that number instead.
+Slurm on wheeler currently asssumes that you use 2.3GB of memory per core. If you need more or less memory than that, `#SBATCH --mem-per-cpu=2G` is the option you need.  If you specify `--ntasks` less than 24 (the number of cores on a wheeler node), then more than one job can run on a single node, as long as those jobs don't request more than 56GB in total (the amount of memory on a wheeler node).
 
 Here's an example script that uses 12 cores (`--ntasks-per-node 12`) and uses `--mem-per-cpu` to allow more than one slurm job to run on the same node.
 
