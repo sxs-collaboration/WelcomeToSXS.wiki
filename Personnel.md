@@ -53,7 +53,7 @@ Institution key:
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 |Saul Teukolsky | he/him | Prof | Cornell & Caltech | |teukolsky | saul@astro.cornell.edu | teukolsky | | 
-| Lucy M Thomas | she/her | Postdoc | Caltech | University of Birmingham / Patricia Schmidt | lmthomas@caltech.edu | [lucymthomas](https://github.com/lucymthomas) | BBH numerical relativity, surrogate modelling | 
+| Lucy M Thomas | she/her | Postdoc | Caltech | University of Birmingham / Patricia Schmidt | Lucy M Thomas | lmthomas@caltech.edu | [lucymthomas](https://github.com/lucymthomas) | BBH numerical relativity, surrogate modelling | 
 | [Nils Vu](https://nilsvu.de) | he/him | Postdoc | Caltech | AEI Potsdam / Harald Pfeiffer | nilsvu | nilsvu@caltech.edu | [nilsvu](https://github.com/nilsvu) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Akshay Khadse | he/him | Graduate Student | U. of Mississippi | U. of Mississippi | akhadse | akhadse@go.olemiss.edu | [akhadse](https://github.com/akhadse) | Numerical Relativity, Gravitational waves, Machine Learning |
 | Antoni Ramos-Buades | he/him | postdoc | AEI Potsdam | U. of the Balearic Islands/Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
