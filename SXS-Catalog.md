@@ -8,6 +8,7 @@ For internal SXS access, one can use the [Simulation Annex](https://github.com/s
 
 - BFI:q8_3dAl:067, SXS:BBH:1477
 - BFI:q8_3dAl:071, SXS:BBH:1481
+- Maybe just redo all of q8_3dAl at higher resolution?
 
 have issues with the (4,4) harmonic not decaying as expected during ringdown:
 ![L4M4_issues](https://github.com/sxs-collaboration/WelcomeToSXS/assets/53911808/4b699561-9b28-482d-b77f-68ba9eec9fa6)
