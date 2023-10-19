@@ -13,6 +13,8 @@ For internal SXS access, one can use the [Simulation Annex](https://github.com/s
 have issues with the (4,4) harmonic not decaying as expected during ringdown:
 ![L4M4_issues](https://github.com/sxs-collaboration/WelcomeToSXS/assets/53911808/4b699561-9b28-482d-b77f-68ba9eec9fa6)
 
+- SXS:BBH:0298, SXS:BBH:0187  These are old runs for which Deborah Ferguson noticed large mismatches versus MAYA.
+
 # List of deprecated simulations
 
 This table was generated from the state of the SimulationAnnex on 2023-08-29 -LCS
