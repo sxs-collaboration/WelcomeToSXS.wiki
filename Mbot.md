@@ -1,0 +1,353 @@
+This page contains general info for `mbot.cac.cornell.edu`. The full SLURM documentation can be found here: https://slurm.schedmd.com/documentation.html
+
+### Compute Nodes
+
+Compute nodes on mbot have 192 physical cores and 384GB of RAM. Hyperthreading is currently disable, but can be enabled if we determine it to be beneficial.
+
+### Queues
+
+Not yet fully configured. We'll adjust as we figure out what role mbot plays in the collaboration.
+
+### Job Manager
+
+mbot uses SLURM. For a full list of commands, see the [SLURM
+documentation](http://slurm.schedmd.com/quickstart.html). Below is a
+toolbox of commands you will likely use frequently:
+
+    sbatch <job script>          # submit a batch job
+    scancel <job id>             # cancel a job
+    squeue --start               # show estimated start times
+    squeue -u <username>         # query current jobs
+    scontrol show job <job id>   # query details on a job
+    sinfo -a                     # query queue and node statuses
+
+All of these SLURM commands have help flags and man pages: e.g. to print
+a summary of options for `sinfo` use `sinfo -h` and to examine the
+manual use `man sinfo`.
+
+### Interactive Jobs
+
+In addition, to submit an interactive job to the debug queue, use *one* of the following commands (see warning :warning: below)
+
+    srun -p debug -n <number of cores> -t <time in minutes> --pty /bin/bash
+
+or
+
+    srun -p debug -N <number of nodes> -c <number of cores per node> -t <time in minutes> --pty /bin/bash
+
+:warning: For running SpEC, which assumes one mpi rank per core, use the `-n` option.
+For running SpECTRE, which assumes one mpi rank per node, use the `-c` option. Using the
+wrong option can result in MPI hangs. :warning:
+
+You can change the number of processes used on each node by defining
+`--ntasks-per-node`. Note that `<number of cores>` does **NOT** need to
+be a multiple of 192, i.e. you can request a fraction of a node, and the
+time limit cannot exceed 120 minutes for the debug queue.
+
+
+### Jupyter Notebooks
+
+Jupyter notebooks can be launched on mbot and then viewed locally on one's desktop via the following.
+
+On mbot, ssh into a compute node (e.g., `srun -n 1 -t 120 --pty /bin/bash`), and then run:
+
+    jupyter notebook --no-browser --port=<PORT> --ip=0.0.0.0
+
+where `<PORT>` is the port you would like to be on, e.g., 8888. Locally, run:
+
+    ssh -NfL <PORT>:<NODE>:<PORT> <USERNAME>@mbot.cac.cornell.edu
+
+where `<NODE>` is the compute node you ssh'd into on mbot, e.g., `c0001`.
+Finally, type `localhost:<PORT>` into your favorite browser. If it asks for a password,
+this is the token printed when running `jupyter notebook` on mbot.
+
+### Parallel Bilby
+
+#### TODO: update once final modules are installed.
+
+For running parallel bilby on mbot, you need to have the following modules loaded:
+
+    gcc/9.3.0 impi/2017.1 python/3.8.7 
+
+and should create a python venv (and activate it) before installing parallel bilby and its dependencies
+
+    python -m venv /path/to/python_venv
+    source /path/to/python_venv/bin/activate
+
+If you don't do this, then MPI interoperablitiy issue will cause your multi-node jobs to run forever or crash.
+
+#### gdb
+
+Within a single-node interactive job, a multithreaded executable can be
+run under gdb using
+
+    srun <srun args> --pty gdb --args <executable> <executable args>
+
+where the `<srun args>` are the same as what would be used to run
+without gdb.
+
+### Email Notification
+
+It is often convenient to be notified via email when your job finishes
+or is aborted. To do this, include the following in your submission
+script:
+
+    #SBATCH --mail-user=USER@EMAIL.com
+    #SBATCH --mail-type=ALL
+
+where `USER@EMAIL.com` is your email address. This will notify you when
+the job starts, if it is aborted, and when it finishes.
+
+### Multiple Job Steps in a Single Job
+
+Usually every job on mbot reserves an integer number of nodes, where each node has 192 cores.  So what do you do if you want to run a job that uses fewer than 192 cores? Please **do not** just run that job on a 192-core node without thinking; by default if you run (for example) a 4-core job on a 192-core node, then 20 cores will be doing nothing, and nobody else can use them (including other jobs owned by you).  **If you repeatedly do not use all cores you request, you will lose access to the machine.** So here's what you do:
+
+#### Method 1: request part of a node
+
+Slurm on mbot currently assumes that you use 2GB of memory per core. If you need more or less memory than that, `#SBATCH --mem-per-cpu=2G` is the option you need.  If you specify `--ntasks` less than 192 (the number of cores on a mbot node), then more than one job can run on a single node, as long as those jobs don't request more than 382GB in total (the amount of memory on a mbot node).
+
+Here's an example script that uses 12 cores (`--ntasks-per-node 12`) and uses `--mem-per-cpu` to allow more than one slurm job to run on the same node.  If you run this same script twice (with two different executables), both jobs should end up on the same node.
+
+    #!/bin/bash -
+    #SBATCH -o SpEC.stdout
+    #SBATCH -e SpEC.stdout
+    #SBATCH --ntasks-per-node 12
+    #SBATCH --no-requeue
+    #SBATCH -J ID_delta_1_82_
+    #SBATCH --nodes 1
+    #SBATCH -t 01:00:00
+    #SBATCH --mem-per-cpu=2G
+
+    mpirun -np 12 MyExecutable >Output.out 2>&1
+
+#### Method 2: Run multiple jobs in the same slurm script
+
+Here is an example submit script that launches two 12-core job steps together:
+
+    #!/bin/bash -
+    #SBATCH -o SpEC.stdout
+    #SBATCH -e SpEC.stdout
+    #SBATCH --ntasks-per-node 24
+    #SBATCH --no-requeue
+    #SBATCH -J ID_delta_1_82_
+    #SBATCH --nodes 1
+    #SBATCH -t 01:00:00
+    #SBATCH --mem-per-cpu=2G
+
+    module purge
+    umask 0022
+    set -x
+    # load modules, etc.
+
+    # Note that the '&' is used to background each job step that
+    # launches MPI jobs. In this setup the jobs are not explicitly
+    # pinned to specific cores. You can set specific cores to run
+    # on by launching with
+    #  'srun --mpi=pmi2 -n 12 --cpu_bind=map_cpu:0,1,2,3,etc MyExecutable'
+    cd ./A0.075
+    mpirun -np 12 MyExecutable >Output.out 2>&1 &
+
+    cd ../A0.0755
+    mpirun -np 12 MyExecutable >Output.out 2>&1 &
+
+    # Wait for the backgrounded jobs to complete
+    wait
+
+The `wait` command at the end of the submit script is important; without
+it the job would end before the backgrounded tasks completed.
+
+In order to achieve good performance when running multiple executables on a single
+node they must all have their own dedicated cores. For MPI executables `mpirun` can pin
+executables to cores. For single or multithreaded applications `taskset` can be used.
+For SpECTRE or other Charm++-based executables (e.g. SpECTRE CCE) you can use
+```
+{spectre_build_dir}/bin/CharacteristicExtract ++ppn 1 +setcpuaffinity \
+    +pemap some_number1 \
+    +commap some_number2 2>&1 &
+```
+In this example CCE is run on 2 cores, 1 communication core and 1 worker core. The `+pemap`
+specifies which core(s) the worker(s) should use, while `+commap` specifies which core(s)
+the communication thread(s) should be placed on. See the Charm++ manual for more details.
+
+
+## Admins
+
+### Add Temporary Queues/Partitions
+
+Slurm calls queues "partitions". Partitions are assigned nodes, allowed
+groups/users, time limits, etc. To set up a temporary partition for only
+some users it is easiest to leave the existing partitions as they are
+and use a reservation to block off the desired nodes. What the overall
+procedure looks like is:
+
+1.  Set up a new partition with the desired time limits, etc. (all users
+    is fine here). Choose whichever nodes you want to have in the
+    partition. You can check the queue for nodes that will be available
+    soon and grab those.
+2.  Set up a reservation on the same nodes specifying which users you
+    want to be able to run on the reservation. Make sure that you set
+    the flag `IGNORE_JOBS`, which tells Slurm not to kill any jobs
+    currently using those nodes but to not allow anyone to allocate the
+    nodes.
+3.  Have users submit jobs to the new partition specifying both the
+    partition and reservation. The flags for this are
+    `-p PARTITION_NAME --reservation RESERVATION_NAME`. The reservation
+    name will be the name of the first user of the reservation followed
+    by `_` followed by a number. If no users are specified when the
+    reservation is created it will be named `root_NUMBER`.
+
+**Note:** you can update the partition and reservation later in any way
+you want, you do not need to recreate it.
+
+Now for the more detailed instructions.
+
+1.  To create a new partition run
+    `sudo scontrol create partition PartitionName=PARTITION_NAME Default=no Nodes=LIST_OF_NODES MaxTime=MAX_TIME`.
+    The `LIST_OF_NODES` can be a comma separated list including a range,
+    e.g. `wheeler001,wheeler012,wheeler[013-025]`. The `MAX_TIME` can be
+    in the format `day:hours:minutes:seconds` or `UNLIMITED`. For more
+    details see the [scontrol
+    documentation](https://slurm.schedmd.com/scontrol.html) section on
+    `SPECIFICATIONS FOR CREATE, UPDATE, AND DELETE COMMANDS, PARTITIONS`.
+2.  Next we want to reserve the nodes so that only the users we want can
+    run on them. This is also done using the `scontrol` command. To
+    create the reservation use
+    `sudo scontrol create reservation Reservation=RESERVATION_NAME StartTime=HH:MM:SS Duration=HH:MM:SS Flags=SPEC_NODES,OVERLAP,IGNORE_JOBS Nodes=NODE_LIST`.
+    Instead of supplying a node list, the Slurm documentation says you
+    can also add the flag `PART_NODES` and specify
+    `PartitionName=PARTITION_NAME` to have the nodes associated with a
+    specific partition control the nodes of the reservation.
+3.  Finally, any user who wants to run on the new partition and
+    reservation will need to set `#SBATCH -p PARTITION_NAME` and
+    `#SBATCH --reservation RESERVATION_NAME` in the Slurm submit script.
+
+### Unusable Nodes in DRAIN State
+
+When a node is put up for maintenance it gets put into a `DRAIN` state
+so that no new jobs are run on the node. Sometimes the state isn't
+cleared properly. To check the state of a node run
+`scontrol show node NODE_NAME` where `NODE_NAME` would be, for example,
+`wheeler008`. To check the reason why a node is in a `DRAIN` state run
+`sinfo -R`. To bring a node out of a `DRAIN` state run
+`scontrol update NodeName=NODE_NAME State=UNDRAIN` where the `NODE_NAME`
+would be, for example, `wheeler008`.
+
+### Job stuck in CG State/Node stuck in comp state
+
+Sometimes jobs get stuck as they are completing and will hang in the CG
+state. The only solution I've found is SSHing to the compute node(s) and
+running `systemctl restart slurmd`. Note that this will take a few
+minutes to complete and your terminal will be "stuck" waiting.
+
+### Reviving DOWN nodes
+
+Compute nodes can go down for a variety of reasons. If there is a
+hardware issue then someone on the Caltech HPC team must revive the
+node. However, often a node goes down because of some issue with the
+slurm daemon, slurmd on the node. There is slurm documentation on this
+at: <https://slurm.schedmd.com/troubleshoot.html#nodes> However, there
+are a few subtle differences. To restart the slurm daemon on the node
+you must run `systemctl restart slurmd` instead of the `/etc/init.d/...`
+in the slurm manual. It might take a while to restart the daemon (a
+minute or two), or you may need to kill the process manually and then
+run `systemctl start slurmd`. You can then log out of the compute node
+and set the node back to IDLE by running
+`sudo /panfs/ds09/support/slurm/install/current/bin/scontrol update NodeName=wheeler019 State=IDLE Reason="Start node"`.
+The node will be in the `IDLE*` state, where the `*` means the node is
+"unreachable". This is because it might take a few (10-20) minutes for
+slurm to realize the node has returned. The node may even go back to a
+`DOWN*` for a bit before returning to service.
+
+### Building Singularity
+
+Singularity needs to be built as root in order for it to work properly,
+but also requires the Go compiler. To build Go follow the installation
+instructions in the Singularity dox. On Wheeler Go was installed inside
+`/usr/local/go` using
+
+    export VERSION=1.13.7 OS=linux ARCH=amd64
+    wget https://dl.google.com/go/go$VERSION.$OS-$ARCH.tar.gz
+    tar xzf go$VERSION.$OS-$ARCH.tar.gz
+
+Note that Go does not need to be installed as root. The Go directory was
+then renamed to being `$VERSION` so that multiple compiler versions can
+be supported via modules. The module was set up in
+`/usr/local/Modules/modulefiles/compilers/go/$VERSION`. Only the `bin`
+directory needs to be appended to the path in the module file.
+
+Singularity was built into `/usr/local/singularity` using
+
+    sudo su
+    export VERSION=3.5.2
+    wget https://github.com/sylabs/singularity/releases/download/v${VERSION}/singularity-${VERSION}.tar.gz
+    tar -xzf singularity-${VERSION}.tar.gz
+    cd ./singularity
+    ./mconfig --prefix=/usr/local/singularity/${VERSION}
+    cd ./builddir
+    make
+    make install
+
+Note that the `sudo su` at the beginning is necessary to set up
+Singularity correctly because it needs to be built as root. The
+Singularity module file is in
+`/usr/local/Modules/modulefiles/tools/singularity/$VERSION`. Only the
+`bin` directory needs to be appended to the path in the module file.
+
+### Mathematica
+
+Use a real language.
+
+### Measuring MPI Performance
+
+Depending on the exact MPI installation different hardware backends can be used, with extremely different performance characteristics. When testing an MPI installation, be it an existing module on a system or an installation you are doing, it is important to understand the performance characteristics of the MPI library. Ohio State University, who developed MPICH, has created a set of benchmarks to test the performance of an MPI library. The OSU microbenchmarks are available [here](https://ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/). Below is a plot and the row data of latency and bandwidth measurements on Wheeler. The OpenMPI installation uses [UCX](https://github.com/openucx/ucx), but UCX has some bug in it that prevents Charm++ from running properly. However, UCX is generally one of or the fastest layer to use.
+
+![WheelerLatency](https://user-images.githubusercontent.com/13531030/162264928-25d84384-b704-454a-8707-1f1cc7ac3e78.png)
+
+![WheelerBandwidth](https://user-images.githubusercontent.com/13531030/162264979-390bb5bb-30d7-4238-8108-5b4634af4c72.png)
+
+
+```
+# 0: Packet size
+# 1: OpenMPI bandwidth (MB/s)
+# 2: IntelMPI Bendwidth (MB/s)
+# 3: OpenMPI latency (us)
+# 4: IntelMPI latency (us)
+#
+# Theoretical max on Wheeler with
+# Mellanox SX6025 FDR IB Switch (oPSE) is 7168 MB/s
+#
+# Switch details at:
+# https://network.nvidia.com/related-docs/prod_ib_switch_systems/PB_SX6025.pdf
+#
+# Data obtained used OSU microbenchmarks:
+# ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/
+#
+# OpenMPI launch command:
+#  mpirun -mca btl ^openib -mca pml ucx -x UCX_NET_DEVICES=mlx4_0:1 ...
+#
+# IntelMPI launch command:
+#  mpiexec ...
+1                       2.41     2.08    1.87    2.26
+2                       5.09     4.09    1.80    2.25
+4                      10.30     8.20    1.77    2.25
+8                      20.51    16.99    1.77    2.25
+16                     41.18    32.33    1.77    2.89
+32                     81.40    63.46    1.78    2.89
+64                    159.45   129.67    1.80    2.89
+128                   315.03   255.52    1.87    2.93
+256                   601.62   494.53    1.97    3.01
+512                  1135.19   984.94    2.08    3.13
+1024                 1944.95  1808.88    2.34    3.44
+2048                 3102.21  2976.16    2.87    3.94
+4096                 5274.20  4399.81    3.22    4.40
+8192                 6083.76  5462.46    3.90    5.33
+16384                6204.29  5607.61    5.31    6.90
+32768                6309.14  5855.47    7.94    9.78
+65536                6361.18  5932.48   13.21   15.32
+131072               6368.93  5959.46   23.47   26.48
+262144               5994.83  5209.34   43.75   46.89
+524288               5927.50  5531.01   84.67   88.26
+1048576              5891.17  5670.04  166.84  170.65
+2097152              5878.14  5733.51  331.00  335.70
+4194304              5853.38  5554.40  659.37  665.51
+```
