@@ -8,7 +8,7 @@ Before you access any of our computing resources, it is a good idea to check tha
 
 ## mbot (Cornell cluster)
 
-In order to get an account, email [Nils Deppe](Personnel) your _public_ SSH key.
+In order to get an account, email [Nils Deppe](Personnel) your _public_ SSH key and, if you have a Cornell NetID, with your NetID.
 
 Once you have an account, you can ssh into `mbot.cac.cornell.edu` from the terminal using 
 
