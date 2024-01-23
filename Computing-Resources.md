@@ -6,6 +6,18 @@ Note that our group owns (most of) Wheeler, so we can run anything we want there
 
 Before you access any of our computing resources, it is a good idea to check that you have SSH keys set up, as many of the machines we have access to use them. If you have never set up SSH keys before, or need a refresher on how they work, follow the instructions on [Configuring SSH keys](Configuring-SSH).
 
+## mbot (Cornell cluster)
+
+In order to get an account, email [Nils Deppe](Personnel) your _public_ SSH key.
+
+Once you have an account, you can ssh into `mbot.cac.cornell.edu` from the terminal using 
+
+```ssh -X -Y your_username@mbot.cac.cornell.edu```
+
+substituting in your username (note that you can also add wheeler to your `.ssh/config` file to make the login process easier).
+
+There are detailed instructions about mbot on [this wiki](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Mbot). 
+
 ## Wheeler
 
 In order to get an account, email [Mark Scheel](Personnel) your _public_ SSH key and a preferred username. 
