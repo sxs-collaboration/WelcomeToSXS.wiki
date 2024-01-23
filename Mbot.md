@@ -301,6 +301,12 @@ Use a real language.
 
 Depending on the exact MPI installation different hardware backends can be used, with extremely different performance characteristics. When testing an MPI installation, be it an existing module on a system or an installation you are doing, it is important to understand the performance characteristics of the MPI library. Ohio State University, who developed MPICH, has created a set of benchmarks to test the performance of an MPI library. The OSU microbenchmarks are available [here](https://ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/). Below is a plot and the row data of latency and bandwidth measurements on Wheeler. The OpenMPI installation uses [UCX](https://github.com/openucx/ucx), but UCX has some bug in it that prevents Charm++ from running properly. However, UCX is generally one of or the fastest layer to use.
 
+In order to figure out if everything is performing correctly, you must first know the InifiniBand card you have. Assuming you have a Mellanox device, run
+``` bash
+lspci | grep Mellanox
+```
+
+
 ![WheelerLatency](https://user-images.githubusercontent.com/13531030/162264928-25d84384-b704-454a-8707-1f1cc7ac3e78.png)
 
 ![WheelerBandwidth](https://user-images.githubusercontent.com/13531030/162264979-390bb5bb-30d7-4238-8108-5b4634af4c72.png)
