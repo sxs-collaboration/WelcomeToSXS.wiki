@@ -39,7 +39,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Discussions of building surrogate models for numerical relativity simulation output.
 
 * [SpECTRE Tech:](https://meet.google.com/tcr-kfpa-ewz)
-  Thursdays 13:15 ET (10:15 PT) 
+  Thursdays 13:00 ET (10:00 PT) 
   [(Wiki)](https://github.com/sxs-collaboration/spectre-call-notes/issues)
   - Technical questions by anyone writing SpECTRE code.
 
