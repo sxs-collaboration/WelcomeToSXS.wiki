@@ -204,7 +204,7 @@ Now for the more detailed instructions.
 1.  To create a new partition run
     `sudo scontrol create partition PartitionName=PARTITION_NAME Default=no Nodes=LIST_OF_NODES MaxTime=MAX_TIME`.
     The `LIST_OF_NODES` can be a comma separated list including a range,
-    e.g. `wheeler001,wheeler012,wheeler[013-025]`. The `MAX_TIME` can be
+    e.g. `c0001,c003,c[0005-0008]`. The `MAX_TIME` can be
     in the format `day:hours:minutes:seconds` or `UNLIMITED`. For more
     details see the [scontrol
     documentation](https://slurm.schedmd.com/scontrol.html) section on
@@ -227,10 +227,10 @@ When a node is put up for maintenance it gets put into a `DRAIN` state
 so that no new jobs are run on the node. Sometimes the state isn't
 cleared properly. To check the state of a node run
 `scontrol show node NODE_NAME` where `NODE_NAME` would be, for example,
-`wheeler008`. To check the reason why a node is in a `DRAIN` state run
+`c0001`. To check the reason why a node is in a `DRAIN` state run
 `sinfo -R`. To bring a node out of a `DRAIN` state run
 `scontrol update NodeName=NODE_NAME State=UNDRAIN` where the `NODE_NAME`
-would be, for example, `wheeler008`.
+would be, for example, `c0008`.
 
 ### Job stuck in CG State/Node stuck in comp state
 
@@ -252,7 +252,7 @@ in the slurm manual. It might take a while to restart the daemon (a
 minute or two), or you may need to kill the process manually and then
 run `systemctl start slurmd`. You can then log out of the compute node
 and set the node back to IDLE by running
-`sudo /panfs/ds09/support/slurm/install/current/bin/scontrol update NodeName=wheeler019 State=IDLE Reason="Start node"`.
+`sudo /panfs/ds09/support/slurm/install/current/bin/scontrol update NodeName=c0004 State=IDLE Reason="Start node"`.
 The node will be in the `IDLE*` state, where the `*` means the node is
 "unreachable". This is because it might take a few (10-20) minutes for
 slurm to realize the node has returned. The node may even go back to a
@@ -260,9 +260,11 @@ slurm to realize the node has returned. The node may even go back to a
 
 ### Building Singularity
 
+#### TODO: This is still from Wheeler. Not yet updated.
+
 Singularity needs to be built as root in order for it to work properly,
 but also requires the Go compiler. To build Go follow the installation
-instructions in the Singularity dox. On Wheeler Go was installed inside
+instructions in the Singularity dox. On mbot Go was installed inside
 `/usr/local/go` using
 
     export VERSION=1.13.7 OS=linux ARCH=amd64
@@ -299,61 +301,89 @@ Use a real language.
 
 ### Measuring MPI Performance
 
-Depending on the exact MPI installation different hardware backends can be used, with extremely different performance characteristics. When testing an MPI installation, be it an existing module on a system or an installation you are doing, it is important to understand the performance characteristics of the MPI library. Ohio State University, who developed MPICH, has created a set of benchmarks to test the performance of an MPI library. The OSU microbenchmarks are available [here](https://ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/). Below is a plot and the row data of latency and bandwidth measurements on Wheeler. The OpenMPI installation uses [UCX](https://github.com/openucx/ucx), but UCX has some bug in it that prevents Charm++ from running properly. However, UCX is generally one of or the fastest layer to use.
+Depending on the exact MPI installation different hardware backends can be used, with extremely different performance characteristics. When testing an MPI installation, be it an existing module on a system or an installation you are doing, it is important to understand the performance characteristics of the MPI library. Ohio State University, who developed MPICH, has created a set of benchmarks to test the performance of an MPI library. The OSU microbenchmarks are available [here](https://ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/). Below is a plot and the row data of latency and bandwidth measurements on mbot. The OpenMPI installation uses [UCX](https://github.com/openucx/ucx), but UCX has some bug in it that prevents Charm++ from running properly. However, UCX is generally one of or the fastest layer to use.
 
 In order to figure out if everything is performing correctly, you must first know the InifiniBand card you have. Assuming you have a Mellanox device, run
 ``` bash
 lspci | grep Mellanox
 ```
+You then need to look up the specs for that card.
 
+![MbotLatency](https://github.com/sxs-collaboration/WelcomeToSXS/assets/13531030/9a05463c-96a6-4282-b865-320dd1a97eee)
 
-![WheelerLatency](https://user-images.githubusercontent.com/13531030/162264928-25d84384-b704-454a-8707-1f1cc7ac3e78.png)
-
-![WheelerBandwidth](https://user-images.githubusercontent.com/13531030/162264979-390bb5bb-30d7-4238-8108-5b4634af4c72.png)
+![MbotBandwidth](https://github.com/sxs-collaboration/WelcomeToSXS/assets/13531030/d0b8930c-6ea8-4d91-ab9d-4d365059b790)
 
 
 ```
 # 0: Packet size
-# 1: OpenMPI bandwidth (MB/s)
-# 2: IntelMPI Bendwidth (MB/s)
-# 3: OpenMPI latency (us)
-# 4: IntelMPI latency (us)
+# 1: Intel MPI 2021.11 Bandwidth (MB/s)
+# 2: Intel MPI 2021.11 latency (us)
 #
-# Theoretical max on Wheeler with
-# Mellanox SX6025 FDR IB Switch (oPSE) is 7168 MB/s
+# Theoretical max with Mellanox MT28908 ConnectX-6 with 200Gb/s=25GB/s max
+# bandwidth and sub-800 nanosecond latency.
+#
+# To get info: lspci | grep Mellanox
 #
 # Switch details at:
-# https://network.nvidia.com/related-docs/prod_ib_switch_systems/PB_SX6025.pdf
+# https://www.nvidia.com/en-sg/networking/ethernet/connectx-6/
 #
 # Data obtained used OSU microbenchmarks:
 # ulhpc-tutorials.readthedocs.io/en/latest/parallel/mpi/OSU_MicroBenchmarks/
 #
-# OpenMPI launch command:
-#  mpirun -mca btl ^openib -mca pml ucx -x UCX_NET_DEVICES=mlx4_0:1 ...
+# In practice to get the OSU benchmarks do:
+# https://mvapich.cse.ohio-state.edu/download/mvapich/osu-micro-benchmarks-5.8.tgz
+# tar xf osu-micro-benchmarks-5.8.tgz && cd osu-micro-benchmarks-5.8
+# ./configure CC=/path/to/mpicc CXX=/path/to/mpicxx --prefix=~/osu-impi-5.8
+# make -j30
+# make install
+# cd ~/osu-impi-5.8/libexec/osu-micro-benchmarks/mpi
 #
-# IntelMPI launch command:
+# At this point get access to 1 core per node on 2 nodes, then run
+# mpiexec -n 2 ./one-sided/osu_get_latency
+# mpiexec -n 2 ./one-sided/osu_get_bw
+#
+# Intel MPI launch command:
 #  mpiexec ...
-1                       2.41     2.08    1.87    2.26
-2                       5.09     4.09    1.80    2.25
-4                      10.30     8.20    1.77    2.25
-8                      20.51    16.99    1.77    2.25
-16                     41.18    32.33    1.77    2.89
-32                     81.40    63.46    1.78    2.89
-64                    159.45   129.67    1.80    2.89
-128                   315.03   255.52    1.87    2.93
-256                   601.62   494.53    1.97    3.01
-512                  1135.19   984.94    2.08    3.13
-1024                 1944.95  1808.88    2.34    3.44
-2048                 3102.21  2976.16    2.87    3.94
-4096                 5274.20  4399.81    3.22    4.40
-8192                 6083.76  5462.46    3.90    5.33
-16384                6204.29  5607.61    5.31    6.90
-32768                6309.14  5855.47    7.94    9.78
-65536                6361.18  5932.48   13.21   15.32
-131072               6368.93  5959.46   23.47   26.48
-262144               5994.83  5209.34   43.75   46.89
-524288               5927.50  5531.01   84.67   88.26
-1048576              5891.17  5670.04  166.84  170.65
-2097152              5878.14  5733.51  331.00  335.70
-4194304              5853.38  5554.40  659.37  665.51
+#
+# To visualize the data with numpy:
+# import numpy as np
+# import matplotlib.pyplot as plt
+# data = np.loadtxt('MpiMbot.txt')
+# plt.yscale('log')
+# plt.xscale('log')
+# plt.xlabel("Packet size (bits)")
+#
+# # Latency plot
+# plt.ylabel("Latency (us)")
+# plt.plot(data[:, 0], data[:, 2], label="Intel MPI 2021.11")
+# plt.savefig("MbotLatency.jpg", bbox_inches='tight')
+#
+# # Bandwidth plot
+# plt.ylabel("Bandwidth (MB/s)")
+# plt.plot(data[:, 0], data[:, 1], label="Intel MPI 2021.11")
+# plt.plot(data[:, 0], np.full((len(data[:, 1])), 25000), label="Max Bandwidth")
+# plt.savefig("MbotBandwidth.jpg", bbox_inches='tight')
+ 1                       4.78     2.17
+ 2                       9.60     2.13
+ 4                      19.20     2.15
+ 8                      38.53     2.15
+ 16                     77.28     2.18
+ 32                    154.89     2.13
+ 64                    305.93     2.24
+ 128                   599.88     2.31
+ 256                  1159.54     2.33
+ 512                  1976.35     2.37
+ 1024                 4223.10     2.45
+ 2048                 8264.84     2.55
+ 4096                13441.96     2.86
+ 8192                17905.08     3.24
+ 16384               20657.50     3.87
+ 32768               23191.65     5.05
+ 65536               23947.07     6.56
+ 131072              24369.24     9.38
+ 262144              24529.61    14.84
+ 524288              24602.70    25.38
+ 1048576             24646.42    46.59
+ 2097152             24668.49    89.54
+ 4194304             24679.26   174.53
 ```
