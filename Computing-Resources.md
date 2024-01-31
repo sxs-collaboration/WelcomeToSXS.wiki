@@ -12,7 +12,7 @@ In order to get an account, email [Nils Deppe](Personnel) your _public_ SSH key,
 
 Once you have an account, you can ssh into `mbot.cac.cornell.edu` from the terminal using 
 
-```ssh -X -Y your_username@mbot.cac.cornell.edu```
+```ssh your_username@mbot.cac.cornell.edu```
 
 substituting in your username (note that you can also add wheeler to your `.ssh/config` file to make the login process easier).
 
