@@ -60,7 +60,7 @@ For our compute clusters, someone has usually installed git-annex, so use that c
  * anvil: `source /home/x-mscheel/load_git_annex.src`
  * carnie: `source /home/vvarma/.load_git_annex.src`
  * urania: `source /u/vvarma/.load_git_annex.src`
- * unity: `source ~/.load_git_annex.src`
+ * unity: `source /home/vvarma_umassd_edu/.load_git_annex.src`
 
 ## Set up a local copy of SimulationAnnex
 
