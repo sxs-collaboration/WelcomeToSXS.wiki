@@ -16,14 +16,14 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   [(Wiki)](https://wiki.black-holes.org/hydro_meetings/home)
   - Discussion of matter simulations (e.g. BHNS, NSNS) using SpEC.
 
+* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
+  Mondays 14:00 ET (11:00 PT)
+  - Cornell undergrad visualization team.
+
 * [SpEC Bugs:](https://meet.google.com/kro-cjua-wue) 
   Tuesdays 13:00 ET (10:00 PT)
   - [SXS PRs minus SpECTRE PRs](https://github.com/pulls?page=1&q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Asxs-collaboration+-repo%3Asxs-collaboration%2Fspectre+-repo%3Asxs-collaboration%2Fspectre_vizualization)
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
-
-* [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Tuesdays 11:40 ET (08:40 PT)
-  - Cornell undergrad visualization team.
 
 * [SpEC Vacuum:](https://meet.google.com/kro-cjua-wue) 
   Wednesdays 11:00 ET (08:00 PT)
@@ -31,7 +31,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Discussion of issues related to BBH simulations with SpEC.
 
 * [Cornell Undergraduates:](https://meet.google.com/chj-risb-qxd)
-  Thursdays 09:00 ET (06:00 PT)
+  Wednesdays 13:30 ET (10:30 PT)
   - Cornell undergrad visualization team.
 
 * [Surrogate Models:](https://meet.google.com/vaz-wefm-poa)
