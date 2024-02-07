@@ -1,5 +1,20 @@
 This page contains general info for `mbot.cac.cornell.edu`. The full SLURM documentation can be found here: https://slurm.schedmd.com/documentation.html
 
+### Default Shell
+
+The default shell is `zsh`. If you prefer bash, the easiest is to add `exec bash --login` to your `~/.zshrc` (at the front should be fine). You can also email cac-help at Cornell (cornell.edu) to have them change it. Please format the email as:
+
+```
+Title: mbot user default shell change
+
+Body:
+Hello,
+
+Would it be possible to change the default shell of my account (NetID/specABCD) to bash?
+
+Thank you!
+```
+
 ### Compute Nodes
 
 Compute nodes on mbot have 192 physical cores and 384GB of RAM. Hyperthreading is currently disable, but can be enabled if we determine it to be beneficial.
@@ -29,11 +44,11 @@ manual use `man sinfo`.
 
 In addition, to submit an interactive job to the debug queue, use *one* of the following commands (see warning :warning: below)
 
-    srun -p debug -n <number of cores> -t <time in minutes> --pty /bin/bash
+    srun -n <number of cores> -t <time in minutes> --pty /bin/zsh
 
 or
 
-    srun -p debug -N <number of nodes> -c <number of cores per node> -t <time in minutes> --pty /bin/bash
+    srun -N <number of nodes> -c <number of cores per node> -t <time in minutes> --pty /bin/zsh
 
 :warning: For running SpEC, which assumes one mpi rank per core, use the `-n` option.
 For running SpECTRE, which assumes one mpi rank per node, use the `-c` option. Using the
@@ -49,7 +64,7 @@ time limit cannot exceed 120 minutes for the debug queue.
 
 Jupyter notebooks can be launched on mbot and then viewed locally on one's desktop via the following.
 
-On mbot, ssh into a compute node (e.g., `srun -n 1 -t 120 --pty /bin/bash`), and then run:
+On mbot, ssh into a compute node (e.g., `srun -n 1 -t 120 --pty /bin/zsh`), and then run:
 
     jupyter notebook --no-browser --port=<PORT> --ip=0.0.0.0
 
