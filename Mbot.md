@@ -23,6 +23,17 @@ At the current time you will need to either be on Cornell's network or use Corne
 
 Compute nodes on mbot have 192 physical cores and 384GB of RAM. Hyperthreading is currently disable, but can be enabled if we determine it to be beneficial.
 
+#### Etiquette with large nodes
+
+You can request fewer cores than you need, e.g. if your job doesn't need 192 cores, please don't request all of them. For example, you can do:
+```
+#SBATCH --ntasks-per-node 64
+```
+to request 64 of the 192 cores.
+
+After you start a job you should also make sure that it's using whatever you requested reasonably efficiently. You can do this by SSHing into the compute node where your job is running. For example, if your job is running on `c0001` then you can do `ssh c0001` from the login node to access the compute node. You can now run `htop` or `top -u $USER` to see your jobs. You can figure out if your usage is good by verifying that the CPU percentage of all your processes and/or threads is close to 100%. You should also ideally only have 1 thread per core. If you use mpi4py or any other MPI, make sure to launch the MPI executable appropriately. If you want to use threading you must request the number of cores per task/MPI rank. This can be done with `--cpus-per-task=CPUs`.
+
+
 ### Queues
 
 Not yet fully configured. We'll adjust as we figure out what role mbot plays in the collaboration.
