@@ -38,7 +38,7 @@ If you would like to use SXS computing resources such as wheeler, see [the compu
 * [SpEC](SpEC) for simulating spacetimes (including merging BH and NS)
 * [SpECTRE](SpECTRE) for simulating spacetimes (presently in development!)
 * [BFI](https://github.com/sxs-collaboration/BFI) for easily running many NR simulations.
-* [SimAnnex](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Simulation-annex) for accessing NR simulations.
+* [SimulationAnnex](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Simulation-annex) for accessing NR simulations.
 * [scri](scri) for analyzing waveforms
 * [Paraview](paraview) for visualizing simulations
 * [qnm](qnm-(quasinormal-mode-package)) for computing quasi-normal modes
