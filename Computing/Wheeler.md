@@ -96,13 +96,31 @@ On Wheeler, ssh into a compute node (e.g., `srun -p debug -n 1 -t 120 --pty /bin
 
     jupyter notebook --no-browser --port=<PORT> --ip=0.0.0.0
 
-where `<PORT>` is the port you would like to be on, e.g., 8888. Locally, run:
+where `<PORT>` is the port you would like to be on, e.g., 8888. 
+
+#### For terminal and webpage
+
+Locally, run:
 
     ssh -NfL <PORT>:<NODE>:<PORT> <USERNAME>@wheeler.caltech.edu
 
 where `<NODE>` is the compute node you ssh'd into on Wheeler, e.g., wheeler014.
 Finally, type `localhost:<PORT>` into your favorite browser. If it asks for a password,
 this is the token printed when running `jupyter notebook` on Wheeler.
+
+#### For VSCode
+
+Add the following to your `~/.ssh/config`
+
+```
+Host wheelerjupyter
+  HostName wheeler.caltech.edu
+  ForwardAgent yes
+  User <USERNAME>
+  LocalForward localhost:<PORT> <NODE>:<PORT>
+```
+
+Then connect to Wheeler through VSCode using the new `wheelerjupyter` host.
 
 ### Parallel Bilby
 
