@@ -120,7 +120,11 @@ Host wheelerjupyter
   LocalForward localhost:<PORT> <NODE>:<PORT>
 ```
 
-Then connect to Wheeler through VSCode using the new `wheelerjupyter` host.
+Then connect to Wheeler through VSCode using the new `wheelerjupyter` host. Alternatively, after you have changed your config file, locally run:
+
+    ssh -NfL <PORT>:<NODE>:<PORT> <USERNAME>@wheeler.caltech.edu
+
+and type `localhost:<PORT>` into your browser.
 
 ### Parallel Bilby
 
