@@ -4,6 +4,8 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 Name (Institution): Title
 
+---
+
 Harald Pfeiffer (AEI): Beyond GR ID & evolution in SpECTRE
 
 Nils Vu (Caltech): BBH ID in SpECTRE
