@@ -33,3 +33,5 @@ Yoonsoo Kim (Caltech): A discontinuous Galerkin-finite difference hybrid method 
 Sarah Habib: Eccentricity Reduction for Compact Binary Simulations
 
 Dongze Sun: Numerical relativity for ill-posed field equations in beyond-GR theories
+
+Elias R. Most (Caltech): Impact of a mean field dynamo on jet and wind launching from neutron-star merger remnants
