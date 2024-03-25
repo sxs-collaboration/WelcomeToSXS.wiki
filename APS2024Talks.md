@@ -6,32 +6,18 @@ Name (Institution): Title
 
 ---
 
-Harald Pfeiffer (AEI): Beyond GR ID & evolution in SpECTRE
-
-Nils Vu (Caltech): BBH ID in SpECTRE
-
-Kyle Nelli (Caltech): Control systems in SpECTRE (also some mention of BNS)
-
-Kyle Pannone (Fullerton): Thermal noise
-
-Geoffrey Lovelace (Fullerton): BBH in SpECTRE (maybe mention BNS too??)
-
-Marcie Bonilla (Fullerton): Domain improvements in SpECTRE
-
-Alex Carpenter (Fullerton): Unequal mass inspirals with SpECTRE
-
-Alex Macedo (Fullerton): Tensor expressions in SpECTRE
-
-Mike Pajkos (Caltech): The Impact of Pions, Muons, and Neutrinos on Neutron Star Merger Dynamics
-
-Nick Corso (Cornell): A comparison of gravitational wave computation methods in core collapse supernovae with hadron-quark phase transitions
-
-Jooheon Yoo (Cornell): Accretion Disk Simulations using SpECTRE
-
-Yoonsoo Kim (Caltech): A discontinuous Galerkin-finite difference hybrid method for general relativistic force-free electrodynamics
-
-Sarah Habib: Eccentricity Reduction for Compact Binary Simulations
-
-Dongze Sun: Numerical relativity for ill-posed field equations in beyond-GR theories
-
-Elias R. Most (Caltech): Impact of a mean field dynamo on jet and wind launching from neutron-star merger remnants
+- Harald Pfeiffer (AEI): Beyond GR ID & evolution in SpECTRE
+- Nils Vu (Caltech): BBH ID in SpECTRE
+- Kyle Nelli (Caltech): Control systems in SpECTRE (also some mention of BNS)
+- Kyle Pannone (Fullerton): Thermal noise
+- Geoffrey Lovelace (Fullerton): BBH in SpECTRE (maybe mention BNS too??)
+- Marcie Bonilla (Fullerton): Domain improvements in SpECTRE
+- Alex Carpenter (Fullerton): Unequal mass inspirals with SpECTRE
+- Alex Macedo (Fullerton): Tensor expressions in SpECTRE
+- Mike Pajkos (Caltech): The Impact of Pions, Muons, and Neutrinos on Neutron Star Merger Dynamics
+- Nick Corso (Cornell): A comparison of gravitational wave computation methods in core collapse supernovae with hadron-quark phase transitions
+- Jooheon Yoo (Cornell): Accretion Disk Simulations using SpECTRE
+- Yoonsoo Kim (Caltech): A discontinuous Galerkin-finite difference hybrid method for general relativistic force-free electrodynamics
+- Sarah Habib: Eccentricity Reduction for Compact Binary Simulations
+- Dongze Sun: Numerical relativity for ill-posed field equations in beyond-GR theories
+- Elias R. Most (Caltech): Impact of a mean field dynamo on jet and wind launching from neutron-star merger remnants
