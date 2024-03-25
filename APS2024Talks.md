@@ -22,3 +22,4 @@ Name (Institution): Title
 - Dongze Sun: Numerical relativity for ill-posed field equations in beyond-GR theories
 - Elias R. Most (Caltech): Impact of a mean field dynamo on jet and wind launching from neutron-star merger remnants
 - Tia Martineau (UNH): Exploring Dynamical Ejecta in Black Hole-Neutron Star Binaries: Neutron Star Disruption and a Dual Potential for Kilonovae and Compact Binary Gamma-Ray Bursts
+- Vijay Varma (UMassD): Precessing surrogate update
