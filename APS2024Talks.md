@@ -23,3 +23,4 @@ Name (Institution): Title
 - Elias R. Most (Caltech): Impact of a mean field dynamo on jet and wind launching from neutron-star merger remnants
 - Tia Martineau (UNH): Exploring Dynamical Ejecta in Black Hole-Neutron Star Binaries: Neutron Star Disruption and a Dual Potential for Kilonovae and Compact Binary Gamma-Ray Bursts
 - Vijay Varma (UMassD): Precessing surrogate update
+- Iago Mendes (Oberlin): Isometric Embeddings in Binary Black Hole Merger Simulations
