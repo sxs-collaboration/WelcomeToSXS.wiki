@@ -25,3 +25,4 @@ Name (Institution): Title
 - Vijay Varma (UMassD): Precessing surrogate update
 - Iago Mendes (Oberlin): Isometric Embeddings in Binary Black Hole Merger Simulations
 - Adhrit Ravichandran (UMassD): (3D-)Eccentric Surrogate Waveform Model for Non-Spinning BBH systems
+- Manas Vishal (UMassD): Towards exponentially-convergent simulations of extreme-mass-ratio inspirals: A time-domain solver for the Teukolsky equation with singular source terms
