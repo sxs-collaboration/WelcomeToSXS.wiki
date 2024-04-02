@@ -27,3 +27,4 @@ Name (Institution): Title
 - Adhrit Ravichandran (UMassD): (3D-)Eccentric Surrogate Waveform Model for Non-Spinning BBH systems
 - Manas Vishal (UMassD): Towards exponentially-convergent simulations of extreme-mass-ratio inspirals: A time-domain solver for the Teukolsky equation with singular source terms
 - Nishad Muhammed (WSU): Stability study of differentially rotating relativistic stars
+- Lorena Magaña Zertuche (UMiss): A Ringdown Surrogate Model
