@@ -74,6 +74,19 @@ You can change the number of processes used on each node by defining
 be a multiple of 192, i.e. you can request a fraction of a node, and the
 time limit cannot exceed 120 minutes for the debug queue.
 
+### ParaView for Remote Visualizations
+
+ParaView server has support for rendering data on mbot and sending the results to a local machine for viewing. To run `pvserver`, use
+```bash
+mpirun -np 1 pvserver -p PARAVIEW_REMOTE_PORT
+```
+where the variable `PARAVIEW_REMOTE_PORT` will be described below. You can use more cores, but please be mindful that other people are also using the head node, so requesting 32 cores would be impolite. Please do not background the `pvserver` processes, since these can sometimes get stuck and then we have dead/abandoned processes on the headnode. With `pvserver` running on the remote machine, start a new SSH connection to using:
+```bash
+ssh -L11111:mbot.cac.cornell.edu:PARAVIEW_REMOTE_PORT USERNAME@mbot.cac.cornell.edu
+```
+where `PARAVIEW_REMOTE_PORT` is the port that the ParaView server will use on mbot and `11111` is the local port client will use. For `PARAVIEW_REMOTE_PORT`, if you have a non-Cornell username, please use port `1ABCD` where `ABCD` are the numbers in your username. If you have a Cornell NetID, please replace the last `N` digits with the `N` digits in your Cornell NetID. For example, if your NetID as AAA322, then use port `11322`, if your NetID is AAA13 use port `11113`, and if your NetID is AAA2 use port `11112`. This is to allow different users to simultaneously use ParaView without conflicts.
+
+On your local machine open ParaView and select File->Connect.... Select Add Server, give the new server a name, for ServerType choose Client/Server, for Host use localhost, and for the port use 11111 (the port needs to match the first port specified in the ssh connection). Click Configure and set the Startup Type to Manual. Now click Save. In the future, to connect to Wheeler select the server you just created and click Connect. You can now open files on the remote server through the ParaView GUI as if you were working locally on that server. Keep in mind that there will be some delay due to internet connectivity and due to the amount of data you might be visualizing.
 
 ### Jupyter Notebooks
 
