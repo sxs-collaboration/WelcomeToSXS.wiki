@@ -15,6 +15,10 @@ Would it be possible to change the default shell of my account (NetID/specABCD) 
 Thank you!
 ```
 
+### Moving data to/from mbot
+
+For small numbers of files and simple copies, you can use scp. For large numbers of files or large in size, `rsync` is usually a better option. A nice tutorial on how to use `rsync` is available [here](https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories). If you are moving data to/from another machine, connect to either the other machine or mbot with `ssh -A` to ensure that your SSH keys are forwarded and can be used by `rsync` and `scp` to transfer files.
+
 ### Mobile Development with mosh
 
 At the current time you will need to either be on Cornell's network or use Cornell's VPN in order to use mosh.
