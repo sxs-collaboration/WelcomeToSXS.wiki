@@ -78,6 +78,18 @@ You can change the number of processes used on each node by defining
 be a multiple of 192, i.e. you can request a fraction of a node, and the
 time limit cannot exceed 120 minutes for the debug queue.
 
+### Disk quota
+
+The default disk quota on mbot is 2TB per user. To check your quota run:
+```bash
+zfs get userquota@$USER deppe00/home
+```
+to get how much you've used run
+```bash
+zfs get userused@$USER deppe00/home
+```
+This can be increased upon request if necessary, but quite often the better solution is deleting data that is no longer needed. E.g. checkpoint files from older simulations, large amounts of volume data from a simulation that hasn't been looked at in several months.
+
 ### ParaView for Remote Visualizations
 
 ParaView server has support for rendering data on mbot and sending the results to a local machine for viewing. To run `pvserver`, use
@@ -304,6 +316,22 @@ The node will be in the `IDLE*` state, where the `*` means the node is
 "unreachable". This is because it might take a few (10-20) minutes for
 slurm to realize the node has returned. The node may even go back to a
 `DOWN*` for a bit before returning to service.
+
+### Managing user disk quota
+
+You can run
+```bash
+zfs set userquota@USERNAME=2T deppe00/home
+```
+to set the disk quota for user `USERNAME` to `2T` or 2 terabytes. Note this must be run as root.
+
+You can get a list of all users by running
+```bash
+zfs userspace deppe00/home
+```
+as root.
+
+File quotas can also be enforced if users have a large amount of small files and this becomes an issue.
 
 ### Building Singularity
 
