@@ -24,13 +24,14 @@ Institution key:
 | Nils Deppe | he/him | Asst. Prof. | Cornell | Cornell (Saul) | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods/BNS/CCSN/Disks |
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
-| Matt Giesler | he/him | postdoc | Cornell | Caltech | matt | mgiesler@cornell.edu | mgiesler | BHs/GWs/SpEC |
 | Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
+| Matt Giesler | he/him | postdoc | Cornell | Caltech | matt | mgiesler@cornell.edu | mgiesler | BHs/GWs/SpEC |
 | Roland Haas | he/him | research staff | UIUC | | rhaas | rhaas@illinois.edu | [rhaas80](https://github.com/rhaas80) | NS simulations |
 | Francois Hebert | he/him | postdoc | Caltech | Cornell | francois | fhebert@caltech.edu | [fmahebert](https://github.com/fmahebert) | discontinuous Galerkin and limiters / lensing |
 | Sophie Hourihane | she/they | Graduate student | Caltech | Caltech (Katerina Chatziiouannou) | Sophie Hourihane | sohour@caltech.edu | [sophiehourihane](https://github.com/sophiehourihane) | Eccentric waveforms |
 | Henry Huang | he/him | PhD Student | Cornell | Cornell | Henry Huang | henry.huang@black-holes.org | hen-w | NR, beyond GR, self-force, memory effects| 
 | Dante Iozzo | he/him | Graduate Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
+| Akshay Khadse | he/him | Graduate Student | U. of Mississippi | U. of Mississippi | akhadse | akhadse@go.olemiss.edu | [akhadse](https://github.com/akhadse) | Numerical Relativity, Gravitational waves, Machine Learning |
 | Larry Kidder | he/him | Senior Research Associate | Cornell | Washington University, St. Louis (Cliff Will) | kidder | kidder@astro.cornell.edu  | [kidder](https://github.com/kidder) | Numerical relativity, SpECTRE | 
 | Yoonsoo Kim | he/him | Graduate Student | Caltech | Caltech (Saul) | Yoonsoo | ykim7@caltech.edu  | [yoonso0-0](https://github.com/yoonso0-0) | Relativistic astro, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
@@ -45,12 +46,13 @@ Institution key:
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell (Eanna Flanagan) | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods
 | [Peter James (PJ) Nee](https://www.aei.mpg.de/person/124907/339565) | he/him | PhD Student | AEI | AEI (Harald Pfeiffer) | Peter James Nee | peter.nee@aei.mpg.de | [PunJustice](https://github.com/PunJustice) | Numerical Relativity, Vacuum Simulations
 | Kyle Nelli | he/him | PhD Student | Caltech | Caltech (Saul) | Kyle Nelli | knelli@caltech.edu | [knelli2](https://github.com/knelli2) | SpECTRE and BBH
-| [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Flatiron Institute | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
+| [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Pasadena City College | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
 | Serguei Ossokine | he/him | Scientific programmer | AEI | CITA w/ Harald |Sergei| serguei.ossokine@aei.mpg.de | SergeiOssokine| Num Rel, LIGO wf + PE
 | Rob Owen | he/him | Assoc. Prof. | Oberlin College | Caltech | Rob Owen | rowen@oberlin.edu | roboberlin | Horizon structure, gauge invariant quantities
 | Michael Pajkos | he/him | postdoc | Caltech | Michigan St. (Sean Couch) | Mike Pajkos | mpajkos@caltech.edu | pajkosmi | Supernova theory, (relativistic) multiphysics codes, GWs
-| Harald Pfeiffer | he/him | Prof | AEI | Cornell w/ Saul | Harald Pfeiffer | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
+| Alex Pandya | he/him | Postdoc | Cornell | Princeton (Frans Pretorius) | Alex Pandya | alex.pandya@cornell.edu  | aapandy2 | Numerical Relativity, Relativistic Hydrodynamics || Harald Pfeiffer | he/him | Prof | AEI | Cornell w/ Saul | Harald Pfeiffer | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
+| Antoni Ramos-Buades | he/him | postdoc | AEI Potsdam | U. of the Balearic Islands/Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
 | Hannes Rüter | he/him | postdoc | IST | Friedrich Schiller University Jena | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
@@ -58,7 +60,4 @@ Institution key:
 |Saul Teukolsky | he/him | Prof | Cornell & Caltech | |teukolsky | saul@astro.cornell.edu | teukolsky | | 
 | Lucy M Thomas | she/her | Postdoc | Caltech | University of Birmingham / Patricia Schmidt | Lucy M Thomas | lmthomas@caltech.edu | [lucymthomas](https://github.com/lucymthomas) | BBH numerical relativity, surrogate modelling | 
 | [Nils Vu](https://nilsvu.de) | he/him | Postdoc | Caltech | AEI Potsdam / Harald Pfeiffer | nilsvu | nilsvu@caltech.edu | [nilsvu](https://github.com/nilsvu) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
-| Akshay Khadse | he/him | Graduate Student | U. of Mississippi | U. of Mississippi | akhadse | akhadse@go.olemiss.edu | [akhadse](https://github.com/akhadse) | Numerical Relativity, Gravitational waves, Machine Learning |
-| Antoni Ramos-Buades | he/him | postdoc | AEI Potsdam | U. of the Balearic Islands/Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell (Saul) | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
-| Alex Pandya | he/him | Postdoc | Cornell | Princeton (Frans Pretorius) | Alex Pandya | alex.pandya@cornell.edu  | aapandy2 | Numerical Relativity, Relativistic Hydrodynamics |
