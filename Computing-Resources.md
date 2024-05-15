@@ -18,7 +18,7 @@ substituting in your username (note that you can also add wheeler to your `.ssh/
 
 There are detailed instructions about mbot on [this wiki](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Mbot). 
 
-## Wheeler
+## Wheeler (permanently offline as of 5/1/24)
 
 In order to get an account, email [Mark Scheel](Personnel) your _public_ SSH key and a preferred username. 
 
