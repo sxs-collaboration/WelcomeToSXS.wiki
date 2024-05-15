@@ -14,7 +14,7 @@ Once you have an account, you can ssh into `mbot.cac.cornell.edu` from the termi
 
 ```ssh your_username@mbot.cac.cornell.edu```
 
-substituting in your username (note that you can also add wheeler to your `.ssh/config` file to make the login process easier).
+substituting in your username (note that you can also add mbot to your `.ssh/config` file to make the login process easier).
 
 There are detailed instructions about mbot on [this wiki](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Mbot). 
 
