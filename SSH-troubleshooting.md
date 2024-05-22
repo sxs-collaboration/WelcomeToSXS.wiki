@@ -48,3 +48,11 @@ Similar to the above problem, sometimes you get an error `no matching host key t
 HostKeyAlgorithms=+ssh-rsa
 ```
 to your .ssh/config . Note that if you need the `HostKeyAlgorithms` line, you will most likely also need the `PubkeyAcceptedKeyTypes` line.
+
+## error in libcryptyo
+
+This annoying error occurs because new versions of openssl disable sha1-signatures by default and provides no easy way to override.
+The fix *on CaltechHPC* is setting an environment variable pointing to Mark's config file:
+```
+export OPENSSL_CONF=/home/mascheel/software/openssl.conf
+```
