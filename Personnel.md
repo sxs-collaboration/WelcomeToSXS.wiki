@@ -36,6 +36,7 @@ Institution key:
 | Yoonsoo Kim | he/him | Graduate Student | Caltech | Caltech (Saul) | Yoonsoo | ykim7@caltech.edu  | [yoonso0-0](https://github.com/yoonso0-0) | Relativistic astro, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
 | [Isaac Legred](https://isaaclegred.github.io) | he/him | Graduate Student | Caltech | Katerina | Isaac Legred | ilegred@caltech.edu | [isaaclegred](https://github.com/isaaclegred) | Astrophysical Data, Neutron Stars, SpECTRE |
+| Mai Li | he/him | Undergraduate Student | UIUC | | mai.li | maili2@illinois.edu | [MaiLi-2](https://github.com/MaiLi-2) | Numerical Relativity, SpECTRE | 
 | [Oliver Long](https://oliverlong.info) | he/him | Postdoc | AEI | U. of Southampton w/ Leor Barack | oliver.long | oliver.long@aei.mpg.de | [ofl23](https://github.com/ofl23) | Hyperbolic BBH |
 | [Geoffrey Lovelace](https://geoffrey-lovelace.com) | he/him | Assoc. Prof. | CSUF | Caltech (Kip Thorne, Lee Lindblom, Harald Pfeiffer) | Geoffrey | glovelace@fullerton.edu | [geoffrey4444](https://github.com/geoffrey4444) | Numerical relativity, SpECTRE |
 | [Alex Macedo](https://macedo22.github.io) | she/her | Research Assistant | CSUF |  | Alex Macedo | alexandra.l.macedo@gmail.com | [macedo22](https://github.com/macedo22) | SpECTRE development, Numerical Relativity |
