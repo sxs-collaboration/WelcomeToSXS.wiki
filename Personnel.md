@@ -65,4 +65,5 @@ Institution key:
 |Saul Teukolsky | he/him | Prof | Cornell & Caltech | |teukolsky | saul@astro.cornell.edu | teukolsky | | 
 | Lucy M Thomas | she/her | Postdoc | Caltech | University of Birmingham / Patricia Schmidt | Lucy M Thomas | lmthomas@caltech.edu | [lucymthomas](https://github.com/lucymthomas) | BBH numerical relativity, surrogate modelling | 
 | [Nils Vu](https://nilsvu.de) | he/him | Postdoc | Caltech | AEI Potsdam / Harald Pfeiffer | nilsvu | nilsvu@caltech.edu | [nilsvu](https://github.com/nilsvu) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
+| Rose Williams | she/her | Undergraduate Student | Cornell | | Rose Williams | rose.n.williams@lawrence.edu | Rose-Williams-16 | |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell (Saul) | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
