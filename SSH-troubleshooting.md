@@ -52,7 +52,13 @@ to your .ssh/config . Note that if you need the `HostKeyAlgorithms` line, you wi
 ## error in libcryptyo
 
 This annoying error occurs because new versions of openssl disable sha1-signatures by default and provides no easy way to override.
-The fix *on CaltechHPC* is setting an environment variable pointing to Mark's config file:
+The fix is setting an environment variable pointing to Mark's config file. This depends on the machine.
+
+*On CaltechHPC:*
 ```
 export OPENSSL_CONF=/home/mascheel/software/openssl.conf
+```
+*On mbot:*
+```
+export OPENSSL_CONF=/home/fs01/spec1163/software/openssl.conf
 ```
