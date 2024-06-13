@@ -31,9 +31,11 @@ which identifies a key that your ssh agent holds.  If you get output similar to 
 
 Running `ls -ld $HOME/.ssh` should reveal permissions `drwx------`.  Similarly, running `ls -l $HOME/.ssh` should reveal that all the private files (your private keys, `authorized_keys`, `known_hosts`) should have permissions `-rw-------`.  If you see different permissions than these, then ssh will probably fail, because it is a security risk (because, for example, everyone might be able read your private key which makes it not very private). Your public keys and config file will probably have permissions `-rw-r--r--`.
 
-## Deprecated key types
+## More things to try
 
 If `ssh-add -l` gives reasonable output but the remote machine still asks for a password, the next thing I try is `ssh -vv <remote_machine>` on my local machine.  The `-vv` option gives a lot of output that can usually tell you what is wrong.
+
+### no mutual signature algorithm
 
 One common scenario: new versions of OSs on your local machine may deprecate using `rsa` for `ssh-keygen` by default. In this case, the remote machine (if it has an old key) will still ask for a password. If you type `ssh -vv <remote_machine>` on the local machine (or `ssh -vv git@<remote_machine>` if `<remote_machine>` happens to be `sxs-archive` or `meistri` where one usually connects as the git user), the error message you get would include a phrase `send_pubkey_test: no mutual signature algorithm`. 
 One solution is to add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command, or add 
@@ -43,13 +45,14 @@ PubkeyAcceptedKeyTypes ssh-rsa
 to your local `~/.ssh/config` in the section for the remote machine you are accessing.
 Alternatively, create a new SSH key using the newer and more secure `ed25519` method **unless you are trying to access CCEAnnex, SimulationAnnex, or the References repo**, which doesn't recognize ed25519 keys. GitHub provides [instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
+### no matching host key type found
 Similar to the above problem, sometimes you get an error `no matching host key type found`.  To fix this, add
 ```
 HostKeyAlgorithms=+ssh-rsa
 ```
 to your .ssh/config . Note that if you need the `HostKeyAlgorithms` line, you will most likely also need the `PubkeyAcceptedKeyTypes` line.
 
-## error in libcryptyo
+### error in libcryptyo
 
 This annoying error occurs because new versions of openssl disable sha1-signatures by default and provides no easy way to override.
 The fix is setting an environment variable pointing to Mark's config file. This depends on the machine.
