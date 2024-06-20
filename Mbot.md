@@ -92,6 +92,8 @@ This can be increased upon request if necessary, but quite often the better solu
 
 ### ParaView for Remote Visualizations
 
+**Note:** You must have the same version of ParaView on your machine as the one you are using on mbot. To figure out the version on mbot run `mpirun -n 1 pvserver --version`. The version must be exact, even 5.11.0 will not work with 5.11.1.
+
 ParaView server has support for rendering data on mbot and sending the results to a local machine for viewing. To run `pvserver`, use
 ```bash
 mpirun -np 1 pvserver -p PARAVIEW_REMOTE_PORT
