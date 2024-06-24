@@ -1,4 +1,4 @@
-SpECTRE is the next generation of [SpEC](SpEC) with increased hydrodynamics capabilities and is currently under development. Since it's currently under development, if you are interested in running production binary simulations, you should use [SpEC](SpEC). If you are interested in SpECTRE development, read below: 
+SpECTRE is the next generation of [SpEC](SpEC) with increased parallelization and hydrodynamics capabilities and is currently under development. Since it's currently under development, if you are interested in running production binary simulations, you should use [SpEC](SpEC). If you are interested in SpECTRE development, read below: 
 
 SpECTRE is open source and available on [GitHub](https://github.com/sxs-collaboration/spectre). 
 
