@@ -7,6 +7,7 @@ Institution key:
 | ---------- | ---- |
 | AEI Potsdam | Albert Einstein Institute - Potsdam |
 | CSUF | California State University at Fullerton |
+| ICTS | International Center for Theoretical Sciences, Bangalore |
 | IST | Instituto Superior Técnico / University of Lisbon |
 | SSU | Sonoma State University |
 | UIUC | University of Illinois Urbana-Champaign |
@@ -37,6 +38,7 @@ Institution key:
 | Larry Kidder | he/him | Senior Research Associate | Cornell | Washington University, St. Louis (Cliff Will) | kidder | kidder@astro.cornell.edu  | [kidder](https://github.com/kidder) | Numerical relativity, SpECTRE | 
 | Yoonsoo Kim | he/him | Graduate Student | Caltech | Caltech (Saul) | Yoonsoo | ykim7@caltech.edu  | [yoonso0-0](https://github.com/yoonso0-0) | Relativistic astro, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell |  | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
+| Prayush Kumar | he/him | Asst. Prof. | ICTS | Syracuse (Duncan Brown) | prayush | prayush@icts.res.in | prayush | Numerical Relativity,  SpECTRE, Waveform Modeling |
 | [Isaac Legred](https://isaaclegred.github.io) | he/him | Graduate Student | Caltech | Katerina | Isaac Legred | ilegred@caltech.edu | [isaaclegred](https://github.com/isaaclegred) | Astrophysical Data, Neutron Stars, SpECTRE |
 | Mai Li | he/him | Undergraduate Student | UIUC | | Mai Li | maili2@illinois.edu | [MaiLi-2](https://github.com/MaiLi-2) | Numerical Relativity, SpECTRE | 
 | [Oliver Long](https://oliverlong.info) | he/him | Postdoc | AEI | U. of Southampton w/ Leor Barack | oliver.long | oliver.long@aei.mpg.de | [ofl23](https://github.com/ofl23) | Hyperbolic BBH |
