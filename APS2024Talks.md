@@ -28,3 +28,4 @@ Name (Institution): Title
 - Manas Vishal (UMassD): Towards exponentially-convergent simulations of extreme-mass-ratio inspirals: A time-domain solver for the Teukolsky equation with singular source terms
 - Nishad Muhammed (WSU): Stability study of differentially rotating relativistic stars
 - Lorena Magaña Zertuche (UMiss): A Ringdown Surrogate Model
+- Prayush Kumar (ICTS): "ESIGMA" - An aligned-spin eccentric IMR waveform model for compact binary mergers
