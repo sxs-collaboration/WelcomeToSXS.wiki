@@ -78,6 +78,12 @@ You can change the number of processes used on each node by defining
 be a multiple of 192, i.e. you can request a fraction of a node, and the
 time limit cannot exceed 120 minutes for the debug queue.
 
+You can run multi-threaded MPI jobs with GDB on the compute nodes. The easiest way is to use only 1 MPI rank but multiple threads. To do this you should use
+```sh
+gdb --args ./bin/Exec --input-file ./Blah.yaml
+```
+where everything after `args` are arguments to the executable that you want to debug.
+
 ### Disk quota
 
 The default disk quota on mbot is 2TB per user. To check your quota run:
