@@ -60,6 +60,7 @@ For our compute clusters, someone has usually installed git-annex, so use that c
  * expanse: `source /home/ux450022/load_git_annex.src`
  * anvil: `source /home/x-mscheel/load_git_annex.src`
  * carnie: `source /home/vvarma/.load_git_annex.src`
+ * mbot: `source /home/fs01/spec1163/load_git_annex.src`
  * urania: `source /u/vvarma/.load_git_annex.src`
  * unity: `source /home/vvarma_umassd_edu/.load_git_annex.src`
 
