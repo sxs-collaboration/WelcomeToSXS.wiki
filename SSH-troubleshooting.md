@@ -40,9 +40,9 @@ If `ssh-add -l` gives reasonable output but the remote machine still asks for a 
 One common scenario: new versions of OSs on your local machine may deprecate using `rsa` for `ssh-keygen` by default. In this case, the remote machine (if it has an old key) will still ask for a password. If you type `ssh -vv <remote_machine>` on the local machine (or `ssh -vv git@<remote_machine>` if `<remote_machine>` happens to be `sxs-archive` or `meistri` where one usually connects as the git user), the error message you get would include a phrase `send_pubkey_test: no mutual signature algorithm`. 
 One solution is to add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command, or add 
 ```
-PubkeyAcceptedKeyTypes ssh-rsa
+PubkeyAcceptedKeyTypes=+ssh-rsa
 ```
-to your local `~/.ssh/config` in the section for the remote machine you are accessing.
+to your local `~/.ssh/config` in the section for the remote machine you are accessing.  If you are trying to connect to a third machine (e.g. you are sitting at machine1, logging in to machine2, and then from machine2 you are trying to ssh into machine3), then you might need this line in the .ssh/config on machine2 as well as machine1.
 Alternatively, create a new SSH key using the newer and more secure `ed25519` method **unless you are trying to access CCEAnnex, SimulationAnnex, or the References repo**, which doesn't recognize ed25519 keys. GitHub provides [instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
 ### no matching host key type found
@@ -50,7 +50,7 @@ Similar to the above problem, sometimes you get an error `no matching host key t
 ```
 HostKeyAlgorithms=+ssh-rsa
 ```
-to your .ssh/config . Note that if you need the `HostKeyAlgorithms` line, you will most likely also need the `PubkeyAcceptedKeyTypes` line.
+to your .ssh/config (again, if you are trying to connect from machine1->machine2->machine3 you might need this line in the .ssh/config of machine2 as well as machine1). Note that if you need the `HostKeyAlgorithms` line, you will most likely also need the `PubkeyAcceptedKeyTypes` line.
 
 ### error in libcryptyo
 
