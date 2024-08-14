@@ -72,3 +72,4 @@ Institution key:
 | Rose Williams | she/her | Undergraduate Student | Cornell | | Rose Williams | rose.n.williams@lawrence.edu | Rose-Williams-16 | |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell (Saul) | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
 | [Tousif Islam](https://tousifislam.com/) | he/him | Postdoc | KITP, UCSB | UMassD with Prof. Scott Field | Tousif | tousifislam24@gmail.com | tousifislam | surrogate, eccentricity |
+| [Vijay Varma](https://vijayvarma.com/) | he/him | Faculty | UMassD | Caltech | Vijay | vvarma@umassd.edu | vijayvarma392 | surrogatify everything |
