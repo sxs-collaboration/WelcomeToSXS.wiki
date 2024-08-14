@@ -71,3 +71,4 @@ Institution key:
 | [Nils Vu](https://nilsvu.de) | he/him | Postdoc | Caltech | AEI Potsdam / Harald Pfeiffer | nilsvu | nilsvu@caltech.edu | [nilsvu](https://github.com/nilsvu) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Rose Williams | she/her | Undergraduate Student | Cornell | | Rose Williams | rose.n.williams@lawrence.edu | Rose-Williams-16 | |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell (Saul) | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
+| [Tousif Islam](https://tousifislam.com/) | he/him | Postdoc | KITP, UCSB | UMassD with Prof. Scott Field | Tousif | tousifislam24@gmail.com | tousifislam | surrogate, eccentricity |
