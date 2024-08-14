@@ -11,6 +11,7 @@ Institution key:
 | IST | Instituto Superior Técnico / University of Lisbon |
 | SSU | Sonoma State University |
 | UIUC | University of Illinois Urbana-Champaign |
+| UMassD | University of Massachusetts Dartmouth |
 | UW Bothell | University of Washington - Bothell |
 | UW Seattle | University of Washington - Seattle |
 | WSU | Washington State University |
@@ -26,6 +27,7 @@ Institution key:
 | Julian Cheng | he/him | Undergraduate Student | Cornell |  | Julian | jhc325@cornell.edu | [chengj7](https://github.com/chengj7) | Numerical Relativity, Cosmology |
 | Nils Deppe | he/him | Asst. Prof. | Cornell | Cornell (Saul) | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods/BNS/CCSN/Disks |
 | Andrew Evans | he/him | Undergraduate Student | SSU |  | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
+| [Scott Field](https://www.math.umassd.edu/~sfield/) | he/him | Assoc. Prof. | UMassD | Brown | sfield | sfield@umassd.edu | sfield17 | Surrogate models, DG methods, perturbation theory |
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
 | Matt Giesler | he/him | postdoc | Cornell | Caltech | matt | mgiesler@cornell.edu | mgiesler | BHs/GWs/SpEC |
