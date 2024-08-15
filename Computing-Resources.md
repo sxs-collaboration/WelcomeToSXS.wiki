@@ -1,8 +1,8 @@
 
 # Computing Resources
-SXS has time on a number of computing clusters and supercomputers that you can use. While each machine has a unique system, the easiest thing to do is to get started with **wheeler**, a cluster at Caltech.
+SXS has time on a number of computing clusters and supercomputers that you can use.
 
-Note that our group owns (most of) Wheeler, so we can run anything we want there.  For the other machines, our group purchases a certain amount of CPU time (caltech HPC) or our group writes an application for CPU time (all the other machines), so we have only a finite amount of time on those machines.  Therefore please be mindful of your usage.
+For many machines, our group purchases a certain amount of CPU time (caltech HPC) or our group writes an application for CPU time (most of the other machines), so we have only a finite amount of time on those machines.  Therefore please be mindful of your usage.
 
 Before you access any of our computing resources, it is a good idea to check that you have SSH keys set up, as many of the machines we have access to use them. If you have never set up SSH keys before, or need a refresher on how they work, follow the instructions on [Configuring SSH keys](Configuring-SSH).
 
