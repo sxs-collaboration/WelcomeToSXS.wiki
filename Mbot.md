@@ -25,7 +25,7 @@ At the current time you will need to either be on Cornell's network or use Corne
 
 ### Compute Nodes
 
-Compute nodes on mbot have 192 physical cores and 384GB of RAM. Hyperthreading is currently disable, but can be enabled if we determine it to be beneficial.
+Compute nodes on mbot have 192 physical cores and 384GB of RAM. Hyperthreading is currently disabled, but can be enabled if we determine it to be beneficial.
 
 #### Etiquette with large nodes
 
