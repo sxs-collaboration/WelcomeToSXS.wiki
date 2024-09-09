@@ -288,6 +288,15 @@ Now for the more detailed instructions.
     reservation will need to set `#SBATCH -p PARTITION_NAME` and
     `#SBATCH --reservation RESERVATION_NAME` in the Slurm submit script.
 
+### Updating partition configurations
+
+You can update partition configurations using, e.g.
+```shell
+scontrol update PartitionName=normal MaxNodes=2
+```
+A list of available options can be found in the man pages or at
+https://slurm.schedmd.com/scontrol.html#SECTION_PARTITIONS---SPECIFICATIONS-FOR-CREATE,-UPDATE,-AND-DELETE-COMMANDS.
+
 ### Unusable Nodes in DRAIN State
 
 When a node is put up for maintenance it gets put into a `DRAIN` state
