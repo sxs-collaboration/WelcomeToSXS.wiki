@@ -44,6 +44,7 @@ Here's a list of common acronyms you'll see in SXS! There are references for mos
 | PE | Parameter estimation |
 | PIC | Particle in cell |
 | QNM | Quasinormal mode|
+| SGB | Scalar-Gauss-Bonnet - a popular alternative theory of gravity |
 | SHK | Superposed harmonic Kerr - a type of initial data used by SpEC |
 | SKS | Superposed Kerr-Schild - a type of initial data used by SpEC |
 | SpEC | Spectral Einstein Code |
