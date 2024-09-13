@@ -23,6 +23,7 @@ If you would like to use SXS computing resources such as wheeler, see [the compu
 * [Inclusion and Diversity within SXS](Diversity-and-inclusion)
 * [Acronyms and Abbreviations](Acronyms-and-Abbreviations)
 * [SXS Logos](https://github.com/sxs-collaboration/WelcomeToSXS/tree/master/SXS%20Logos)
+* [Numerical Relativity Community Call](https://github.com/sxs-collaboration/nr-community-call/wiki)
 
 ### I want to learn about ...
 
