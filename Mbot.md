@@ -167,7 +167,7 @@ the job starts, if it is aborted, and when it finishes.
 
 ### Multiple Job Steps in a Single Job
 
-Usually every job on mbot reserves an integer number of nodes, where each node has 192 cores.  So what do you do if you want to run a job that uses fewer than 192 cores? Please **do not** just run that job on a 192-core node without thinking; by default if you run (for example) a 4-core job on a 192-core node, then 20 cores will be doing nothing, and nobody else can use them (including other jobs owned by you).  **If you repeatedly do not use all cores you request, you will lose access to the machine.** So here's what you do:
+Usually every job on mbot reserves an integer number of nodes, where each node has 192 cores.  So what do you do if you want to run a job that uses fewer than 192 cores? Please **do not** just run that job on a 192-core node without thinking; by default if you run (for example) a 4-core job on a 192-core node, then 188 cores will be doing nothing, and nobody else can use them (including other jobs owned by you).  **If you repeatedly do not use all cores you request, you will lose access to the machine.** So here's what you do:
 
 #### Method 1: request part of a node
 
