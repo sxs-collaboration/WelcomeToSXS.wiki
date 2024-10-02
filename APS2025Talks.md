@@ -7,3 +7,4 @@ Name (Institution): Title
 - Keefe Mitman (Cornell): a ringdown surrogate model with modeling errors for precessing binary black hole mergers
 - Geoffrey Lovelace (CSUF) or Kyle Nelli (Caltech): SpECTRE BBH paper and further progress
 - Kyle Nelli??: advertise SpECTRE CCE somehow because there will be new features
+- Yoonsoo Kim (Caltech) : Monster shocks and a transient black hole pulsar from high-mass ratio NS-BH merger
