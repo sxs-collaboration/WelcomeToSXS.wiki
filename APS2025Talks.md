@@ -4,4 +4,4 @@ If you plan to submit an abstract, please list your name, institution, and title
 
 Name (Institution): Title
 
-- Keefe Mitman (Cornell): a ringdown surrogate model for precessing binary black hole mergers with error estimates
+- Keefe Mitman (Cornell): a ringdown surrogate model for precessing binary black hole mergers with modeling errors
