@@ -9,4 +9,4 @@ Name (Institution): Title
 - Kyle Nelli??: advertise SpECTRE CCE somehow because there will be new features
 - Yoonsoo Kim (Caltech): Monster shocks and a transient black hole pulsar from high-mass ratio NS-BH merger
 - Nils Vu (Caltech): Self force with spectre
-- Mark Scheel: Updates to the SXS simulation catalog
+- Mark Scheel (Caltech): Updates to the SXS simulation catalog
