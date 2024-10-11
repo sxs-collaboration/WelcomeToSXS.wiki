@@ -13,3 +13,5 @@ There are many interesting channels to join on the SXS Slack, some related to sp
 `#spectre` : Similar to the `#spec` channel, but for SpECTRE-related discussions.
 
 `#paper-discussion` : channel for general paper discussion. If you find something when doing lit reviews for your research, or on [gr-qc](https://arxiv.org/list/gr-qc/new), [hep-th](https://arxiv.org/list/hep-th/new), [astro-ph](https://arxiv.org/list/astro-ph.HE/new), etc, please share here! 
+
+`#career-info` : channel for asking career questions at any stage of your career, be they for academia, national labs, or industry.
