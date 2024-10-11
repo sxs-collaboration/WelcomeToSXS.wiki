@@ -8,11 +8,11 @@ One of the very first things you should do is obtain a `black-holes.org` email a
 
 Once you have your email, you should join the [SXS Slack](Slack), which will put you in touch with most of the researchers in SXS. You can also find the researchers in the [SXS Personnel Directory](Personnel).
 
-We have many weekly telecons, so it is useful to check out the [SXS Meetings](Meetings) (if you are just starting out, the SXS Group Meeting is nice to attend).
+We have many weekly telecons, so it is useful to check out the [SXS Meetings](Meetings).
 
 To use and contribute to SXS codes, you will need to join the [SXS Github](SXS-Github-Group) group. 
 
-If you would like to use SXS computing resources such as wheeler, see [the computing resources page](Computing-Resources). 
+If you would like to use SXS computing resources such as [mbot](Mbot) or Caltech HPC, see [the computing resources page](Computing-Resources). 
 
 * [SXS Slack](Slack)
 * [SXS Personnel Directory](Personnel)
