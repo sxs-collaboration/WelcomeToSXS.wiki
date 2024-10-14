@@ -35,7 +35,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Cornell undergrad visualization team.
 
 * [Surrogate Models:](https://meet.google.com/vaz-wefm-poa)
-  Every other Thursday 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
+  Every other Monday 10:00 ET (7:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
   - Discussions of building surrogate models for numerical relativity simulation output.
 
 * [SpECTRE Tech:](https://meet.google.com/tcr-kfpa-ewz)
