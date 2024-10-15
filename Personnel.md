@@ -31,7 +31,7 @@ Institution key:
 | Francois Foucart | he/him | Asst. Prof. | U. of New Hampshire | Cornell | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
 | Matt Giesler | he/him | postdoc | Cornell | Caltech | matt | mgiesler@cornell.edu | mgiesler | BHs/GWs/SpEC |
-| Roland Haas | he/him | research staff | UIUC | | rhaas | rhaas@illinois.edu | [rhaas80](https://github.com/rhaas80) | NS simulations |
+| Roland Haas | he/him | research staff | UIUC | U. of Guelph | rhaas | rhaas@illinois.edu | [rhaas80](https://github.com/rhaas80) | NS simulations |
 | Francois Hebert | he/him | postdoc | Caltech | Cornell | francois | fhebert@caltech.edu | [fmahebert](https://github.com/fmahebert) | discontinuous Galerkin and limiters / lensing |
 | Sophie Hourihane | she/they | Graduate student | Caltech | Caltech (Katerina Chatziiouannou) | Sophie Hourihane | sohour@caltech.edu | [sophiehourihane](https://github.com/sophiehourihane) | Eccentric waveforms |
 | Henry Huang | he/him | PhD Student | Cornell | Cornell | Henry Huang | henry.huang@black-holes.org | hen-w | NR, beyond GR, self-force, memory effects| 
