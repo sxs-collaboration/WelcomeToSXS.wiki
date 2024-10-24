@@ -10,3 +10,4 @@ Name (Institution): Title
 - Yoonsoo Kim (Caltech): Monster shocks and a transient black hole pulsar from high-mass ratio NS-BH merger
 - Nils Vu (Caltech): Self force with spectre
 - Mark Scheel (Caltech): Updates to the SXS simulation catalog
+- Vijay Varma (UMassD): Building Binary Black Hole Waveform Models (invited session on "Twenty Years of Binary Black Hole Simulations")
