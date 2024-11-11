@@ -66,7 +66,7 @@ export OPENSSL_CONF=/home/mascheel/software/openssl.conf
 export OPENSSL_CONF=/home/fs01/spec1163/software/openssl.conf
 ```
 
-If you need to set up an openssl.conf file on your own, the contents of the file should be
+If you are trying to set up an openssl.conf file on another cluster, the contents of the file should be:
 ```
 .include /etc/ssl/openssl.cnf
 [openssl_init]
