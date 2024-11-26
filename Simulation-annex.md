@@ -60,9 +60,16 @@ For our compute clusters, someone has usually installed git-annex, so use that c
  * expanse: `source /home/ux450022/load_git_annex.src`
  * anvil: `source /home/x-mscheel/load_git_annex.src`
  * carnie: `source /home/vvarma/.load_git_annex.src`
- * mbot: `source /home/fs01/spec1163/load_git_annex.src`
+ * mbot: `module load git-annex/8.20210904`
  * urania: `source /u/vvarma/.load_git_annex.src`
  * unity: `source /work/pi_vvarma_umassd_edu/.load_git_annex.src` (NOTE: You need to add Vijay as PI on [Unity](https://unity.rc.umass.edu/index.php).)
+
+Make sure you have the following in your `.ssh/config` if you get errors about hash algorithm mismatches:
+```
+Host sxs-archive.tapir.caltech.edu
+   HostKeyAlgorithms +ssh-rsa
+   PubkeyAcceptedKeyTypes +ssh-rsa
+```
 
 ## Set up a local copy of SimulationAnnex
 
