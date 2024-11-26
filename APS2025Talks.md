@@ -12,3 +12,4 @@ Name (Institution): Title
 - Mark Scheel (Caltech): Updates to the SXS simulation catalog
 - Vijay Varma (UMassD): Building Binary Black Hole Waveform Models (invited session on "Twenty Years of Binary Black Hole Simulations")
 - Dongze Sun (Caltech): Matching of PN and NR intrinsic parameters
+- Michael Pajkos (Caltech): Supernova Capabilities in SpECTRE
