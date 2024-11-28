@@ -65,7 +65,7 @@ Institution key:
 | Elaine Ran | she/her | Undergraduate Student | Cornell |  | elaine | eyr4@cornell.edu | [elaine-ran](https://github.com/elaine-ran) | Computational methods, Machine learning |
 | Abhishek Ravishankar | he/him | Graduate Student | UMassD | UMassD (Scott & Vijay) | abhishek.ravishankar | aravishankar@umassd.edu | Abhishek-Ravishankar | Surrogates |
 | Hannes Rüter | he/him | postdoc | IST | Friedrich Schiller University Jena | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
-| Cher Scarlett | she/her | Undergraduate Student | PCC/Caltech |  | Cher | cscarlet@caltech.edu | [cherscarlett](https://github.com/cherscarlett) | Numerical Relativity/Testing GR/Gravitational Waves |
+| (Cher Scarlett)[https://cher.dev] | she/her | Undergraduate Student | PCC/Caltech |  | Cher | cscarlet@caltech.edu | [cherscarlett](https://github.com/cherscarlett) | Numerical Relativity/Testing GR/Gravitational Waves |
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 | Dongze Sun | he/him | Graduate Student | Caltech | Caltech (Saul) | Dongze Sun | dzsun@caltech.edu | dongzesun | hybridization, gauge boundary condition |
