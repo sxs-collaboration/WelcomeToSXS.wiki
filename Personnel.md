@@ -9,6 +9,7 @@ Institution key:
 | CSUF | California State University at Fullerton |
 | ICTS | International Center for Theoretical Sciences, Bangalore |
 | IST | Instituto Superior Técnico / University of Lisbon |
+| PCC | Pasadena City College |
 | SSU | Sonoma State University |
 | UIUC | University of Illinois Urbana-Champaign |
 | UMassD | University of Massachusetts Dartmouth |
@@ -54,7 +55,7 @@ Institution key:
 | Farhan Naqib | he/him | Undergraduate Student | Cornell |  | Farhan Naqib | fn72@cornell.edu | [farhannaqib](https://github.com/farhannaqib) | Numerical Relativity
 | [Peter James (PJ) Nee](https://www.aei.mpg.de/person/124907/339565) | he/him | PhD Student | AEI | AEI (Harald Pfeiffer) | Peter James Nee | peter.nee@aei.mpg.de | [PunJustice](https://github.com/PunJustice) | Numerical Relativity, Vacuum Simulations
 | Kyle Nelli | he/him | PhD Student | Caltech | Caltech (Saul) | Kyle Nelli | knelli@caltech.edu | [knelli2](https://github.com/knelli2) | SpECTRE and BBH
-| [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | Pasadena City College | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
+| [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | PCC | Caltech with Saul | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
 | Serguei Ossokine | he/him | Scientific programmer | AEI | CITA w/ Harald |Sergei| serguei.ossokine@aei.mpg.de | SergeiOssokine| Num Rel, LIGO wf + PE
 | Rob Owen | he/him | Assoc. Prof. | Oberlin College | Caltech | Rob Owen | rowen@oberlin.edu | roboberlin | Horizon structure, gauge invariant quantities
@@ -64,6 +65,7 @@ Institution key:
 | Elaine Ran | she/her | Undergraduate Student | Cornell |  | elaine | eyr4@cornell.edu | [elaine-ran](https://github.com/elaine-ran) | Computational methods, Machine learning |
 | Abhishek Ravishankar | he/him | Graduate Student | UMassD | UMassD (Scott & Vijay) | abhishek.ravishankar | aravishankar@umassd.edu | Abhishek-Ravishankar | Surrogates |
 | Hannes Rüter | he/him | postdoc | IST | Friedrich Schiller University Jena | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
+| Cher Scarlett | she/her | Undergraduate Student | PCC/Caltech |  | Cher | cscarlet@caltech.edu | [cherscarlett](https://github.com/cherscarlett) | Numerical Relativity/Testing GR/Gravitational Waves |
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
 | [Leo Stein](https://duetosymmetry.com/) | he/him | Asst. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
 | Dongze Sun | he/him | Graduate Student | Caltech | Caltech (Saul) | Dongze Sun | dzsun@caltech.edu | dongzesun | hybridization, gauge boundary condition |
