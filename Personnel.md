@@ -17,6 +17,7 @@ Institution key:
 | UW Seattle | University of Washington - Seattle |
 | WSU | Washington State University |
 
+Members:
 | Name  | Pronouns | Position | Institution | PhD Institution / advisor | Slack username | Email | Github username | Areas of interest |
 | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Carter Anderson | he/him | Undergraduate Student | Cornell/Williams College | | carter.anderson | carter.anderson@black-holes.org | ctrandrsn | Numerical Relativity, SpECTRE |
