@@ -28,7 +28,7 @@ Members:
 |Pavan Chawhan| he/him  | Graduate Student | WSU | WSU | Matthew Duez  | Pavan | pavan.chawhan@wsu.edu | [Pavan7411](https://github.com/Pavan7411) | Neutron Stars |
 | Julian Cheng | he/him | Undergraduate Student | Cornell | | | Julian | jhc325@cornell.edu | [chengj7](https://github.com/chengj7) | Numerical Relativity, Cosmology |
 | Nils Deppe | he/him | Assistant Professor | Cornell | Cornell | Saul Teukolsky | nils | nilsdeppe@gmail.com | [nilsdeppe](https://github.com/nilsdeppe) | Binaries/high mass ratio/spin BBH/numerical methods/BNS/CCSN/Disks |
-| Andrew Evans | he/him | Undergraduate Student | SSU | | | | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
+| Andrew Evans | he/him | Undergraduate Student | SSU | | | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | [Scott Field](https://www.math.umassd.edu/~sfield/) | he/him | Associate Professor | UMassD | Brown | | sfield | sfield@umassd.edu | sfield17 | Surrogate models, DG methods, perturbation theory |
 | Francois Foucart | he/him | Assistant Professor | Uiversity of New Hampshire | Cornell | | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
 | Noora Ghadiri |  | Research Assistant | CSUF | | | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
@@ -37,8 +37,8 @@ Members:
 | Francois Hebert | he/him | Postdoc | Caltech | Cornell | | francois | fhebert@caltech.edu | [fmahebert](https://github.com/fmahebert) | discontinuous Galerkin and limiters / lensing |
 | Sophie Hourihane | she/they | Graduate student | Caltech | Caltech | Katerina Chatziiouannou | Sophie Hourihane | sohour@caltech.edu | [sophiehourihane](https://github.com/sophiehourihane) | Eccentric waveforms |
 | Henry Huang | he/him | Graduate Student | Cornell | Cornell | | Henry Huang | henry.huang@black-holes.org | hen-w | NR, beyond GR, self-force, memory effects| 
-| Dante Iozzo | he/him | Graduate Student | Cornell | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
-| Akshay Khadse | he/him | Graduate Student | University of Mississippi | University of Mississippi | akhadse | akhadse@go.olemiss.edu | [akhadse](https://github.com/akhadse) | Numerical Relativity, Gravitational waves, Machine Learning |
+| Dante Iozzo | he/him | Graduate Student | Cornell | | | Dante | dai32@cornell.edu | [10220](https://github.com/10220) | Gravitational waves; Post-processing NR waveforms |
+| Akshay Khadse | he/him | Graduate Student | University of Mississippi | University of Mississippi | | akhadse | akhadse@go.olemiss.edu | [akhadse](https://github.com/akhadse) | Numerical Relativity, Gravitational waves, Machine Learning |
 | Larry Kidder | he/him | Senior Research Associate | Cornell | Washington University | Cliff Will | kidder | kidder@astro.cornell.edu  | [kidder](https://github.com/kidder) | Numerical relativity, SpECTRE | 
 | Yoonsoo Kim | he/him | Graduate Student | Caltech | Caltech | Saul Teukolsky | Yoonsoo | ykim7@caltech.edu  | [yoonso0-0](https://github.com/yoonso0-0) | Relativistic astro, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell | | | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
@@ -66,17 +66,17 @@ Members:
 | Antoni Ramos-Buades | he/him | Postdoc | AEI Potsdam | University of the Balearic Islands | Sascha Husa | Antoni Ramos Buades | antoni.ramos.buades@aei.mpg.de | AntoniRamosBuades | Numerical Relativity of BBHs, GW modeling for LIGO, PE  |
 | Elaine Ran | she/her | Undergraduate Student | Cornell | | | elaine | eyr4@cornell.edu | [elaine-ran](https://github.com/elaine-ran) | Computational methods, Machine learning |
 | Abhishek Ravishankar | he/him | Graduate Student | UMassD | UMassD | Vijay Varma & Scott Field | | abhishek.ravishankar | aravishankar@umassd.edu | Abhishek-Ravishankar | Surrogates |
-| Hannes Rüter | he/him | postdoc | IST | Friedrich Schiller University Jena | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
+| Hannes Rüter | he/him | Postdoc | IST | Friedrich Schiller University Jena | | Hannes Rüter | physics@hannesrueter.de | hrueter | Numerical Relativity, Initial Data
 | [Cher Scarlett](https://cher.dev) | she/her | Undergraduate Student | PCC | | | Cher | cscarlet@caltech.edu | [cherscarlett](https://github.com/cherscarlett) | Numerical Relativity/Testing GR/Gravitational Waves |
 | Mark Scheel | he/him | Research Professor | Caltech | Cornell | scheel | scheel@tapir.caltech.edu | [markscheel](https://github.com/markscheel) |
-| [Leo Stein](https://duetosymmetry.com/) | he/him | Assoc. Prof. | U. of Mississippi | MIT with Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
-| Dongze Sun | he/him | Graduate Student | Caltech | Caltech (Saul) | Dongze Sun | dzsun@caltech.edu | dongzesun | hybridization, gauge boundary condition |
-| Peike Sun | she/her | Graduate Student | Cornell | Cornell | Peike Sun | ps2225@cornell.edu | SunPeike | Numerical relativity |
-|Saul Teukolsky | he/him | Professor | Cornell & Caltech | Caltech | Kip Thorne |teukolsky | saul@astro.cornell.edu | teukolsky | | 
+| [Leo Stein](https://duetosymmetry.com/) | he/him | Associate Professor | University of Mississippi | MIT | Scott Hughes | Leo | leo.stein@gmail.com | [duetosymmetry](https://github.com/duetosymmetry) | testing GR; numerics⭤analytics interface | 
+| Dongze Sun | he/him | Graduate Student | Caltech | Caltech | Saul Teukolsky | Dongze Sun | dzsun@caltech.edu | dongzesun | hybridization, gauge boundary condition |
+| Peike Sun | she/her | Graduate Student | Cornell | Cornell | | Peike Sun | ps2225@cornell.edu | SunPeike | Numerical relativity |
+|Saul Teukolsky | he/him | Professor | Cornell & Caltech | Caltech | Kip Thorne | teukolsky | saul@astro.cornell.edu | teukolsky | | 
 | Lucy M Thomas | she/her | Postdoc | Caltech | University of Birmingham | Patricia Schmidt | Lucy M Thomas | lmthomas@caltech.edu | [lucymthomas](https://github.com/lucymthomas) | BBH numerical relativity, surrogate modelling | 
 | [Nils Vu](https://nilsvu.de) | he/him | Postdoc | Caltech | AEI Potsdam | Harald Pfeiffer | nilsvu | nilsvu@caltech.edu | [nilsvu](https://github.com/nilsvu) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Rose Williams | she/her | Undergraduate Student | Cornell | | | Rose Williams | rose.n.williams@lawrence.edu | Rose-Williams-16 | |
-| Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell | Teukolsky | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
+| Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell | Saul Teukolsky | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
 | [Tousif Islam](https://tousifislam.com/) | he/him | Postdoc | KITP, UCSB | UMassD | Scott Field | Tousif | tousifislam24@gmail.com | tousifislam | surrogate, eccentricity |
 | [Vijay Varma](https://vijayvarma.com/) | he/him | Faculty | UMassD | Caltech | Mark Scheel & Yanbei Chen | Vijay | vvarma@umassd.edu | vijayvarma392 | surrogatify everything |
 | [Adhrit Ravichandran](https://www.linkedin.com/in/adhrit-ravichandran/) | he/him | Graduate Student | UMassD | UMassD | Vijay Varma & Scott Field | Adhrit Ravichandran | aravichandran@umassd.edu | a-ravichandran | NR Surrogates |
