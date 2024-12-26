@@ -31,7 +31,7 @@ Members:
 | Andrew Evans | he/him | Undergraduate Student | SSU | | | | Andrew Evans | evansa@sonoma.edu | [Andrew-Evans-phys](https://github.com/Andrew-Evans-phys) | Numerical Relativity, NSNS visualization |
 | [Scott Field](https://www.math.umassd.edu/~sfield/) | he/him | Associate Professor | UMassD | Brown | | sfield | sfield@umassd.edu | sfield17 | Surrogate models, DG methods, perturbation theory |
 | Francois Foucart | he/him | Assistant Professor | Uiversity of New Hampshire | Cornell | | ffoucart | francois.foucart@unh.edu | ffoucart | BHNS/NSNS/Disk simulations; Nuclear Astro |
-| Noora Ghadiri |  | Research Assistant | CSUF |  | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
+| Noora Ghadiri |  | Research Assistant | CSUF | | | Noora Ghadiri | noorarg2@illinois.edu | [noora-g](https://github.com/noora-g) | Numerical Relativity, SpECTRE |
 | Matt Giesler | he/him | Postdoc | Cornell | Caltech | | matt | mgiesler@cornell.edu | mgiesler | BHs/GWs/SpEC |
 | Roland Haas | he/him | Research Staff | UIUC | University of Guelph | | rhaas | rhaas@illinois.edu | [rhaas80](https://github.com/rhaas80) | NS simulations |
 | Francois Hebert | he/him | Postdoc | Caltech | Cornell | | francois | fhebert@caltech.edu | [fmahebert](https://github.com/fmahebert) | discontinuous Galerkin and limiters / lensing |
