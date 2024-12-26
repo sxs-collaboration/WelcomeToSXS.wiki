@@ -1,4 +1,4 @@
-Please add yourself to the personnel directory below (in alphabetical order by last name)! (The github wiki table mark-up is _not great_, but this is what we have for now). 
+Please add yourself to the personnel directory below (in alphabetical order by last name)! (The github wiki table mark-up is _not great_, but this is what we have for now). Please follow the provided structure, as this page will be scraped for the website directory!
 
 If you have / are working on a PhD, please consider putting your PhD institution so that students with questions about the program can reach out to you.
 
@@ -59,7 +59,7 @@ Members:
 | [Maria (Masha) Okounkova](https://mariaokounkova.github.io/) | she/her | Research Fellow | PCC | Caltech | Saul Teukolsky | Masha | mokounkova@flationinstitute.org | mariaokounkova | Numerical relativity, BBHs in beyond-GR theories | 
 | Eamonn O'Shea | he/him | PhD Student | Cornell | | | osheamonn | edo27@cornell.edu | osheamonn | Numerical Relativity, Machine Learning
 | Serguei Ossokine | he/him | Scientific programmer | AEI | CITA | Harald Pfeiffer |Sergei| serguei.ossokine@aei.mpg.de | SergeiOssokine| Num Rel, LIGO wf + PE
-| Rob Owen | he/him | Associate Professor | Oberlin College | Caltech | Rob Owen | rowen@oberlin.edu | roboberlin | Horizon structure, gauge invariant quantities
+| Rob Owen | he/him | Associate Professor | Oberlin College | Caltech | | Rob Owen | rowen@oberlin.edu | roboberlin | Horizon structure, gauge invariant quantities
 | Michael Pajkos | he/him | Postdoc | Caltech | Michigan State University | Sean Couch | Mike Pajkos | mpajkos@caltech.edu | pajkosmi | Supernova theory, (relativistic) multiphysics codes, GWs
 | Alex Pandya | he/him | Postdoc | Cornell | Princeton | Frans Pretorius | Alex Pandya | alex.pandya@cornell.edu  | aapandy2 | Numerical Relativity, Relativistic Hydrodynamics |
 | Harald Pfeiffer | he/him | Professor | AEI | Cornell | Saul Teukolsky | Harald Pfeiffer | harald.pfeiffer@aei.mpg.de | haraldp271 | Num Rel, LIGO, LISA
