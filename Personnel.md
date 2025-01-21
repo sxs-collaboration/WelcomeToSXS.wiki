@@ -53,6 +53,7 @@ Members:
 | [Marlo Morales](https://physics.wsu.edu/people/grad-directory/m-morales/) |  | Graduate Research Assistant | WSU | WSU | Matthew Duez  | Marlo | marlo.ramomorales@wsu.edu | [MarloMo](https://github.com/MarloMo) | Higher order boundary conditions / SpEC |
 | [Elias R. Most](https://eliasrolandmost.com)|he/him | Assistant Professor | Caltech | Goethe University Frankfurt | Luciano Rezzolla |  Elias Most | emost@caltech.edu | ermost | Relativistic Astrophysics, Numerical Relativity|
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell | Eanna Flanagan | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods
+| Michael Murphy | he/him | Graduate Student | Cornell | Cornell | Nils Deppe | Michael Murphy | mdm373@cornell.edu | michaeldmurphy1 | Numerical Relativity
 | Farhan Naqib | he/him | Undergraduate Student | Cornell | | | Farhan Naqib | fn72@cornell.edu | [farhannaqib](https://github.com/farhannaqib) | Numerical Relativity
 | [Peter James (PJ) Nee](https://www.aei.mpg.de/person/124907/339565) | he/him | PhD Student | AEI | AEI | Harald Pfeiffer | Peter James Nee | peter.nee@aei.mpg.de | [PunJustice](https://github.com/PunJustice) | Numerical Relativity, Vacuum Simulations
 | Kyle Nelli | he/him | PhD Student | Caltech | Caltech | Saul Teukolsky | Kyle Nelli | knelli@caltech.edu | [knelli2](https://github.com/knelli2) | SpECTRE and BBH
