@@ -43,6 +43,7 @@ Members:
 | Yoonsoo Kim | he/him | Graduate Student | Caltech | Caltech | Saul Teukolsky | Yoonsoo | ykim7@caltech.edu  | [yoonso0-0](https://github.com/yoonso0-0) | Relativistic astro, SpECTRE | 
 | Tim Kostersitz | he/him | Undergraduate Student | UW Bothell | | | Tim K. | timkos@live.at | timkos98 | Numerical Relativity, Quantum Computing |
 | Prayush Kumar | he/him | Assistant Professor | ICTS | Syracuse | Duncan Brown | prayush | prayush@icts.res.in | prayush | Numerical Relativity,  SpECTRE, Waveform Modeling |
+| Jack Kutcka | he/him/ | Graduate Student | CSUF |  |  | Jack Kutcka | jkutcka@fullerton.edu | JackKutcka | SpECTRE development, Numerical Relativity |
 | [Isaac Legred](https://isaaclegred.github.io) | he/him | Graduate Student | Caltech | Caltech | Katerina Chatziiouannou | Isaac Legred | ilegred@caltech.edu | [isaaclegred](https://github.com/isaaclegred) | Astrophysical Data, Neutron Stars, SpECTRE |
 | Mai Li | he/him | Undergraduate Student | UIUC | | | Mai Li | maili2@illinois.edu | [MaiLi-2](https://github.com/MaiLi-2) | Numerical Relativity, SpECTRE | 
 | [Oliver Long](https://oliverlong.info) | he/him | Postdoc | AEI | University of Southampton | Leor Barack | oliver.long | oliver.long@aei.mpg.de | [ofl23](https://github.com/ofl23) | Hyperbolic BBH |
