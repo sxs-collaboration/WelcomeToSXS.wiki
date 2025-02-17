@@ -82,3 +82,4 @@ Members:
 | [Tousif Islam](https://tousifislam.com/) | he/him | Postdoc | KITP, UCSB | UMassD | Scott Field | Tousif | tousifislam24@gmail.com | tousifislam | surrogate, eccentricity |
 | [Vijay Varma](https://vijayvarma.com/) | he/him | Faculty | UMassD | Caltech | Mark Scheel & Yanbei Chen | Vijay | vvarma@umassd.edu | vijayvarma392 | surrogatify everything |
 | [Adhrit Ravichandran](https://www.linkedin.com/in/adhrit-ravichandran/) | he/him | Graduate Student | UMassD | UMassD | Vijay Varma & Scott Field | Adhrit Ravichandran | aravichandran@umassd.edu | a-ravichandran | NR Surrogates |
+| [Manas Vishal](https://manasvishal.github.io/) | he/him | Graduate Student | UMassD | UMassD | Scott Field | Manas Vishal | vishalmanas28@gmail.com | manasvishal | EMRI, DG Methods, HPC and Surrogates |
