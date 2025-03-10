@@ -44,7 +44,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Technical questions by anyone writing SpECTRE code.
 
 * [SpECTRE BBH:](https://meet.google.com/tcr-kfpa-ewz)
-  Every other Thursday 16:30 ET (13:30 PT) 
+  Every other Monday 13:00 ET (10:00 PT) 
   [(Wiki)](https://github.com/orgs/sxs-collaboration/projects/13/views/1?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=29710469)
   - Anything and everything SpECTRE BBH.
 
