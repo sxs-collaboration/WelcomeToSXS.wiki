@@ -14,3 +14,4 @@ Name (Institution): Title
 - Dongze Sun (Caltech): Matching of PN and NR intrinsic parameters
 - Michael Pajkos (Caltech): Supernova Capabilities in SpECTRE
 - Aniket Khairnar (University of Mississippi): Improvement in PNBMS frame fixing using PN result of COM charge.
+- Subhayu Bagchi (Univsersity of Mississippi): Numerical solutions for rotating black holes in dynamical Chern-Simons theory
