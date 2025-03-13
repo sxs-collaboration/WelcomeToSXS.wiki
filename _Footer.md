@@ -1,1 +1,0 @@
-Subhayu Bagchi (University of Mississippi): Numerical solutions for rotating black holes in dynamical Chern-Simons theory
