@@ -100,7 +100,7 @@ This is one of the machines accessed through the [ACCESS program](https://access
 To get an account let your advisor know your ACCESS User Portal username (which is the same as your XSEDE username before XSEDE was replaced by ACCESS).
 
 ### Allocation
-As of June 15 2022, we have 4.5 M CPU-hours remaining out of our 9.77M CPU-hour allocation which expires Sep 30 2022.
+As of Mar 26 2025, we have 6.55 M CPU-hours remaining out of our 14M CPU-hour allocation which expires Sep 30 2025.
 
 ## Bridges2
 
@@ -133,4 +133,4 @@ This is one of the machines accessed through the [ACCESS program](https://access
 To get an account let your advisor know your ACCESS User Portal username.
 
 ### Allocation
-As of June 15 2022, we have 1.4M CPU-hours remaining out of our 1.4M CPU-hour allocation which expires Sep 30 2022.
+As of Mar 26 2022, we have 5.1M CPU-hours remaining out of our 13M CPU-hour allocation which expires Sep 30 2025.
