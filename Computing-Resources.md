@@ -80,7 +80,7 @@ ACCESS provides an [exchange calculator](https://allocations.access-ci.org/excha
 To get an account send Larry Kidder your TACC User Portal username (not your ACCESS or XSEDE User Portal username)
 
 ### Allocation
-As of Jun 15 2022, we have 323k node-hours remaining of our 330k node-hour allocation that expires May 30 2023.  This is shared among (currently) 45 users.
+As of Mar 26 2025, we have 622k node-hours remaining of our 700k node-hour allocation that expires Aug 30 2025.
 
 ### Notes
 
