@@ -1,3 +1,5 @@
+⚠️ This page is deprecated ⚠️ Instead, please visit the [spectre documentation's CCE tutorial](https://bsky.app/profile/duetosymmetry.com).
+
 # Introduction
 
 This is a quick description on how to get up and running with the stand-alone
