@@ -67,6 +67,10 @@ https://www.hpc.caltech.edu/
   * For the entire group: `sreport  -T gres/gpu,cpu   cluster accountutilizationbyuser start=01/01/18T00:00:00 end=now    -t hours account=<group-account-name>`
   * For you: `sreport  -T gres/gpu,cpu   cluster accountutilizationbyuser start=01/01/18T00:00:00 end=now    -t hours user=$USER`
 
+#### Storage usage:
+  * On /central : `cat /home/_SYS_/group_usage/sxs_usage`
+  * Or `mmlsquota -u <USERNAME> --block-size auto central:home`
+
 # ACCESS (formerly XSEDE) machines
 
 One subsection per machine.
