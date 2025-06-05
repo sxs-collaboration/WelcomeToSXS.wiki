@@ -128,6 +128,20 @@ where `<NODE>` is the compute node you ssh'd into on mbot, e.g., `c0001`.
 Finally, type `localhost:<PORT>` into your favorite browser. If it asks for a password,
 this is the token printed when running `jupyter notebook` on mbot.
 
+### Viewing HTML files remotely
+
+Connect to mbot using
+```bash
+ssh -L8000:mbot.cac.cornell.edu:HTML_REMOTE_PORT USERNAME@mbot.cac.cornell.edu
+```
+where `HTML_REMOTE_PORT` is the port that the http server will use on mbot and `8000` is the local (on your computer) port you will use. For `HTML_REMOTE_PORT`, if you have a non-Cornell username, please use port `1ABCD` where `ABCD` are the numbers in your username. If you have a Cornell NetID, please replace the last `N` digits with the `N` digits in your Cornell NetID. For example, if your NetID as AAA322, then use port `11322`, if your NetID is AAA13 use port `11113`, and if your NetID is AAA2 use port `11112`. This is to allow different users to simultaneously use remote connections without conflicts.
+
+Next `cd` to the directory with the HTML file and run
+```bash
+python3 -m http.server HTML_REMOTE_PORT
+```
+If you do not have a local python environment configure, you can use `module load gcc/11.4.0 python/3.10.3` to load one. Finally, in your web browser, go to `localhost:8000/index.html` to view the site.
+
 ### Parallel Bilby
 
 #### TODO: update once final modules are installed.
