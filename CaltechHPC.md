@@ -44,7 +44,7 @@ Another way of running ParaView on CaltechHPC is with the interactive desktop:
 3. In the interactive desktop, open a terminal and start ParaView:
 
   ```sh
-  /central/groups/sxs/paraview/5.11.1-gui/bin/paraview --mesa
+  /central/groups/sxs/software/paraview/5.11.1-gui/bin/paraview --mesa
   ```
 
   The `--mesa` tells ParaView to use the CPU for rendering instead of GPUs. Please update this Wiki if you figure out how to use the GPU.
