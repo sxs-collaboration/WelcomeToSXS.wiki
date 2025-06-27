@@ -1,5 +1,13 @@
 This page contains general info for `mbot.cac.cornell.edu`. The full SLURM documentation can be found here: https://slurm.schedmd.com/documentation.html
 
+### Job Partition for SXS
+
+Please use:
+```
+#SBATCH -p nd357_0001
+```
+in your submit scripts.
+
 ### Default Shell
 
 The default shell is `zsh`. If you prefer bash, the easiest is to add `exec bash --login` to your `~/.zshrc` (at the front should be fine). You can also email cac-help at Cornell (cornell.edu) to have them change it. Please format the email as:
