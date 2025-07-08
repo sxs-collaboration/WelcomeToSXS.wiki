@@ -52,7 +52,7 @@ Members:
 | [Lorena Magaña Zertuche](https://github.com/lmagana3) | she/her | Graduate Student | University of Mississippi | University of Mississippi | Leo Stein | Lorena Magaña Zertuche | lmaganaz@go.olemiss.edu | lmagana3 | QNMs, wf modeling, LIGO, LISA, machine learning |
 | [Keefe Mitman](http://www.tapir.caltech.edu/~kmitman/) | he/him | Postdoc | Cornell | Cornell | Nils Deppe | keefemitman | kem343@cornell.edu | keefemitman | CCE; Memory Effects; BMS |
 | [Marlo Morales](https://physics.wsu.edu/people/grad-directory/m-morales/) |  | Graduate Research Assistant | WSU | WSU | Matthew Duez  | Marlo | marlo.ramomorales@wsu.edu | [MarloMo](https://github.com/MarloMo) | Higher order boundary conditions / SpEC |
-| [Elias R. Most](https://eliasrolandmost.com)|he/him | Assistant Professor | Caltech | Goethe University Frankfurt | Luciano Rezzolla |  Elias Most | emost@caltech.edu | ermost | Relativistic Astrophysics, Numerical Relativity|
+| [Elias R. Most](https://comp-relastro.caltech.edu)|he/him | Assistant Professor | Caltech | Goethe University Frankfurt | Luciano Rezzolla |  Elias Most | emost@caltech.edu | ermost | Relativistic Astrophysics, Numerical Relativity|
 | Jordan Moxon | he/him | postdoc | Caltech | Cornell | Eanna Flanagan | Jordan Moxon | moxon@caltech.edu | [moxcodes](https://github.com/moxcodes) | Analytic relativity/Wave extraction/Computational methods
 | Michael Murphy | he/him | Graduate Student | Cornell | Cornell | Nils Deppe | Michael Murphy | mdm373@cornell.edu | michaeldmurphy1 | Numerical Relativity
 | Farhan Naqib | he/him | Undergraduate Student | Cornell | | | Farhan Naqib | fn72@cornell.edu | [farhannaqib](https://github.com/farhannaqib) | Numerical Relativity
