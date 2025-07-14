@@ -92,6 +92,14 @@ mpirun -n 1 gdb --args ./bin/Exec --input-file ./Blah.yaml
 ```
 where everything after `args` are arguments to the executable that you want to debug.
 
+### Pipelining Jobs
+
+If you have a job you want to have run as soon as a previous job finishes, you can add the following to your submit file
+```sh
+#SBATCH --dependency=afterany:JOB_ID
+```
+where `JOB_ID` is the numeric ID of the job you are waiting on, e.g. `40726`.
+
 ### Disk quota
 
 The default disk quota on mbot is 2TB per user. To check your quota run:
