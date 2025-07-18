@@ -333,6 +333,21 @@ scontrol update PartitionName=normal MaxNodes=2
 A list of available options can be found in the man pages or at
 https://slurm.schedmd.com/scontrol.html#SECTION_PARTITIONS---SPECIFICATIONS-FOR-CREATE,-UPDATE,-AND-DELETE-COMMANDS.
 
+### Partitions for Anna's users
+
+Genevieve's 16-core reservation:
+```
+sudo scontrol create reservation starttime=now duration=infinite Nodes=c0009 CoreCnt=16 User=gms279 partition=ayh24_0001
+Reservation created: gms279_1
+```
+
+Anna's 64-core reservation:
+```
+sudo scontrol create reservation starttime=now duration=infinite Nodes=c0009 CoreCnt=64 User=ayh24 partition=ayh24_0001
+Reservation created: ayh24_2
+```
+
+
 ### Unusable Nodes in DRAIN State
 
 When a node is put up for maintenance it gets put into a `DRAIN` state
