@@ -1,12 +1,18 @@
 This page contains general info for `mbot.cac.cornell.edu`. The full SLURM documentation can be found here: https://slurm.schedmd.com/documentation.html
 
-### Job Partition for SXS
+### Job Partitions
 
-Please use:
+For SXS members, please use:
 ```
 #SBATCH -p nd357_0001
 ```
-in your submit scripts.
+in your submit scripts and `srun --partition=nd357_0001 ...` for interactive runs.
+
+For Anna's group use
+```
+#SBATCH -p ayh24_0001
+```
+in your submit scripts and `srun --partition=ayh24_0001 ...` for interactive runs.
 
 ### Default Shell
 
