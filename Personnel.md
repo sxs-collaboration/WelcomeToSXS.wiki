@@ -10,6 +10,7 @@ Institution key:
 | ICTS | International Center for Theoretical Sciences, Bangalore |
 | IST | Instituto Superior Técnico / University of Lisbon |
 | PCC | Pasadena City College |
+| PSU | The Pennsylvania State University |
 | SSU | Sonoma State University |
 | UIUC | University of Illinois Urbana-Champaign |
 | UMassD | University of Massachusetts Dartmouth |
@@ -21,6 +22,7 @@ Members:
 | Name  | Pronouns | Position | Institution | PhD Institution | PhD Advisor(s) | Slack username | Email | Github username | Specialties |
 | ------------- | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Carter Anderson | he/him | Undergraduate Student | Cornell, Williams College | | | carter.anderson | carter.anderson@black-holes.org | ctrandrsn | Numerical Relativity, SpECTRE |
+| Joseph Balsells  | he/him | Postdoc | Cornell | PSU | Martin Bojowald | Joseph Balsells | joseph.balsells@black-holes.org | JABalsells | Beyond GR |
 | Marceline Bonilla | she/her | Postdoc | CSUF | Cornell | Saul Teukolsky | Marcie | marceline.bonilla@black-holes.org | [mar-celine](https://github.com/mar-celine) | Computational Domain; Beyond GR |
 | Luisa Buchman | she/her | Adjoint Professor | WSU | UW Seattle | James Bardeen | lbuchman | lbuchman52@gmail.com | luisabuchman| Boundary conditions, Bondi news at null infinity|
 | Katerina Chatziioannou | she/her | Assistant Professor | Caltech | Montana State | | Katerina Chatziioannou | kchatziioannou@caltech.edu | [kchatziioannou](https://github.com/kchatziioannou) | Gravitational wave data analysis |
