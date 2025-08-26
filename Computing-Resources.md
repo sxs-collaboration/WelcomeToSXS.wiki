@@ -8,15 +8,7 @@ Before you access any of our computing resources, it is a good idea to check tha
 
 ## mbot (Cornell cluster)
 
-In order to get an account, email [Nils Deppe](Personnel) your _public_ SSH key, and, if you have a Cornell NetID, your NetID.
-
-Once you have an account, you can ssh into `mbot.cac.cornell.edu` from the terminal using 
-
-```ssh your_username@mbot.cac.cornell.edu```
-
-substituting in your username (note that you can also add mbot to your `.ssh/config` file to make the login process easier).
-
-There are detailed instructions about mbot on [this wiki](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Mbot). 
+There are detailed instructions about mbot on [this wiki](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Mbot), including how to get an account.
 
 ## Wheeler (permanently offline as of 5/1/24)
 
