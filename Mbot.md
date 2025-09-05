@@ -138,6 +138,10 @@ zfs get userused@$USER deppe00/home
 ```
 This can be increased upon request if necessary, but quite often the better solution is deleting data that is no longer needed. E.g. checkpoint files from older simulations, large amounts of volume data from a simulation that hasn't been looked at in several months.
 
+### Using htop
+
+Currently in order to use `htop` you must remove the spectre modules. The safest bet is to do `module purge` and then run htop.
+
 ### ParaView for Remote Visualizations
 
 **Note:** You must have the same version of ParaView on your machine as the one you are using on mbot. To figure out the version on mbot run `mpirun -n 1 pvserver --version`. The version must be exact, even 5.11.0 will not work with 5.11.1.
