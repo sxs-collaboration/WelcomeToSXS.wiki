@@ -9,7 +9,7 @@ Please provide the following info:
 3. Your institution address.
 
 The PI will send an invitation to join, which will have you "request to join". The PI must then approve the request and after a few hours an mbot account will automatically be generated for you. mbot requires you to log in via SSH keys. You should be able (we haven't tested this as of Aug. 26, 2025) set up the key yourself using:
-1. Log into the [CAC Portal](https://port.cac.cornell.edu/) by clicking on the Login button in the upper right corner.
+1. Log into the [CAC Portal](https://portal.cac.cornell.edu/) by clicking on the Login button in the upper right corner.
 2. Choose Cornell University as your organizational login and complete the login using your Cornell NetID and password (not your CAC account password).
 3. On the Portal dashboard, click on the Generate SSH key pair link in the Manage your CAC login credentials section in the upper right corner. If you are unable to click the "Generate SSH key pair" link, wait a couple hours and try again. There is a script that runs periodically to enable this.
 4. Click on the Generate a new SSH key button to generate a new ssh key pair.
