@@ -7,7 +7,7 @@ Our meetings are hosted on google meet. To attend meetings, you need to be signe
 Regularly scheduled meetings (click on meeting name to enter the meeting):
 
 * [Surrogate Models:](https://meet.google.com/vaz-wefm-poa)
-  Every other Monday 10:00 ET (7:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
+  Every other Thursday 13:00 ET (10:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
   - Discussions of building surrogate models for numerical relativity simulation output.
 
 * [SpECTRE Code:](https://meet.google.com/tcr-kfpa-ewz)
