@@ -4,7 +4,7 @@ This page contains general info for `mbot.cac.cornell.edu`. The full SLURM docum
 
 The instruction below are for SXS members (people working with Nils Deppe). For people working with Anna Ho, please email her.
 
-Use [this](https://portal.cac.cornell.edu/Join-Project-request?project=nd357_0001) link to sign up and request an account. For people with a Cornell NetID, just log in with that. For others, please see the section [Setting up a CAC account](setting-up-a-cac-account) below.
+Use [this](https://portal.cac.cornell.edu/Join-Project-request?project=nd357_0001) link to sign up and request an account. For people with a Cornell NetID, just log in with that. For others, please see the section [Setting up a CAC account](#setting-up-a-cac-account) below.
 
 The PI (Nils) must then approve the request and after a few hours an mbot account will automatically be generated for you. mbot requires you to log in via SSH keys. You should be able (we haven't tested this as of Aug. 26, 2025) set up the key yourself using:
 1. Log into the [CAC Portal](https://portal.cac.cornell.edu/) by clicking on the Login button in the upper right corner.
