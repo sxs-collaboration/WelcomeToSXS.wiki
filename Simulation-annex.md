@@ -1,7 +1,7 @@
 # SXS Simulation annex
 
 Low-level access to the SXS catalog (e.g. for adding new simulations) is done through the SimulationAnnex and CCEAnnex git-annex repositories.
-If you need permission to SimulationAnnex, contact any of the gitolite-admins (Mark, Larry, Harald, etc.).
+If you need permission to SimulationAnnex, contact any of the gitolite-admins (Mark, Larry, Harald, etc.) and send them a public ssh key **using RSA** :warning: **Note that ed25519 keys don't work on the server.**
 
 :warning: There have been several versions of the SimulationAnnex repo. The repo formerly known as `SimulationAnnex` before May 2019 is now called `SimulationAnnexPreMay2019` and is readonly.  The repo formerly known as `SimAnnex` that was used between May 2019 and June 2023 is now called `SimAnnexPreJune2023` and is readonly.  The new `SimulationAnnex` repo was created in early 2023 and made live in June 2023.
 
