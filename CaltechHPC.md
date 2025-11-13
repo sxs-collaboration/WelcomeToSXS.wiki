@@ -44,5 +44,5 @@ Another way of running ParaView on CaltechHPC is with the interactive desktop:
 3. In the interactive desktop, open a terminal and start ParaView:
 
   ```sh
-  /resnick/groups/sxs/software/paraview/6.0.0-rc1/bin/paraview
+  /resnick/groups/sxs/software/paraview/5.13.3-gui/bin/paraview
   ```
