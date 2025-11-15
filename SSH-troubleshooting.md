@@ -50,7 +50,7 @@ Similar to the above problem, sometimes you get an error `no matching host key t
 ```
 HostKeyAlgorithms=+ssh-rsa
 ```
-to your .ssh/config (again, if you are trying to connect from machine1->machine2->machine3 you might need this line in the .ssh/config of machine2 as well as machine1). Note that if you need the `HostKeyAlgorithms` line, you will most likely also need the `PubkeyAcceptedKeyTypes` line.
+to your .ssh/config (again, if you are trying to connect from machine1->machine2->machine3 you might need this line in the .ssh/config of machine2 as well as machine1). You may even need to add this to the remote machine from which you are trying to run the command. Note that if you need the `HostKeyAlgorithms` line, you will most likely also need the `PubkeyAcceptedKeyTypes` line.
 
 ### error in libcryptyo
 
