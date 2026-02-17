@@ -377,13 +377,13 @@ https://slurm.schedmd.com/scontrol.html#SECTION_PARTITIONS---SPECIFICATIONS-FOR-
 
 Genevieve's 16-core reservation:
 ```
-sudo scontrol create reservation starttime=now duration=infinite Nodes=c0009 CoreCnt=16 User=gms279 partition=ayh24_0001
+sudo scontrol create reservation starttime=now duration=infinite Nodes=c0009 CoreCnt=16 User=gms279 partition=ayh24_0001 reservationname=gms279_1
 Reservation created: gms279_1
 ```
 
 Anna's 64-core reservation:
 ```
-sudo scontrol create reservation starttime=now duration=infinite Nodes=c0009 CoreCnt=64 User=ayh24 partition=ayh24_0001
+sudo scontrol create reservation starttime=now duration=infinite Nodes=c0009 CoreCnt=64 User=ayh24 partition=ayh24_0001 reservationname=ayh24_2
 Reservation created: ayh24_2
 ```
 
