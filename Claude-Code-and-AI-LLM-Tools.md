@@ -187,7 +187,7 @@ if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "pyright"; then
     /usr/bin/claude plugin marketplace update claude-plugins-official || true
     /usr/bin/claude plugin install pyright-lsp@claude-plugins-official || true
 fi
-exec /usr/bin/claude "$@"
+exec env ENABLE_LSP_TOOL=1 /usr/bin/claude "$@"
 EOF
     chmod +x /usr/local/bin/claude
 
