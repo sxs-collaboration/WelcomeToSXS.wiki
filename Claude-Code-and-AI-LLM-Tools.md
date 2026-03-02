@@ -1,0 +1,285 @@
+# Setting up Claude Code via GitHub Copilot API
+
+Claude Code and OpenAI Codex have become really powerful tools over the last 6 months, while GitHub Copilot CLI is currently (late February 2026) still lagging far behind. However, some usage skills and learning is required to get the most out of them. The goal of this wiki is to detail a method of setting up Claude Code and using it through the GitHub API. You can either install Claude Code directly from the Anthropic website or include it in a container. Given that the Anthropic usage costs money and you get some API calls free with GitHub for education, part of this guide is showing you how to link Claude Code to GitHub. Once you are proficient with Claude Code and if you run into the usage limits, it is probably worth paying for the Anthropic account ($17/month) since it allows for significantly more usage. I will use Apptainer for containerization, but Singularity has the exact same setup and these are essentially the same containerization systems.
+
+To connect to GitHub Copilot serving the model access we will use the copilot-api package, https://github.com/ericc-ch/copilot-api. However, we will use it from a container since that's easy and keeps our environment clean.  Here is a apptainer file (name it `CopilotApi.def` for convenience):
+```
+Bootstrap: docker
+From: ubuntu:24.04
+
+%labels
+    Author Nils Deppe
+    Description Ubuntu + Node.js 20 + npm copilot-api
+
+%environment
+    export LANG=C.UTF-8
+    export LC_ALL=C.UTF-8
+    PATH="/usr/local/bin:${PATH}"
+
+%post
+    apt-get update
+
+    # Install required packages
+    apt-get install -y --no-install-recommends \
+      curl \
+      ca-certificates \
+      gnupg2
+
+    # Install Node.js 20 from NodeSource
+    curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
+    apt-get install -y --no-install-recommends nodejs
+
+    # Clean up to reduce image size
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+    # Install copilot-api globally
+    npm install -g copilot-api
+
+%runscript
+    exec /bin/bash "$@"
+
+%help
+    Installs Node.js 20 and the npm package copilot-api on Ubuntu 22.04
+    base.
+
+    You can build the image using:
+      apptainer build --fakeroot CopilotApi.sif CopilotApi.def
+
+    You must first authenticate with GitHub by running:
+      apptainer exec CopilotApi.sif copilot-api auth
+    Follow the on-screen instructions to authenticate.
+
+    Once authenticated you can launch the Copilot API using:
+      apptainer exec CopilotApi.sif copilot-api start --proxy-env --wait \
+        --port 4141 --listen 0.0.0.0:4141
+
+    If you want a sandboxed run, use:
+      apptainer exec -c \
+        -B ~/.local/share/copilot-api:$HOME/.local/share/copilot-api \
+        ~/CopilotApi.sif copilot-api start --proxy-env --wait \
+        --port 4141 --listen 0.0.0.0:4141
+
+    If you use singularity just replace apptainer with it.
+
+    If you are running this on a shared system then it is highly recommended
+    you find a unique port number to use.
+```
+Follow the instructions in the `%help` section.
+
+When you run the container with copilot-api you will see the available models list and the following output:
+```shell
+$ apptainer exec SpectreAi.sif copilot-api start --proxy-env --wait --port 41357 --listen 0.0.0.0:41357
+The following have been reloaded with a version change:
+ℹ Using VSCode version: 1.109.5
+ℹ Logged in as nilsdeppe
+ℹ Available models:
+- claude-opus-4.6-fast
+- claude-opus-4.6
+- claude-sonnet-4.6
+- gemini-3.1-pro-preview
+- gpt-5.2-codex
+- gpt-5.3-codex
+- gpt-5-mini
+- gpt-4o-mini-2024-07-18
+- gpt-4o-2024-11-20
+- gpt-4o-2024-08-06
+- grok-code-fast-1
+- gpt-5.1
+- gpt-5.1-codex
+- gpt-5.1-codex-mini
+- gpt-5.1-codex-max
+- text-embedding-3-small
+- text-embedding-3-small-inference
+- claude-sonnet-4
+- claude-sonnet-4.5
+- claude-opus-4.5
+- claude-haiku-4.5
+- gemini-3-pro-preview
+- gemini-3-flash-preview
+- gemini-2.5-pro
+- gpt-4.1-2025-04-14
+- oswe-vscode-prime
+- oswe-vscode-secondary
+- gpt-5.2
+- gpt-41-copilot
+- gpt-3.5-turbo-0613
+- gpt-4
+- gpt-4-0613
+- gpt-4-0125-preview
+- gpt-4o-2024-05-13
+- gpt-4-o-preview
+- gpt-4.1
+- gpt-3.5-turbo
+- gpt-4o-mini
+- gpt-4
+- gpt-4o
+- gpt-4-o-preview
+- text-embedding-ada-002
+
+ ╭─────────────────────────────────────────────────────────────────────────────────────────────────╮
+ │                                                                                                 │
+ │  🌐 Usage Viewer: https://ericc-ch.github.io/copilot-api?endpoint=http://localhost:41357/usage  │
+ │                                                                                                 │
+ ╰─────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+➜ Listening on: http://localhost:41357/ (all interfaces)
+```
+Note that I haven't managed to get the usage viewer to work but it also doesn't matter too much since you can track it on the GitHub website and in Claude Code.
+
+You now need to install Claude Code either directly or in a container. Here is a Apptainer build definition file for SpECTRE:
+```
+Bootstrap: docker
+From: sxscollaboration/spectre:dev
+
+%labels
+    Author Nils Deppe
+    Description SpECTRE development container that includes coding agents.
+    Version dev
+
+%environment
+    # Keep runtime environment variables from the Dockerfile
+    export DEVCONTAINER=true
+    export EDITOR=emacs
+    export VISUAL=emacs
+    export CLAUDE_CODE_VERSION=latest
+    export LANG=C.UTF-8
+    export LC_ALL=C.UTF-8
+    PATH="/usr/local/bin:${PATH}"
+
+%post
+    echo "=== Installing apt packages ==="
+    apt-get update
+
+    # Install base tools (curl/ca-certificates required before nodesource script)
+    apt-get install -y --no-install-recommends \
+      less git procps man-db unzip gnupg2 curl ca-certificates gh \
+      iputils-ping netcat lynx dnsutils aggregate jq \
+      nano vim emacs-nox tmux screen libopenmpi-dev
+
+    # Install Node.js 20 from NodeSource (this will install node and npm)
+    echo "=== Installing Node.js 20 ==="
+    curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
+    apt-get install -y --no-install-recommends nodejs
+    # Cleanup apt lists to reduce image size
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+    # Install global npm packages (Claude Code and codex)
+    echo "=== Installing global npm packages ==="
+    # If you want a different CLAUDE_CODE_VERSION at build-time, set CLAUDE_CODE_VERSION in the environment when building
+    npm install -g "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" || npm install -g @anthropic-ai/claude-code
+    npm install -g @openai/codex || true
+    npm install -g @github/copilot
+
+    # Set up a claude script that checks for and installs C++ and Python
+    # LSPs, then launches Claude Code.
+    cat > /usr/local/bin/claude << 'EOF'
+#!/bin/bash
+# Install plugins if not already present
+if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "clangd-lsp"; then
+    /usr/bin/claude plugin marketplace update claude-plugins-official || true
+    /usr/bin/claude plugin install clangd-lsp@claude-plugins-official || true
+fi
+if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "pyright"; then
+    /usr/bin/claude plugin marketplace update claude-plugins-official || true
+    /usr/bin/claude plugin install pyright-lsp@claude-plugins-official || true
+fi
+exec /usr/bin/claude "$@"
+EOF
+    chmod +x /usr/local/bin/claude
+
+%runscript
+    # Default runtime: drop into bash by default, forwarding any arguments
+    exec /bin/bash "$@"
+
+%help
+    An extension to the SpECTRE development container that includes
+    Claude Code, OpenAI Codex, and GitHub Copilot CLI.
+    - To change CLAUDE_CODE_VERSION at build time, set the environment variable
+      CLAUDE_CODE_VERSION when building the container, for example:
+        CLAUDE_CODE_VERSION=1.2.3 apptainer build SpectreClaude.sif SpectreClaude.def
+```
+Finally, you need to ensure that your Claude Code settings point to the copilot-api end point. Here's an example `~/.claude/settings.json` file:
+```json
+ {
+   "env": {
+     "ANTHROPIC_BASE_URL": "http://localhost:4141",
+     "ANTHROPIC_AUTH_TOKEN": "dummy",
+     "ANTHROPIC_MODEL": "claude-sonnet-4.6",
+     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gpt-5-mini",
+     "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
+     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+     "CLAUDE_CODE_ATTRIBUTION_HEADER": "0"
+   },
+   "permissions": {
+     "allow": [
+       "Bash(pdflatex *)",
+       "Bash(bibtex *)",
+       "Bash(cmake *)",
+       "Bash(ninja *)",
+       "Bash(make *)",
+       "Bash(grep *)",
+       "Bash(rg *)",
+       "Bash(sed *)",
+       "Bash(find *)",
+       "Bash(python *)",
+       "Bash(python3 *)",
+       "Bash(cd *)",
+       "Bash(ls *)",
+       "Bash(xargs *)",
+       "Bash(head *)",
+       "Bash(tail *)",
+       "Bash(cat *)",
+       "Bash(tee *)",
+       "Bash(awk *)",
+       "Bash(q *)",
+       "Bash(for *)",
+       "Bash(do *)",
+       "Bash(if *)",
+       "Bash(else *)",
+       "Bash(elif *)",
+       "Bash(fi *)",
+       "Bash(echo *)",
+       "Bash(less *)",
+       "Bash(more *)",
+       "Bash(comm *)",
+       "Bash(sort *)",
+       "Bash(git commit *)",
+       "Bash(git clang-format *)",
+       "Bash(git * main)",
+       "Bash(* --version)",
+       "Bash(* --help *)"
+     ],
+     "deny": [
+       "Bash(git push *)"
+     ]
+   }
+}
+```
+Note that the ports must match between how you start the Copilot-API container and the Claude Code settings. Once you've opened Claude Code, it should tell you that you are using the claude-sonnet-4.6 model. Different models perform differently on different tasks, but can also cost significantly different amounts.
+
+After you connect with Claude Code you will get the following in the copilot-api container:
+```
+<-- POST /v1/messages?beta=true
+--> POST /v1/messages?beta=true 200 1s
+```
+For this reason you may at some point decide to pipe all the output to `/dev/null` or into a file.
+
+Finally, it is strongly recommended that you aggressively sandbox Claude Code. While there are significant restrictions on what commands it is able to execute, it is also easy to get "approval" fatigue. The easiest way to achieve the strong sandboxing is to use Apptainer's `--contain` or `-c` flag. Let's assume you are doing SpECTRE development and your git directory is in `$HOME/spectre`. We can bind directories using the `-B host_path:container_path` argument. We also need to make sure the container has network access so it can talk to our copilot-api container, which means we add network capability using the `--add-caps CAP_NET_RAW` flag. The resulting Apptainer command is:
+```shell
+apptainer shell --contain -B ~/spectre:$HOME/spectre \
+  -B ~/.claude:$HOME/.claude -B ~/.claude.json:$HOME/.claude.json  \
+  --add-caps CAP_NET_RAW SpectreClaude.sif
+```
+ Since we are sandboxing Claude Code, we might as well also sandbox copilot-api. The command is:
+```shell
+apptainer exec -c \
+    -B ~/.local/share/copilot-api:$HOME/.local/share/copilot-api \
+    ~/CopilotApi.sif copilot-api start --proxy-env --wait \
+    --port 4141 --listen 0.0.0.0:4141
+```
+That's in, you must first start the copilot-api container and then you can use the spectre-claude container. I recommend you also use a separate git repo or directory for each of your Claude Code instances running in parallel and also to prevent destroying any of your own work. To avoid approval fatigue, you can now run Claude Code as:
+```shell
+claude --dangerously-skip-permissions
+```
