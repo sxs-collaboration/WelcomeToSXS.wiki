@@ -21,22 +21,16 @@ From: ubuntu:24.04
 %post
     apt-get update
 
-    # Install required packages
+    # Install required packages from apt, then
+    # Install Node.js 20 from NodeSource then
+    # Clean up to reduce image size then
+    # # Install copilot-api globally
     apt-get install -y --no-install-recommends \
-      curl \
-      ca-certificates \
-      gnupg2
-
-    # Install Node.js 20 from NodeSource
-    curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
-    apt-get install -y --no-install-recommends nodejs
-
-    # Clean up to reduce image size
-    apt-get clean
-    rm -rf /var/lib/apt/lists/*
-
-    # Install copilot-api globally
-    npm install -g copilot-api
+      curl ca-certificates gnupg2 \
+    && curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
+    && apt-get install -y --no-install-recommends nodejs \
+    && apt-get clean && rm -rf /var/lib/apt/lists/* \
+    && npm install -g copilot-api
 
 %runscript
     exec /bin/bash "$@"
