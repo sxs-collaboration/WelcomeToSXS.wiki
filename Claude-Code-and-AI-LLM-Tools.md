@@ -308,6 +308,52 @@ apptainer shell --contain -B ~/spectre:$HOME/spectre \
   --add-caps CAP_NET_RAW SpectreClaude.sif
 ```
 
+# Using GitHub Copilot API on macOS
+
+On macOS Singularity and Apptainer do not work as well as [Apple Containers](https://github.com/apple/container). Apple Container uses Dockerfiles so we need to convert the Apptainer definition files to Docker files. Here is a concrete example of the change to get the Copilot API container changed:
+```Dockerfile
+FROM ubuntu:24.04
+
+ENV LANG=C.UTF-8
+ENV LC_ALL=C.UTF-8
+ENV PATH="/usr/local/bin:${PATH}"
+
+RUN apt-get update
+# Install required packages from apt, then
+# Install Node.js 20 from NodeSource then
+# Clean up to reduce image size then
+# Install copilot-api globally
+RUN apt-get install -y --no-install-recommends \
+     curl ca-certificates gnupg2 \
+    && curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
+    && apt-get install -y --no-install-recommends nodejs \
+    && apt-get clean && rm -rf /var/lib/apt/lists/* \
+    && npm install -g copilot-api
+
+CMD [ "bash" ]
+```
+Getting all the ports and connections handle correctly is a bit trickier because Apple Containers set up their own network interface. If you are using a VPN this means you need to allow local network access.
+ Launch the container using:
+```bash
+container run --rm -ti \
+        -v ~/.local/share/copilot-api:/root/.local/share/copilot-api \
+        copilot-api
+```
+ which will start an interactive terminal. If you get an error that the  directory doesn't exist, run
+```shell
+mkdir -p ~/.local/share/copilot-api
+``` 
+ To authenticate with GitHub run:
+```shell
+copilot-api auth
+```
+ to authenticate with GitHub. Once authenticated, run
+```shell
+copilot-api start --proxy-env --wait --port 4141 --listen 0.0.0.0:4141
+```
+ You may want to change the port if you have other services on this port.
+
+You can also install copilot-api natively on macOS using `npm install -g copilot-api`.
 
 # Accessing Chat GPT Web
 
