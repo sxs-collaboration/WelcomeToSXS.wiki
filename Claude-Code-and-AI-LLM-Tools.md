@@ -307,7 +307,12 @@ Additionally, you need to change the permissions to allow everything:
    }
 }
 ```
-To provide default tightly controlled permissions on your main system, I recommend having a directory `$HOME/ClaudeContainer` that holds the `.claude/` directory and `.claude.json` file that you use in a containerized sandbox environment with the relaxed permissions.
+To provide default tightly controlled permissions on your main system, I recommend having a directory `$HOME/ClaudeContainer` that holds the `.claude/` directory and `.claude.json` file that you use in a containerized sandbox environment with the relaxed permissions. The updated Claude Code container launch command then is:
+```shell
+apptainer shell --contain -B ~/spectre:$HOME/spectre \
+  -B ~/ClaudeContainer/.claude:$HOME/.claude -B ~/ClaudeContainer/.claude.json:$HOME/.claude.json  \
+  --add-caps CAP_NET_RAW SpectreClaude.sif
+```
 
 
 # Accessing Chat GPT Web
