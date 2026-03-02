@@ -2,6 +2,8 @@
 
 Claude Code and OpenAI Codex have become really powerful tools over the last 6 months, while GitHub Copilot CLI is currently (late February 2026) still lagging far behind. However, some usage skills and learning is required to get the most out of them. The goal of this wiki is to detail a method of setting up Claude Code and using it through the GitHub API. You can either install Claude Code directly from the Anthropic website or include it in a container. Given that the Anthropic usage costs money and you get some API calls free with GitHub for education, part of this guide is showing you how to link Claude Code to GitHub. Once you are proficient with Claude Code and if you run into the usage limits, it is probably worth paying for the Anthropic account ($17/month) since it allows for significantly more usage. I will use Apptainer for containerization, but Singularity has the exact same setup and these are essentially the same containerization systems.
 
+First make sure you have a GitHub Education account, which gives you access to GitHub Pro for free. See [here](https://github.com/education) to upgrade your account.
+
 To connect to GitHub Copilot serving the model access we will use the copilot-api package, https://github.com/ericc-ch/copilot-api. However, we will use it from a container since that's easy and keeps our environment clean.  Here is a apptainer file (name it `CopilotApi.def` for convenience):
 ```
 Bootstrap: docker
