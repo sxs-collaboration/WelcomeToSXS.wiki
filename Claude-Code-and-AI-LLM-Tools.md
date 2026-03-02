@@ -285,6 +285,30 @@ That's in, you must first start the copilot-api container and then you can use t
 ```shell
 claude --dangerously-skip-permissions
 ```
+Additionally, you need to change the permissions to allow everything:
+```json
+{
+   "env": {
+     "ANTHROPIC_BASE_URL": "http://localhost:4141",
+     "ANTHROPIC_AUTH_TOKEN": "dummy",
+     "ANTHROPIC_MODEL": "claude-sonnet-4.6",
+     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gpt-5-mini",
+     "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
+     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+     "CLAUDE_CODE_ATTRIBUTION_HEADER": "0"
+   },
+   "permissions": {
+     "allow": [
+       "Bash(*)"
+     ],
+     "deny": [
+       "Bash(git push *)"
+     ]
+   }
+}
+```
+To provide default tightly controlled permissions on your main system, I recommend having a directory `$HOME/ClaudeContainer` that holds the `.claude/` directory and `.claude.json` file that you use in a containerized sandbox environment with the relaxed permissions.
+
 
 # Accessing Chat GPT Web
 
