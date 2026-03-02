@@ -24,7 +24,7 @@ From: ubuntu:24.04
     # Install required packages from apt, then
     # Install Node.js 20 from NodeSource then
     # Clean up to reduce image size then
-    # # Install copilot-api globally
+    # Install copilot-api globally
     apt-get install -y --no-install-recommends \
       curl ca-certificates gnupg2 \
     && curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
