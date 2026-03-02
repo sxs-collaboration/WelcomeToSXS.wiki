@@ -283,3 +283,9 @@ That's in, you must first start the copilot-api container and then you can use t
 ```shell
 claude --dangerously-skip-permissions
 ```
+
+# Accessing Chat GPT Web
+
+### For Cornell
+
+You can visit [https://m365.cloud.microsoft/chat](https://m365.cloud.microsoft/chat) and log in using your NetID. In the top right corner you can choose between different models. Note that these are the Microsoft-adjusted models (whatever that means) based on the OpenAI models. 
