@@ -347,7 +347,11 @@ mkdir -p ~/.local/share/copilot-api
 ```shell
 copilot-api auth
 ```
- to authenticate with GitHub. Once authenticated, run
+ to authenticate with GitHub. In order to connect Claude Code to the containerized copilot-apit, in the container run
+```shell
+hostname -I 
+```
+You will get an IP address (use the IPv4 address) that you must set in your `~/.claude/settings.json` file as described in the above section on Singularity/Apptainer. Once authenticated, run
 ```shell
 copilot-api start --proxy-env --wait --port 4141 --listen 0.0.0.0:4141
 ```
