@@ -335,7 +335,7 @@ CMD [ "bash" ]
 Getting all the ports and connections handle correctly is a bit trickier because Apple Containers set up their own network interface. If you are using a VPN this means you need to allow local network access.
  Launch the container using:
 ```bash
-container run --rm -ti \
+container run --rm -ti --publish 4141:4141 \
         -v ~/.local/share/copilot-api:/root/.local/share/copilot-api \
         copilot-api
 ```
@@ -347,17 +347,154 @@ mkdir -p ~/.local/share/copilot-api
 ```shell
 copilot-api auth
 ```
- to authenticate with GitHub. In order to connect Claude Code to the containerized copilot-apit, in the container run
-```shell
-hostname -I 
-```
-You will get an IP address (use the IPv4 address) that you must set in your `~/.claude/settings.json` file as described in the above section on Singularity/Apptainer. Once authenticated, run
+to authenticate with GitHub. Once authenticated, run
 ```shell
 copilot-api start --proxy-env --wait --port 4141 --listen 0.0.0.0:4141
 ```
- You may want to change the port if you have other services on this port.
+You may want to change the port if you have other services on this port, but then you also have to change the port passed to `--publish` when launching the container.
 
-You can also install copilot-api natively on macOS using `npm install -g copilot-api`.
+Here is the Claude Code Dockerfile you can use for developing SpECTRE with Claude Code (I named the file `Dockerfile.ClaudeSpectre`):
+```Dockerfile
+FROM sxscollaboration/spectre:dev
+
+ARG CLAUDE_CODE_VERSION=latest
+
+# Install basic development tools and iptables/ipset
+RUN apt-get update && apt-get install -y --no-install-recommends \
+     less git procps man-db unzip gnupg2 \
+     gh iputils-ping netcat lynx dnsutils \
+     aggregate jq nano vim emacs-nox
+
+# Install clang and clangd. We want Claude Code to use clangd for finding
+# definitions, etc. to reduce LLM usage.
+RUN wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key | apt-key add - \
+     && add-apt-repository "deb http://apt.llvm.org/jammy/ llvm-toolchain-jammy-21 main" \
+     && apt-get update \
+     && apt-get install -y clang-21 clangd-21 \
+     && ln -s /usr/bin/clangd-21 /usr/local/bin/clangd \
+     && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+# Install curl and Node.js 20 (includes npm)
+RUN apt-get update \
+  && apt-get install -y curl ca-certificates \
+  && curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
+  && apt-get install -y nodejs git \
+  && rm -rf /var/lib/apt/lists/*
+
+# Install Claude Code and codex
+RUN npm install -g @anthropic-ai/claude-code
+RUN npm install -g @openai/codex
+
+# Set up a claude script that checks for and installs C++ and Python
+# LSPs, then launches Claude Code.
+RUN cat > /usr/local/bin/claude << 'EOF'
+#!/bin/bash
+# Install plugins if not already present
+if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "clangd-lsp"; then
+    /usr/bin/claude plugin marketplace update claude-plugins-official || true
+    /usr/bin/claude plugin install clangd-lsp@claude-plugins-official || true
+fi
+if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "pyright"; then
+    /usr/bin/claude plugin marketplace update claude-plugins-official || true
+    /usr/bin/claude plugin install pyright-lsp@claude-plugins-official || true
+fi
+exec env ENABLE_LSP_TOOL=1 /usr/bin/claude "$@"
+EOF
+RUN chmod +x /usr/local/bin/claude
+
+# Set `DEVCONTAINER` environment variable to help with orientation
+ENV DEVCONTAINER=true
+
+# Set the default editor and visual
+ENV EDITOR=emacs
+ENV VISUAL=emacs
+
+# Set up an entry point that configures the git user.name and user.email from
+# the env variables passed at runtime.
+RUN cat > /usr/local/bin/entrypoint.sh << 'EOF'
+#!/usr/bin/env bash
+if [ -n "$GIT_NAME" ]; then
+  git config --global user.name "$GIT_NAME"
+fi
+if [ -n "$GIT_EMAIL" ]; then
+  git config --global user.email "$GIT_EMAIL"
+fi
+exec "$@"
+EOF
+RUN chmod +x /usr/local/bin/entrypoint.sh
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
+
+# Default shell
+CMD [ "bash" ]
+
+# Create a non-root user and group
+RUN groupadd --gid 2000 claude && useradd --uid 2000 --gid 2000 -m \
+              --shell /usr/bin/bash claude
+              
+# Set ownership of your work directory
+WORKDIR /home/claude/work
+RUN chown claude:claude /home/claude/work
+
+# Switch to the new user
+USER claude
+# There are sometimes issues with the marketplace missing, so install it.
+RUN /usr/bin/claude plugin marketplace add anthropics/claude-plugins-official
+RUN /usr/bin/claude plugin marketplace update claude-plugins-official \
+     && /usr/bin/claude plugin install clangd-lsp@claude-plugins-official \
+     && /usr/bin/claude plugin install pyright-lsp@claude-plugins-official
+RUN git config --global user.name "Geoffrey Lovelace" \
+  && git config --global user.email "geoffrey4444@gmail.com"
+```
+Many thanks to Geoffrey Lovelace for supplying most of this. To launch the container, use
+```shell
+container run --rm -ti -v ~/Research/Claude/.claude:/home/claude/.claude \
+          -v ~/Research/Claude/.claude.json:/home/claude/.claude.json \
+          -e GIT_NAME="$(git config --global user.name)" \
+          -e GIT_EMAIL="$(git config --global user.email)" \
+          -v ~/Research/spectre:/home/claude/work/spectre claude-spectre
+```
+where you will have to replace `~/Research/Claude/` with the path to where you want your containerized Claude settings to live and `~/Research/spectre` with the path to the spectre repo that you want Claude to have access to. **NOTE** it is strongly recommended that you have a separate repository copy for Claude Code so that it cannot destroy any data you care about. Assuming this is the case and you are using the sandboxed approach to not need to approve every command Claude Code wants to execute, here is an example `.claude/settings.json` file:
+```json
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://192.168.64.1:4141",
+    "ANTHROPIC_AUTH_TOKEN": "dummy",
+    "ANTHROPIC_MODEL": "claude-sonnet-4.6",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gpt-5-mini",
+    "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "CLAUDE_CODE_ATTRIBUTION_HEADER": "0",
+    "ENABLE_LSP_TOOL": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(*)"
+    ],
+    "deny": [
+      "Bash(git push *)"
+    ]
+  },
+  "enabledPlugins": {
+    "clangd-lsp@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    }
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "ENABLE_LSP_TOOL": "1"
+}
+```
+Note that the IP address is the internal host IP that your Mac is using. This is usually the right one but you can double check using
+```shell
+ifconfig bridge100
+```
+and looking for the `inet`.
 
 # Accessing Chat GPT Web
 
