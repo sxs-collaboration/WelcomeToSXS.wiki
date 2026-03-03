@@ -381,26 +381,8 @@ RUN apt-get update \
   && apt-get install -y nodejs git \
   && rm -rf /var/lib/apt/lists/*
 
-# Install Claude Code and codex
-RUN npm install -g @anthropic-ai/claude-code
+# Install codex. Claude Code is install below.
 RUN npm install -g @openai/codex
-
-# Set up a claude script that checks for and installs C++ and Python
-# LSPs, then launches Claude Code.
-RUN cat > /usr/local/bin/claude << 'EOF'
-#!/bin/bash
-# Install plugins if not already present
-if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "clangd-lsp"; then
-    /usr/bin/claude plugin marketplace update claude-plugins-official || true
-    /usr/bin/claude plugin install clangd-lsp@claude-plugins-official || true
-fi
-if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "pyright"; then
-    /usr/bin/claude plugin marketplace update claude-plugins-official || true
-    /usr/bin/claude plugin install pyright-lsp@claude-plugins-official || true
-fi
-exec env ENABLE_LSP_TOOL=1 /usr/bin/claude "$@"
-EOF
-RUN chmod +x /usr/local/bin/claude
 
 # Set `DEVCONTAINER` environment variable to help with orientation
 ENV DEVCONTAINER=true
@@ -437,13 +419,15 @@ RUN chown claude:claude /home/claude/work
 
 # Switch to the new user
 USER claude
+ENV PATH="/home/claude/.local/bin:${PATH}"
+RUN curl -fsSL https://claude.ai/install.sh | bash
 # There are sometimes issues with the marketplace missing, so install it.
 RUN /usr/bin/claude plugin marketplace add anthropics/claude-plugins-official
 RUN /usr/bin/claude plugin marketplace update claude-plugins-official \
      && /usr/bin/claude plugin install clangd-lsp@claude-plugins-official \
-     && /usr/bin/claude plugin install pyright-lsp@claude-plugins-official
-RUN git config --global user.name "Geoffrey Lovelace" \
-  && git config --global user.email "geoffrey4444@gmail.com"
+     && /usr/bin/claude plugin install pyright-lsp@claude-plugins-official \
+     && claude plugin install code-review@claude-plugins-official \
+     && claude plugin install pr-review-toolkit@claude-plugins-official
 ```
 Many thanks to Geoffrey Lovelace for supplying most of this. To launch the container, use
 ```shell
