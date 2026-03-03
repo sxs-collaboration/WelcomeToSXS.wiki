@@ -492,3 +492,5 @@ in the container.
 ### For Cornell
 
 You can visit [https://m365.cloud.microsoft/chat](https://m365.cloud.microsoft/chat) and log in using your NetID. In the top right corner you can choose between different models. Note that these are the Microsoft-adjusted models (whatever that means) based on the OpenAI models. 
+
+There is also a different interface that's in beta, but it sounds like will be completely reworked in the coming months. Currently this is at https://chat.ai.it.cornell.edu/ and most people probably don't have access.
