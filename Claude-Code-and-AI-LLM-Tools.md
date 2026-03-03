@@ -422,10 +422,10 @@ USER claude
 ENV PATH="/home/claude/.local/bin:${PATH}"
 RUN curl -fsSL https://claude.ai/install.sh | bash
 # There are sometimes issues with the marketplace missing, so install it.
-RUN /usr/bin/claude plugin marketplace add anthropics/claude-plugins-official
-RUN /usr/bin/claude plugin marketplace update claude-plugins-official \
-     && /usr/bin/claude plugin install clangd-lsp@claude-plugins-official \
-     && /usr/bin/claude plugin install pyright-lsp@claude-plugins-official \
+RUN claude plugin marketplace add anthropics/claude-plugins-official
+RUN claude plugin marketplace update claude-plugins-official \
+     && claude plugin install clangd-lsp@claude-plugins-official \
+     && claude plugin install pyright-lsp@claude-plugins-official \
      && claude plugin install code-review@claude-plugins-official \
      && claude plugin install pr-review-toolkit@claude-plugins-official
 ```
