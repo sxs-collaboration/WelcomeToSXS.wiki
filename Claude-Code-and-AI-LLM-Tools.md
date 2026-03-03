@@ -496,6 +496,12 @@ ifconfig bridge100
 ```
 and looking for the `inet`.
 
+Once you are in the container and you want to run Claude Code without it always asking for permission, **again, only safe for containerized and sandboxed environments**, run
+```shell
+claude --dangerously-skip-permissions
+```
+in the container.
+
 # Accessing Chat GPT Web
 
 ### For Cornell
