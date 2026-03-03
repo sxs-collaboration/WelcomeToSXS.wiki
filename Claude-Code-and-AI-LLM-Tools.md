@@ -433,11 +433,12 @@ Many thanks to Geoffrey Lovelace for supplying most of this. To launch the conta
 ```shell
 container run --rm -ti -v ~/Research/Claude/.claude:/home/claude/.claude \
           -v ~/Research/Claude/.claude.json:/home/claude/.claude.json \
+          -v ~/.config/gh:/home/claude/.config/gh:ro \
           -e GIT_NAME="$(git config --global user.name)" \
           -e GIT_EMAIL="$(git config --global user.email)" \
           -v ~/Research/spectre:/home/claude/work/spectre claude-spectre
 ```
-where you will have to replace `~/Research/Claude/` with the path to where you want your containerized Claude settings to live and `~/Research/spectre` with the path to the spectre repo that you want Claude to have access to. **NOTE** it is strongly recommended that you have a separate repository copy for Claude Code so that it cannot destroy any data you care about. Assuming this is the case and you are using the sandboxed approach to not need to approve every command Claude Code wants to execute, here is an example `.claude/settings.json` file:
+where you will have to replace `~/Research/Claude/` with the path to where you want your containerized Claude settings to live and `~/Research/spectre` with the path to the spectre repo that you want Claude to have access to. We also pass in the GitHub CLI config, which includes the authentication token. You may have to set up the authentication via a token on the host to make this easier since the volume is mounted as readonly. **NOTE** it is strongly recommended that you have a separate repository copy for Claude Code so that it cannot destroy any data you care about. Assuming this is the case and you are using the sandboxed approach to not need to approve every command Claude Code wants to execute, here is an example `.claude/settings.json` file:
 ```json
 {
   "env": {
