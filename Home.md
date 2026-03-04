@@ -32,6 +32,7 @@ If you would like to use SXS computing resources such as [mbot](Mbot) or Caltech
 * [Numerical Relativity](Numerical-Relativity)
 * [Physics beyond General Relativity](Beyond-GR-Physics)
 * [LIGO and Waveforms](LIGO-and-Waveforms)
+* [Setting up Claude Code/LLMs with the GitHub Copilot Education discount](Claude-Code-and-AI-LLM-Tools)
 
 ### I want to use or help develop ...
 
