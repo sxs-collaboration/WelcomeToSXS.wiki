@@ -152,6 +152,13 @@ From: sxscollaboration/spectre:dev
       less git procps man-db unzip gnupg2 curl ca-certificates gh \
       iputils-ping netcat lynx dnsutils aggregate jq \
       nano vim emacs-nox tmux screen libopenmpi-dev
+    # Install clang and clangd. We want Claude Code to use clangd for finding
+    # definitions, etc. to reduce LLM usage.
+    wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key | apt-key add -
+    add-apt-repository "deb http://apt.llvm.org/jammy/ llvm-toolchain-jammy-21 main"
+    apt-get update
+    apt-get install -y clang-21 clangd-21
+    ln -s /usr/bin/clangd-21 /usr/local/bin/clangd
 
     # Install Node.js 20 from NodeSource (this will install node and npm)
     echo "=== Installing Node.js 20 ==="
