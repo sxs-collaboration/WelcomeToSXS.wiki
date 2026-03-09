@@ -160,6 +160,11 @@ From: sxscollaboration/spectre:dev
     apt-get install -y clang-21 clangd-21
     ln -s /usr/bin/clangd-21 /usr/local/bin/clangd
 
+    # Install pyright since we want Claude Code to use pyright for finding
+    # definitions, etc. to reduce LLM usage.
+    apt-get update
+    pip install pyright
+
     # Install Node.js 20 from NodeSource (this will install node and npm)
     echo "=== Installing Node.js 20 ==="
     curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
