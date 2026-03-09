@@ -319,7 +319,7 @@ apptainer shell --contain -B ~/spectre:$HOME/spectre \
   -B ~/ClaudeContainer/.claude:$HOME/.claude -B ~/ClaudeContainer/.claude.json:$HOME/.claude.json  \
   --add-caps CAP_NET_RAW SpectreClaude.sif
 ```
-## Older versions of singularity and CAP_NET_RAW.
+## CAP_NET_RAW capability for singularity.
 
 Some versions of Singularity will not let you add the CAP_NET_RAW capability unless you run the container as root. Mark found one way to get around this for singularity-ce 3.6.2 (but you still need root access to change singularity config options).
   * In your `$SINGULARITY_HOME/etc/singularity/singularity.conf` add the line `user default capabilities = file`
