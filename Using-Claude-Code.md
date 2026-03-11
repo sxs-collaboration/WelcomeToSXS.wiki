@@ -1,8 +1,8 @@
-This page is meant to be a collection of success and failure stories of using Claude Code for different tasks. Keep in mind that because the LLM and agentic coding landscape is evolving rapidly, things that didn't work even a month or two ago may work now.
+This page is meant to be a collection of success and failure stories of using Claude Code for different tasks. Keep in mind that because the LLM and agentic coding landscape is evolving rapidly, things that didn't work even a month or two ago may work now. Because of this, please try to keep a record of when the results were meaningfully updated. I.e., different models/plugins perform better/worse. Don't keep track of minor fixes, that just adds noise.
 
 # Reviewing GitHub PRs
 
-Nils Deppe, March 11, 2026
+Last Updated: Nils Deppe, March 11, 2026
 
 Note: limits are for a Standard Seat on a Team plan, which is about 1.25x the limit of a Pro plan. Session limits reset after 5 hours, weekly limits reset, well, weekly.
 
