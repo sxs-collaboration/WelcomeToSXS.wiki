@@ -1,9 +1,15 @@
 # SXS Simulation annex
 
-Low-level access to the SXS catalog (e.g. for adding new simulations) is done through the SimulationAnnex and CCEAnnex git-annex repositories.
-If you need permission to SimulationAnnex, contact any of the gitolite-admins (Mark, Larry, Harald, etc.) and send them a public ssh key **using RSA** :warning: **Note that ed25519 keys don't work on the server, and adding a single ed25519 key will confuse the system for everyone** :warning:
+Low-level access to the SXS catalog (e.g. for adding new simulations) is done through the `SimulationAnnex*` and `CceAnnex*` git-annex repositories.  There are six repositories:
+* SimulationAnnexIncoming
+* SimulationAnnexPrivate
+* SimulationAnnexPublic
+* CceAnnexIncoming
+* CceAnnexPrivate
+* CceAnnexPublic
+Most people should have read-write permissions to the `*Incoming` repos and readonly access to the `*Public` and `*Private` repos through GitHub. If you find that you need permissions, contact any of the github sxs-collaboration admins (Mark, Larry, Harald, Nils, etc.)
 
-:warning: There have been several versions of the SimulationAnnex repo. The repo formerly known as `SimulationAnnex` before May 2019 is now called `SimulationAnnexPreMay2019` and is readonly.  The repo formerly known as `SimAnnex` that was used between May 2019 and June 2023 is now called `SimAnnexPreJune2023` and is readonly.  The new `SimulationAnnex` repo was created in early 2023 and made live in June 2023.
+:warning: There have been several versions of the SimulationAnnex repos. The repos called SimulationAnnex and CCEAnnex that were accessed via gitolite and sxs-archive.tapir.caltech.edu were made live in June 2023 and have now been retired and are readonly, as of March 2026. The repo formerly known as `SimulationAnnex` before May 2019 is now called `SimulationAnnexPreMay2019` and is readonly.  The repo formerly known as `SimAnnex` that was used between May 2019 and June 2023 is now called `SimAnnexPreJune2023` and is readonly.
 
 ## git-annex
 
