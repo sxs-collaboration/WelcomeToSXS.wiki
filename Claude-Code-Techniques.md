@@ -146,6 +146,43 @@ The `/review` plugin gives the following when using Sonnet-4.6 with medium think
 </details>
 There is more information here to parse, so it takes more time for me to read, but I personally find this more helpful. In terms of cost, this used about 8% of the session limit and 1-2% of the weekly limit. This means the number of PRs that can be reviewed per 5-hour session is quite high, even if the PRs are a lot longer.
 
+An important note is that the above review is incorrect. The `n_ph=9` case does actually work correct. Here's the follow up conversation:
+<details>
+
+```
+❯ What code change would fix the `n_ph=9` gap?
+
+⏺ Actually, upon closer analysis, my review was wrong about n_ph=9 having a gap. Let me trace through
+  it carefully.
+
+  The algorithm for n_ph=9 produces exactly n_ph−2 = 7 triangles:
+
+  Pass 1 (size=9, odd): (P0,P1,P2), (P2,P3,P4), (P4,P5,P6), (P6,P7,P8) → new_points = [P0,P2,P4,P6,P8]
+
+  Pass 2 (size=5, odd): (P0,P2,P4), (P4,P6,P8) → new_points = [P0,P4,P8]
+
+  Pass 3 (size=3, odd): (P0,P4,P8) → exits
+
+  The boundary edge P8→P0 of the polygon — is it covered? Yes: triangle (P0,P4,P8) has P8–P0 as one of
+  its three edges. ✓
+
+  My error was treating the inner ring as a smooth circle and worrying about a "thin sliver" between a
+  chord and an arc. But in ParaView, cells are straight-sided — the inner ring is a 9-sided polygon
+  with straight edges. The segment P8–P0 is that polygon's edge, and triangle (P0,P4,P8) correctly
+  fills the adjacent interior region.
+
+  All n_ph boundary edges are accounted for in the algorithm's output for any n_ph ≥ 3, and the count
+  is always exactly n_ph−2 triangles — exactly right for a convex polygon triangulation.
+
+  No code change is needed. The algorithm is correct, and the n_ph=9 "gap" I identified in the review
+  does not exist. That portion of the review should be disregarded, and the test coverage point (adding
+   an n_ph=9 case) would simply pass as-is.
+
+✻ Brewed for 1m 53s
+```
+
+</details>
+
 Finally, here is the output of the Haiku-4.5 model:
 <details>
 
