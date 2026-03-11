@@ -43,7 +43,7 @@ One solution is to add `-o PubkeyAcceptedKeyTypes=ssh-rsa` to the `ssh` command,
 PubkeyAcceptedKeyTypes=+ssh-rsa
 ```
 to your local `~/.ssh/config` in the section for the remote machine you are accessing.  If you are trying to connect to a third machine (e.g. you are sitting at machine1, logging in to machine2, and then from machine2 you are trying to ssh into machine3), then you might need this line in the .ssh/config on machine2 as well as machine1.
-Alternatively, create a new SSH key using the newer and more secure `ed25519` method **unless you are trying to access CCEAnnex, SimulationAnnex, or the References repo**, which doesn't recognize ed25519 keys. GitHub provides [instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+Alternatively, create a new SSH key using the newer and more secure `ed25519` method. GitHub provides [instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
 ### no matching host key type found
 Similar to the above problem, sometimes you get an error `no matching host key type found`.  To fix this, add
