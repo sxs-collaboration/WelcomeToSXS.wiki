@@ -232,3 +232,7 @@ Finally, here is the output of the Haiku-4.5 model:
 
 </details>
 This is quite similar to Sonnet-4.6. The `code-review` plugin also seemed to use Haiku-4.5 quite a bit, so it may well be that Haiku4.5 is good enough for code review. I expect that when Haiku-4.6 is released it will be good enough for code review, and Sonnet-4.6 with "low effort" should also suffice. In terms of cost, this used about 1% of the session limit and about 0.2% of the weekly limit.
+
+#### Suggestion:
+
+Use `/review PR_NUMBER` with Sonnet-4.6 low or medium thinking, or Haiku-4.5 if you are running low. If you have code that needs to be threadsafe or has other low-level technical details, it would be worth asking Opus-4.6 to specifically evaluate that.
