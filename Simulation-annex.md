@@ -7,13 +7,14 @@ Low-level access to the SXS catalog (e.g. for adding new simulations) is done th
 * CceAnnexIncoming
 * CceAnnexPrivate
 * CceAnnexPublic
+
 Most people should have read-write permissions to the `*Incoming` repos and readonly access to the `*Public` and `*Private` repos through GitHub. If you find that you need permissions, contact any of the github sxs-collaboration admins (Mark, Larry, Harald, Nils, etc.)
 
 :warning: There have been several versions of the SimulationAnnex repos. The repos called SimulationAnnex and CCEAnnex that were accessed via gitolite and sxs-archive.tapir.caltech.edu were made live in June 2023 and have now been retired and are readonly, as of March 2026. The repo formerly known as `SimulationAnnex` before May 2019 is now called `SimulationAnnexPreMay2019` and is readonly.  The repo formerly known as `SimAnnex` that was used between May 2019 and June 2023 is now called `SimAnnexPreJune2023` and is readonly.
 
 ## git-annex
 
-SimulationAnnex and CCEAnnex use [git-annex](http://git-annex.branchable.com), which allows you to deal with large files in git without having to keep full copies of the large files in every clone of the repo and in every branch.  In git-annex, small files are treated as in plain git, as is metadata for large files.  Special 'git annex' commands are used to retrieve, modify, and push large files.
+`SimulationAnnex*` and `CceAnnex*` use [git-annex](http://git-annex.branchable.com), which allows you to deal with large files in git without having to keep full copies of the large files in every clone of the repo and in every branch.  In git-annex, small files are treated as in plain git, as is metadata for large files.  Special 'git annex' commands are used to retrieve, modify, and push large files.
 
 #### :warning: Warning! Do not use git-annex version 7 if it is less than 7.20191024 !
 Version 7.x of git-annex broke our workflow (it changed the behavior of `git add`). `git add` was later reverted to its original behavior in git-annex 7.20191024.  So please type `git annex version` and if the version is 7.x and younger than 7.20191024, do not use it; instead upgrade to at least 7.20191024 or downgrade to version 6.x or 5.x
@@ -77,27 +78,27 @@ Host sxs-archive.tapir.caltech.edu
    PubkeyAcceptedKeyTypes +ssh-rsa
 ```
 
-## Set up a local copy of SimulationAnnex
+## Set up a local copy of SimulationAnnexIncoming
 
 ```
-git clone git@sxs-archive.tapir.caltech.edu:SimulationAnnex
-cd SimulationAnnex/
+git clone git@github.com:sxs-collaboration/SimulationAnnexIncoming
+cd SimulationAnnexIncoming/
 make init     # Does `git annex init` and all other initialization things.
 ```
-:warning: Did `git clone` ask for a password? [Check your ssh.](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) You might have forgotten to forward your SSH keys to the supercomputer (the `-A` flag to `ssh`). Try `ssh git@sxs-archive.tapir.caltech.edu`: If it asks for a password, your ssh is still wrong.  If it gives you a list of repos you have access to but SimulationAnnex doesn't have the correct permissions, contact Mark, Larry, or Harald.
+:warning: Did `git clone` ask for a password? [Check your ssh.](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SSH-troubleshooting) You might have forgotten to forward your SSH keys to the supercomputer (the `-A` flag to `ssh`). Try `ssh git@sxs-archive.tapir.caltech.edu`: If it asks for a password, your ssh is still wrong.  If it gives you a list of repos you have access to but SimulationAnnexIncoming doesn't have the correct permissions, contact Mark, Larry, or Harald.
 
 To easily access data by SXSId do: 
 ```
 make links
 ```
 
-This will create two directories, PrivateLinks and PublicLinks, with symbolic links to different SXSIds.
+This will create a directory `Links` with symbolic links to different SXSIds.
 
-## Set up a local copy of CCEAnnex
+## Set up a local copy of any of the other repos:
 
-The procedure is identical to that of setting up a local copy of SimulationAnnex except replace `SimulationAnnex` with `CCEAnnex` everywhere
+The procedure is identical to that of setting up a local copy of SimulationAnnexIncoming except replace `SimulationAnnexIncoming` with the name of your desired repo everywhere
 
-## Copy data from SimulationAnnex (or CCEAnnex) to your local machine
+## Copy data from `SimulationAnnex*` to your local machine
 git-annex works differently than plain git: the large files are copied only if you request them individually using `git annex get` (this is a good thing!  You don't want `git clone` trying to copy 50TB to your laptop!)
 
 To copy the data onto your local machine, from within the local git repository you set up above, do the following:
@@ -113,7 +114,7 @@ git annex merge
 git annex drop <path>
 ```
 
-## Add new data to SimulationAnnex and CCEAnnex
+## Add new data to `SimulationAnnex*`
 
 Please use [BFI](https://github.com/sxs-collaboration/BFI/wiki/Archiving-Runs) to do this.  
 But if you **really** need to do something manually, you **really** know what you are doing, see [SimulationAnnex_old_wiki](https://github.com/sxs-collaboration/wiki.black-holes.org/blob/main/pages/documentation/simulation_annex.md#to-addmodify-data-to-the-annex-server).
@@ -124,9 +125,9 @@ To check locally use:
 ```
 git annex info --fast --in here ./
 ```
-To check a remote, like Meistri use:
+To check a remote, like Magpie, use:
 ```
-git annex info --fast --in meistri ./
+git annex info --fast --in magpie ./
 ```
 Note: The path can be anything inside the annex.
 
