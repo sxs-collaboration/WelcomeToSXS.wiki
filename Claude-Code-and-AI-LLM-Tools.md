@@ -347,6 +347,11 @@ RUN apt-get install -y --no-install-recommends \
     && apt-get install -y --no-install-recommends nodejs \
     && apt-get clean && rm -rf /var/lib/apt/lists/* \
     && npm install -g copilot-api
+# Create the run-copilot script and make it executable
+RUN printf '#!/bin/sh\nexec copilot-api start --proxy-env --wait --port 4141 \
+    --listen 0.0.0.0:4141 "$@"\n' \
+    > /usr/local/bin/run-copilot-api && \
+    chmod +x /usr/local/bin/run-copilot-api
 
 CMD [ "bash" ]
 ```
@@ -369,7 +374,7 @@ to authenticate with GitHub. Once authenticated, run
 ```shell
 copilot-api start --proxy-env --wait --port 4141 --listen 0.0.0.0:4141
 ```
-You may want to change the port if you have other services on this port, but then you also have to change the port passed to `--publish` when launching the container.
+You may want to change the port if you have other services on this port, but then you also have to change the port passed to `--publish` when launching the container. There is a shortcut `run-copilot-api` that will launch it with the `4141` port.
 
 Here is the Claude Code Dockerfile you can use for developing SpECTRE with Claude Code (I named the file `Dockerfile.ClaudeSpectre`):
 ```Dockerfile
