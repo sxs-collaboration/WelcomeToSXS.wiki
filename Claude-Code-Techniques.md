@@ -274,3 +274,7 @@ Finally, here is the output of the Haiku-4.5 model:
 
 </details>
 This is quite similar to Sonnet-4.6. The `code-review` plugin also seemed to use Haiku-4.5 quite a bit, so it may well be that Haiku4.5 is good enough for code review. I expect that when Haiku-4.6 is released it will be good enough for code review, and Sonnet-4.6 with "low effort" should also suffice. In terms of cost, this used about 1% of the session limit and about 0.2% of the weekly limit.
+
+# Interactive rebasing and resolving conflicts
+
+My (Nils Deppe) experience with this has been extremely bad, even when using Opus 4.6 at the highest level of thinking. In general, for anything that's a slightly bigger rebase, it will get it wrong and make a complete mess of your branch. I have had some success with rebasing, but it so far has been more disastrous and stressful than good. Rebasing and resolving conflicts can be painful, but it seems like the models are not yet good enough to do this with any degree of autonomy and reliability.
