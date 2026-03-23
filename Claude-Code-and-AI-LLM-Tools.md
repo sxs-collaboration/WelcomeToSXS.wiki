@@ -214,7 +214,7 @@ Finally, you need to ensure that your Claude Code settings point to the copilot-
    "env": {
      "ANTHROPIC_BASE_URL": "http://localhost:4141",
      "ANTHROPIC_AUTH_TOKEN": "dummy",
-     "ANTHROPIC_MODEL": "claude-sonnet-4.6",
+     "ANTHROPIC_MODEL": "claude-sonnet-4-6",
      "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gpt-5-mini",
      "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
