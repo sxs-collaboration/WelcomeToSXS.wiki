@@ -2,6 +2,8 @@ This page is meant to be a collection of success and failure stories of using Cl
 
 # Code Generation
 
+Last Updated: Nils Deppe, March 28, 2026
+
 In this section are some examples of prompts that resulted in good code generation from Claude Code. Some general tips:
 1. Use "Plan Mode" by pressing Shift+Tab.
 2. Use the "Opus Plan" model by doing `/model opusplan`. You can then adjust the amount of effort by doing `/model` and using the right/left arrow keys. Unless the task is very mathematically technical, medium thinking is a good compromise.
