@@ -2,7 +2,17 @@ This page is meant to be a collection of success and failure stories of using Cl
 
 # Code Generation
 
-### Updating Generalized Harmonic notation to $g_{ab}$, etc. from $\psi_{ab}$, etc.
+In this section are some examples of prompts that resulted in good code generation from Claude Code. Some general tips:
+1. Use "Plan Mode" by pressing Shift+Tab.
+2. Use the "Opus Plan" model by doing `/model opusplan`. You can then adjust the amount of effort by doing `/model` and using the right/left arrow keys. Unless the task is very mathematically technical, medium thinking is a good compromise.
+3. Use `@path/to/file` to refer to existing files/directories in the repository.
+4. Give very specific instructions. If you don't know the code you want to have generated, how can the LLM? Note that you can have a "design discussion" with the LLM to nail down what you actually want. Just be prepared to iterate.
+5. End the prompt with something along the lines of `Consider edge cases, discuss design options and tradeoffs, and ask clarifying questions.`
+6. When Claude Code presents its plan, read it carefully and give feedback for corrections and improvements you want. Never have it generate code unless you are happy with the plan.
+7. If it runs into issues, saying a missing python package, interrupt with `Esc`, use `Ctrl+z` to background Claude Code, install the missing package(s), then use `fg` to foreground Claude Code, and then run `I've installed PACKAGE, the test failures should now disappear. Continue.`.
+
+
+## Updating Generalized Harmonic notation to $g_{ab}$, etc. from $\psi_{ab}$, etc.
 
 Last Updated: Nils Deppe, March 28, 2026
 
