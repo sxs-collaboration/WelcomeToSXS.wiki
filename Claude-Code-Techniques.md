@@ -1,5 +1,194 @@
 This page is meant to be a collection of success and failure stories of using Claude Code for different tasks. Keep in mind that because the LLM and agentic coding landscape is evolving rapidly, things that didn't work even a month or two ago may work now. Because of this, please try to keep a record of when the results were meaningfully updated. I.e., different models/plugins perform better/worse. Don't keep track of minor fixes, that just adds noise.
 
+# Code Generation
+
+## Updating Generalized Harmonic notation to $g_{ab}$, etc. from $\psi_{ab}$, etc.
+
+Last Updated: Nils Deppe, March 28, 2026
+
+The results are in pull request https://github.com/sxs-collaboration/spectre/pull/7151
+
+The prompt used in Plan mode in Claude code was:
+<details>
+The goal is to resilve issue #1514. The issue is that some parts of the       
+generalized harmonic code's documentation uses outdated notation. We want       
+to update the documentation and make sure it still compiles correctly. You      
+can use the target `doc-check` to both compile the documentation and            
+check for documentation issues. If possible, make sure the math also renders    
+correctly in the documentattion, which is something the `doc-check` target      
+does not do.                                                                    
+                                                                                
+The notational changes we want are:                                             
+\psi_{ab} -> g_{ab} (spacetime metric)                                          
+\psi^{ab} -> g^{ab} (inverse spacetime metric)                                  
+\g_{ij} -> \gamma_{ij} (spatial metric)                                         
+\g^{ij} -> \gamma^{ijb} (inverse spatial metric)                                
+N^i -> \beta^i (shift)                                                          
+N_i -> \beta_i (shift)                                                          
+N -> \alpha (lapse)                                                             
+                                                                                
+An important thing to note is that we use letters at the start of the Latin     
+alphabet, a,b,c,d,e,f, to denote spacetime indices, and later letters,          
+i,j,k,l,m,n,                                                                    
+to denote spatial indices.                                                      
+                                                                                
+An important note is that many parts of the code already use the new notation,  
+so a blanket find-replace over the entire repository likely won't work for      
+changing                                                                        
+the spatial metric. It should work fine for the (inverse) spacetime metric,     
+lapse, and                                                                      
+shift.                                                                          
+                                                                                
+Identify files that need updating, ask clarifying questions, and make a plan to 
+update the notation. It is better that you ask when unsure if a location needs  
+updating than for you to update it without asking. 
+</details>
+
+The plan Claude Code generated was:
+<details>
+     The generalized harmonic (GH) code's documentation uses outdated notation
+     inherited from the original Lindblom et al. paper. Some files (e.g.,
+     TimeDerivative.hpp) already use the new notation, creating inconsistency.
+     This plan updates the remaining files to use the project's standard
+     notation.
+
+     Notation Changes
+
+     ┌────────────────────────┬─────────────────────┬─────────────────────────┐
+     │          Old           │         New         │         Meaning         │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ \psi_{ab} / \psi^{ab}  │ g_{ab} / g^{ab}     │ spacetime metric        │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ g_{ij} / g^{ij}        │ \gamma_{ij} /       │ spatial metric          │
+     │ (spatial indices)      │ \gamma^{ij}         │                         │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ g^b_c, g_a^i, etc.     │ \gamma^b_c,         │ spatial projector       │
+     │ (projectors)           │ \gamma_a^i, etc.    │                         │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ N                      │ \alpha              │ lapse                   │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ N^i / N_i / N^k        │ \beta^i / \beta_i / │ shift                   │
+     │                        │  \beta^k            │                         │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ t^a / t_a (timelike    │ n^a / n_a           │ timelike unit normal    │
+     │ normal)                │                     │                         │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ u^{\psi}_{ab}          │ u^{g}_{ab}          │ characteristic field    │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ v_\psi, v_{\psi},      │ v_g, v_{g},         │ characteristic speed    │
+     │ \lambda_{\psi}         │ \lambda_{g}         │ labels                  │
+     ├────────────────────────┼─────────────────────┼─────────────────────────┤
+     │ \sqrt{g} (spatial det) │ \sqrt{\gamma}       │ sqrt of spatial metric  │
+     │                        │                     │ determinant             │
+     └────────────────────────┴─────────────────────┴─────────────────────────┘
+
+     Important: n_i/n^i as a spatial unit normal to a surface/boundary is NOT
+     changed—only t^a/t_a as the timelike unit normal to the spatial slice.
+
+     Files to Modify
+
+     1. src/Evolution/Systems/GeneralizedHarmonic/Tags.hpp
+
+     - Lines 21-23: \psi_{ab} → g_{ab}, N → \alpha, N^i → \beta^i
+     - Lines 34-35: \psi_{ab} → g_{ab}
+
+     2. src/Evolution/Systems/GeneralizedHarmonic/Constraints.hpp
+
+     - Three-index constraint (line 34): \psi_{ab} → g_{ab}
+     - Gauge constraint (lines 56-65): \psi^{bc} → g^{bc}, g^{ij} → \gamma^{ij},
+      g^i_a → \gamma^i_a, g^b_c → \gamma^b_c, t^a/t_a → n^a/n_a
+     - Two-index constraint (lines 96-122): Same pattern — \psi → g, g^{ij} →
+     \gamma^{ij}, projectors g_a^j → \gamma_a^j, t^a/t_a → n^a/n_a
+     - Four-index constraint (line 164): \psi_{ab} → g_{ab}
+     - F constraint (lines 198-244): Same pattern throughout the large equation
+     and description
+     - Constraint energy (lines 346-522): g^{ij} → \gamma^{ij}, g (determinant)
+     → \gamma (det)
+     - Constraint energy normalization (line 562): g_{ac} already correct
+     (spacetime metric in new notation) — no change needed
+
+     3. src/Evolution/Systems/GeneralizedHarmonic/Characteristics.hpp
+
+     - Line 43: v_\psi → v_g
+     - Lines 298-302: u^{\psi}_{ab} → u^{g}_{ab} in naming table
+     - Lines 310: v_{\psi} → v_{g}
+     - Lines 416-442: u^{\psi}_{ab} → u^{g}_{ab}, \psi_{ab} → g_{ab} throughout
+     char fields equations
+
+     4. src/Evolution/Systems/GeneralizedHarmonic/BoundaryConditions/BjorhusImpl
+     .hpp
+
+     - Lines 25-38: v^{\psi}_{ab} → v^{g}_{ab}, \lambda_{\psi} → \lambda_{g},
+     \psi_{ab} → g_{ab}
+     - Lines 131-137: v^{\psi} → v^{g} references
+
+     5. src/Evolution/Systems/GeneralizedHarmonic/GaugeSourceFunctions/DampedHar
+     monic.hpp
+
+     - Lines 42-46: N, N^k → \alpha, \beta^k, t_a → n_a
+     - Line 49: g_{ab} = \psi_{ab} + t_a t_b → \gamma_{ab} = g_{ab} + n_a n_b
+     - Lines 52-54: \sqrt{g}/N → \sqrt{\gamma}/\alpha, 1/N → 1/\alpha
+     - Lines 97-99: Same N → \alpha, N^i → \beta^i, g_{ai} → \gamma_{ai}, t_a →
+     n_a
+     - Lines 121-157: N → \alpha, N^i → \beta^i, g_{bi} → \gamma_{bi}, \sqrt{g}
+     → \sqrt{\gamma}, t_b → n_b
+
+     6. src/Evolution/Systems/GeneralizedHarmonic/GaugeSourceFunctions/DampedHar
+     monic.cpp
+
+     - Line 186-188: Comment \psi_{bi} → g_{bi}, g_{bc} and g_{bi} already
+     correct (spacetime metric, new notation)
+
+     7. src/Evolution/Systems/GeneralizedHarmonic/GaugeSourceFunctions/DampedWav
+     eHelpers.hpp
+
+     - Line 57: g^p/N → \gamma^p/\alpha (this is the spatial metric determinant
+     to a power, divided by lapse)
+
+     8. src/DataStructures/Variables.hpp
+
+     - Lines 137, 141: \psi_{ab} → g_{ab} (generic example)
+
+     Execution Order
+
+     1. Apply \psi_{ab} → g_{ab} changes across all files (safe blanket
+     replacement within Doxygen comments)
+     2. Apply N → \alpha and N^i → \beta^i changes in Tags.hpp and
+     DampedHarmonic files
+     3. Apply g^{ij} → \gamma^{ij} and projector changes in Constraints.hpp
+     (careful, manual)
+     4. Apply t^a/t_a → n^a/n_a changes in Constraints.hpp and
+     DampedHarmonic.hpp (careful, only timelike normal)
+     5. Apply u^{\psi} → u^{g} and v_{\psi} → v_{g} in Characteristics.hpp and
+     BjorhusImpl.hpp
+     6. Apply \sqrt{g} → \sqrt{\gamma} in DampedHarmonic files
+     7. Run doc-check target to verify documentation compiles
+     8. Manually inspect rendered math if possible
+
+     Verification
+
+     - cd /home/fs01/nd357/spectre/build && ninja doc-check
+     - Review rendered documentation for correct math rendering
+     - Grep for remaining old notation to ensure completeness
+</details>
+
+It completed the changes, and then I had it double check using the prompt:
+<details>
+Do another check for old notation in the codebase. Make sure to also include  
+C++ comments like you did last time. Make a plan to update any remaining        
+notation. After you've confirmed the notation, run `git clang-format -f`, make  
+sure the documentation builds cleanly and renders correctly, then make sure     
+both the unit-tests and test-executables targets build cleanly. Build           
+unit-tests with 24 cores and test-execatables with 8 cores. Make sure ctest -L  
+unit -j20 passes and so does ctest -LE unit -j4. ASk clarifying questions.
+</details>
+
+It found zero additional changes and no build failures. Finally, it commit the changes.
+
+Then, outside the container I used the new `tools/ResignCommits.sh` to sign and re-attribute
+the commits because I don't share my PGP key and Git name & email with the container.
+
+
 # Reviewing GitHub PRs
 
 Last Updated: Nils Deppe, March 28, 2026
