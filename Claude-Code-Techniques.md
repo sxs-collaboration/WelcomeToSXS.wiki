@@ -2,10 +2,15 @@ This page is meant to be a collection of success and failure stories of using Cl
 
 # Reviewing GitHub PRs
 
-Last Updated: Nils Deppe, March 11, 2026
+Last Updated: Nils Deppe, March 28, 2026
 
 ### Suggestion
-Use `/review PR_NUMBER` with Sonnet-4.6 low or medium thinking, or Haiku-4.5 if you are running low. If you have code that needs to be threadsafe or has other low-level technical details, it would be worth asking Opus-4.6 to specifically evaluate that.
+Use `/review PR_NUMBER` with Sonnet-4.6 low or medium thinking, or Haiku-4.5 if you are running low. If you have code that needs to be threadsafe or has other low-level technical details, it would be worth asking Opus-4.6 to specifically evaluate that. I've also found that it gives incorrect issues that it even determined were incorrect in its internal reasoning. I've run into this even with Opus 4.6 on max thinking, so it's not an issue of using a weaker model. A method of dealing with this is to use the following command for review:
+```
+/review PR_NUMBER Check over your report and make sure everything you identified is
+actually an issue, then share an updated report with correct issues removed.
+```
+
 
 ### Details
 
