@@ -2,7 +2,7 @@ This page is meant to be a collection of success and failure stories of using Cl
 
 # Code Generation
 
-## Updating Generalized Harmonic notation to $g_{ab}$, etc. from $\psi_{ab}$, etc.
+### Updating Generalized Harmonic notation to $g_{ab}$, etc. from $\psi_{ab}$, etc.
 
 Last Updated: Nils Deppe, March 28, 2026
 
