@@ -287,4 +287,6 @@ This is quite similar to Sonnet-4.6. The `code-review` plugin also seemed to use
 
 # Interactive rebasing and resolving conflicts
 
-My (Nils Deppe) experience with this has been extremely bad, even when using Opus 4.6 at the highest level of thinking. In general, for anything that's a slightly bigger rebase, it will get it wrong and make a complete mess of your branch. I have had some success with rebasing, but it so far has been more disastrous and stressful than good. Rebasing and resolving conflicts can be painful, but it seems like the models are not yet good enough to do this with any degree of autonomy and reliability.
+Last Updated: Nils Deppe, March 28, 2026
+
+My (Nils Deppe) experience with this has been extremely bad, even when using Opus 4.6 at the highest level of thinking. In general, for anything that's a slightly bigger rebase, it will get it wrong and make a complete mess of your branch. I have had some success with rebasing, but it so far has been more disastrous and stressful than good. Rebasing and resolving conflicts can be painful, but it seems like the models are not yet good enough to do this with any degree of autonomy and reliability. Currently it seems that simple interactive rebases with no conflicts, or maybe _extremely_ trivial conflicts as commits are reordered Opus 4.6 with max thinking can handle, but anything beyond that seems to fail.
