@@ -10,7 +10,12 @@ Use `/review PR_NUMBER` with Sonnet-4.6 low or medium thinking, or Haiku-4.5 if 
 /review PR_NUMBER Check over your report and make sure everything you identified is
 actually an issue, then share an updated report with correct issues removed.
 ```
-
+After getting a review, doing:
+```
+Go through your review again and check if any issues flagged are incorrectly flagged and if you
+missed anything.
+```
+also helps improve the review.
 
 ### Details
 
