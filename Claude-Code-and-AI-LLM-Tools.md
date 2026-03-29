@@ -542,6 +542,118 @@ claude --dangerously-skip-permissions
 ```
 in the container.
 
+## Apptainer-based connection directly to Claude
+
+Last updated: March 29, 2026 by Nils Deppe
+
+Use the same Claude container for spectre as in "Setting up Claude Code via GitHub Copilot API". You don't need to use the copilot-api container. Here is a settings.json file I (Nils Deppe) use on mbot:
+<details>
+
+```json
+{
+  "env": {
+    "ENABLE_TOOL_SEARCH": "auto:1",
+    "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
+    "DISABLE_TELEMETRY": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Read(*)",
+      "Edit(//tmp/*)",
+      "Write(//tmp/*)"
+    ],
+    "deny": [
+      "Bash(git push *)",
+      "WebFetch",
+      "WebSearch",
+      "NotebookEdit",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "EnterWorktree",
+      "ExitWorktree",
+      "Agent",
+      "EnterPlanMode",
+      "ToolSearch"
+    ]
+  },
+  "model": "opusplan",
+  "enabledPlugins": {
+    "clangd-lsp@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true
+  },
+  "effortLevel": "medium",
+  "ENABLE_LSP_TOOL": "1"
+}
+```
+</details>
+
+I deny a variety of tools to reduce token usage. Because this is in a container I also blanket allow a lot of commands since it cannot destroy anything outside the bound directories. I use the `gh` GitHub CLI utility to do code reviews, address comments on my PR, etc. For this you need to bind `~/.config/gh` into the same path in the container. I do this as read-only. I also run multiple instances in different tmux sessions in parallel. I do this by having spectre checkouts `~/spectre_claude0`, `spectre_claude1`, etc. Here is the function in my zshrc I use to make this easy to work with:
+<details>
+
+```shell
+    function claude-anthropic() {
+        if [[ -z $1 ]]; then
+            echo "Usage: claude-anthropic <number> [other_args]" >&2
+            return 1
+        fi
+        local num=$1
+        shift
+        CONTAINER_TMP=$(mktemp -d /tmp/$USER-claude-anthropic-XXXXXX)
+        mkdir -p "$CONTAINER_TMP"
+        apptainer shell --contain \
+                  -B "$CONTAINER_TMP":/tmp \
+                  -B ~/spectre_claude${num}:$HOME/spectre \
+                  -B ~/Claudes/Anthropic/.claude:$HOME/.claude \
+                  -B ~/Claudes/Anthropic/.claude.json:$HOME/.claude.json \
+                  -B ~/.config/gh:$HOME/.config/gh:ro \
+                  -B ~/SpECTRE_AGENTS.md:$HOME/spectre/AGENTS.md:ro \
+                  --add-caps CAP_NET_RAW ~/SpectreAi.sif "$@"
+        rm -rf "$CONTAINER_TMP"
+    }
+```
+</details>
+
+This creates a `/tmp` mount to the SSD, binds the spectre repo into the directory, and I also have `~/Claudes` for different possible claude configurations. Finally, the `~/.config/gh` is mount `ro` (read-only) and so is a single `~/SpECTRE_AGENTS.md`. This is so I only have to maintain one. You cannot symbolic link this in the `~/spectre_claude#` directory because symbolic links to outside the mounted directory don't work (as should be the case!).
+
+Note that I maintain a similar function for using the copilot-api that sets environment variables in the container, and one that launches the copilot-api container:
+<details>
+
+```shell
+    function claude-github() {
+        if [[ -z $1 ]]; then
+            echo "Usage: claude-github <number> [other_args]" >&2
+            return 1
+        fi
+        local num=$1
+        shift
+        CONTAINER_TMP=$(mktemp -d /tmp/$USER-claude-github-XXXXXX)
+        mkdir -p "$CONTAINER_TMP"
+        apptainer shell --contain \
+                  -B "$CONTAINER_TMP":/tmp \
+                  -B ~/spectre_claude${num}:$HOME/spectre \
+                  -B ~/Claudes/Anthropic/.claude:$HOME/.claude \
+                  -B ~/Claudes/Anthropic/.claude.json:$HOME/.claude.json \
+                  -B ~/.config/gh:$HOME/.config/gh:ro \
+                  -B ~/SpECTRE_AGENTS.md:$HOME/spectre/AGENTS.md:ro \
+                  --env ANTHROPIC_BASE_URL='http://localhost:41357' \
+                  --env ANTHROPIC_AUTH_TOKEN='dummy' \
+                  --env ANTHROPIC_MODEL='claude-sonnet-4.6' \
+                  --env ANTHROPIC_DEFAULT_HAIKU_MODEL='gpt-5-mini' \
+                  --add-caps CAP_NET_RAW ~/SpectreAi.sif $@
+        rm -rf "$CONTAINER_TMP"
+    }
+    function claude-copilot-api() {
+        apptainer exec -c \
+                  -B ~/.local/share/copilot-api:$HOME/.local/share/copilot-api \
+                  ~/CopilotApi.sif copilot-api start --proxy-env --wait \
+                  --port 41357 --listen 0.0.0.0:41357
+    }
+```
+</details>
+
 # Accessing Chat GPT Web
 
 ### For Cornell
