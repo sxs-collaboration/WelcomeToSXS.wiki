@@ -5,6 +5,8 @@ Claude Code and OpenAI Codex have become really powerful tools over the last 6 m
 First make sure you have a GitHub Education account, which gives you access to GitHub Pro for free. See [here](https://github.com/education) to upgrade your account.
 
 To connect to GitHub Copilot serving the model access we will use the copilot-api package, https://github.com/ericc-ch/copilot-api. However, we will use it from a container since that's easy and keeps our environment clean.  Here is a apptainer file (name it `CopilotApi.def` for convenience):
+<details>
+
 ```
 Bootstrap: docker
 From: ubuntu:24.04
@@ -61,9 +63,13 @@ From: ubuntu:24.04
     If you are running this on a shared system then it is highly recommended
     you find a unique port number to use.
 ```
-Follow the instructions in the `%help` section.
+</details>
+
+Follow the instructions in the `%help` section of the definition file in the details section.
 
 When you run the container with copilot-api you will see the available models list and the following output:
+<details>
+
 ```shell
 $ apptainer exec SpectreAi.sif copilot-api start --proxy-env --wait --port 41357 --listen 0.0.0.0:41357
 The following have been reloaded with a version change:
@@ -121,9 +127,13 @@ The following have been reloaded with a version change:
 
 ➜ Listening on: http://localhost:41357/ (all interfaces)
 ```
+</details>
+
 Note that I haven't managed to get the usage viewer to work but it also doesn't matter too much since you can track it on the GitHub website and in Claude Code.
 
 You now need to install Claude Code either directly or in a container. Here is a Apptainer build definition file for SpECTRE:
+<details>
+
 ```
 Bootstrap: docker
 From: sxscollaboration/spectre:dev
@@ -208,7 +218,11 @@ EOF
       CLAUDE_CODE_VERSION when building the container, for example:
         CLAUDE_CODE_VERSION=1.2.3 apptainer build SpectreClaude.sif SpectreClaude.def
 ```
+</details>
+
 Finally, you need to ensure that your Claude Code settings point to the copilot-api end point. Here's an example `~/.claude/settings.json` file:
+<details>
+
 ```json
  {
    "env": {
@@ -265,6 +279,8 @@ Finally, you need to ensure that your Claude Code settings point to the copilot-
    }
 }
 ```
+</details>
+
 Note that the ports must match between how you start the Copilot-API container and the Claude Code settings. Once you've opened Claude Code, it should tell you that you are using the claude-sonnet-4.6 model. Different models perform differently on different tasks, but can also cost significantly different amounts.
 
 After you connect with Claude Code you will get the following in the copilot-api container:
@@ -292,6 +308,8 @@ That's in, you must first start the copilot-api container and then you can use t
 claude --dangerously-skip-permissions
 ```
 Additionally, you need to change the permissions to allow everything:
+<details>
+
 ```json
 {
    "env": {
@@ -313,6 +331,8 @@ Additionally, you need to change the permissions to allow everything:
    }
 }
 ```
+</details>
+
 To provide default tightly controlled permissions on your main system, I recommend having a directory `$HOME/ClaudeContainer` that holds the `.claude/` directory and `.claude.json` file that you use in a containerized sandbox environment with the relaxed permissions. The updated Claude Code container launch command then is:
 ```shell
 apptainer shell --contain -B ~/spectre:$HOME/spectre \
@@ -329,6 +349,8 @@ Some versions of Singularity will not let you add the CAP_NET_RAW capability unl
 # Using GitHub Copilot API on macOS
 
 On macOS Singularity and Apptainer do not work as well as [Apple Containers](https://github.com/apple/container). Apple Container uses Dockerfiles so we need to convert the Apptainer definition files to Docker files. Here is a concrete example of the change to get the Copilot API container changed:
+<details>
+
 ```Dockerfile
 FROM ubuntu:24.04
 
@@ -355,6 +377,8 @@ RUN printf '#!/bin/sh\nexec copilot-api start --proxy-env --wait --port 4141 \
 
 CMD [ "bash" ]
 ```
+</details>
+
 Getting all the ports and connections handle correctly is a bit trickier because Apple Containers set up their own network interface. If you are using a VPN this means you need to allow local network access.
  Launch the container using:
 ```bash
@@ -377,6 +401,8 @@ copilot-api start --proxy-env --wait --port 4141 --listen 0.0.0.0:4141
 You may want to change the port if you have other services on this port, but then you also have to change the port passed to `--publish` when launching the container. There is a shortcut `run-copilot-api` that will launch it with the `4141` port.
 
 Here is the Claude Code Dockerfile you can use for developing SpECTRE with Claude Code (I named the file `Dockerfile.ClaudeSpectre`):
+<details>
+
 ```Dockerfile
 FROM sxscollaboration/spectre:dev
 
@@ -452,6 +478,8 @@ RUN claude plugin marketplace update claude-plugins-official \
      && claude plugin install code-review@claude-plugins-official \
      && claude plugin install pr-review-toolkit@claude-plugins-official
 ```
+</details>
+
 Many thanks to Geoffrey Lovelace for supplying most of this. To launch the container, use
 ```shell
 container run --rm -ti -v ~/Research/Claude/.claude:/home/claude/.claude \
@@ -462,6 +490,8 @@ container run --rm -ti -v ~/Research/Claude/.claude:/home/claude/.claude \
           -v ~/Research/spectre:/home/claude/work/spectre claude-spectre
 ```
 where you will have to replace `~/Research/Claude/` with the path to where you want your containerized Claude settings to live and `~/Research/spectre` with the path to the spectre repo that you want Claude to have access to. We also pass in the GitHub CLI config, which includes the authentication token. You may have to set up the authentication via a token on the host to make this easier since the volume is mounted as readonly. **NOTE** it is strongly recommended that you have a separate repository copy for Claude Code so that it cannot destroy any data you care about. Assuming this is the case and you are using the sandboxed approach to not need to approve every command Claude Code wants to execute, here is an example `.claude/settings.json` file:
+<details>
+
 ```json
 {
   "env": {
@@ -498,6 +528,8 @@ where you will have to replace `~/Research/Claude/` with the path to where you w
   "ENABLE_LSP_TOOL": "1"
 }
 ```
+</details>
+
 Note that the IP address is the internal host IP that your Mac is using. This is usually the right one but you can double check using
 ```shell
 ifconfig bridge100
