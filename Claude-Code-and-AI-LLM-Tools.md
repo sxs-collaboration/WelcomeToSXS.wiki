@@ -148,9 +148,26 @@ From: sxscollaboration/spectre:dev
     export DEVCONTAINER=true
     export EDITOR=emacs
     export VISUAL=emacs
-    export CLAUDE_CODE_VERSION=latest
     export LANG=C.UTF-8
     export LC_ALL=C.UTF-8
+    # Because the default writable filesystem is only 64MB,
+    # we make pip write to /tmp. This requires binding /tmp
+    # to something container-specific. E.g.,
+    #
+    # CONTAINER_TMP=$(mktemp -d /tmp/$USER-claude-anthropic-XXXXXX)
+    # mkdir -p "$CONTAINER_TMP"
+    # apptainer shell --contain \
+    #           -B "$CONTAINER_TMP":/tmp \
+    #           -B ~/spectre_claude${num}:$HOME/spectre \
+    #           -B ~/Claudes/Anthropic/.claude:$HOME/.claude \
+    #           -B ~/Claudes/Anthropic/.claude.json:$HOME/.claude.json \
+    #           -B ~/.config/gh:/home/claude/.config/gh:ro \
+    #           -B ~/SpECTRE_AGENTS.md:$HOME/spectre/AGENTS.md:ro \
+    #           --add-caps CAP_NET_RAW ~/SpectreAi.sif "$@"
+    # rm -rf "$CONTAINER_TMP"
+    export TMPDIR=/tmp
+    export PIP_CACHE_DIR=/tmp/pip-cache
+    export PIP_TEMP_DIR=/tmp/pip-tmp
     PATH="/usr/local/bin:${PATH}"
 
 %post
@@ -159,21 +176,21 @@ From: sxscollaboration/spectre:dev
 
     # Install base tools (curl/ca-certificates required before nodesource script)
     apt-get install -y --no-install-recommends \
-      less git procps man-db unzip gnupg2 curl ca-certificates gh \
-      iputils-ping netcat lynx dnsutils aggregate jq \
-      nano vim emacs-nox tmux screen libopenmpi-dev
+      less git procps man-db unzip gnupg2 curl ca-certificates gh iputils-ping \
+      netcat lynx dnsutils aggregate jq nano vim emacs-nox tmux screen \
+      libopenmpi-dev paraview clang-tidy-16
     # Install clang and clangd. We want Claude Code to use clangd for finding
     # definitions, etc. to reduce LLM usage.
+    add-apt-repository -y 'deb https://ppa.launchpadcontent.net/ubuntu-toolchain-r/test/ubuntu jammy main'
     wget -O - https://apt.llvm.org/llvm-snapshot.gpg.key | apt-key add -
     add-apt-repository "deb http://apt.llvm.org/jammy/ llvm-toolchain-jammy-21 main"
     apt-get update
-    apt-get install -y clang-21 clangd-21
+    apt-get install -y clang-21 clangd-21 clang-tidy-21 gcc-12 gfortran-12 g++-12 libstdc++-12-dev
     ln -s /usr/bin/clangd-21 /usr/local/bin/clangd
 
-    # Install pyright since we want Claude Code to use pyright for finding
-    # definitions, etc. to reduce LLM usage.
-    apt-get update
-    pip install pyright
+    # Cleanup apt lists to reduce image size
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
 
     # Install Node.js 20 from NodeSource (this will install node and npm)
     echo "=== Installing Node.js 20 ==="
@@ -190,6 +207,17 @@ From: sxscollaboration/spectre:dev
     npm install -g @openai/codex || true
     npm install -g @github/copilot
 
+    add-apt-repository ppa:deadsnakes/ppa
+    apt-get install -y python3.12 python3.12-dev
+    curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+    python3.12 get-pip.py --upgrade
+    python3.12 -m pip install --break-system-packages mistral-vibe pyyaml
+
+    # Install pyright since we want Claude Code to use pyright for finding
+    # definitions, etc. to reduce LLM usage.
+    # pyyaml is needed for spectre.
+    python3.10 -m pip install --break-system-packages pyyaml pyright
+
     # Set up a claude script that checks for and installs C++ and Python
     # LSPs, then launches Claude Code.
     cat > /usr/local/bin/claude << 'EOF'
@@ -203,6 +231,14 @@ if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "pyright"; then
     /usr/bin/claude plugin marketplace update claude-plugins-official || true
     /usr/bin/claude plugin install pyright-lsp@claude-plugins-official || true
 fi
+if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "pr-review-toolkit"; then
+    /usr/bin/claude plugin marketplace update claude-plugins-official || true
+    /usr/bin/claude plugin install pr-review-toolkit@claude-plugins-official || true
+fi
+if ! /usr/bin/claude plugin list 2>/dev/null | grep -q "pr-review-toolkit"; then
+    /usr/bin/claude plugin marketplace update claude-plugins-official || true
+    /usr/bin/claude plugin install pr-review-toolkit@claude-plugins-official || true
+fi
 exec env ENABLE_LSP_TOOL=1 /usr/bin/claude "$@"
 EOF
     chmod +x /usr/local/bin/claude
@@ -213,10 +249,10 @@ EOF
 
 %help
     An extension to the SpECTRE development container that includes
-    Claude Code, OpenAI Codex, and GitHub Copilot CLI.
+    Claude Code.
     - To change CLAUDE_CODE_VERSION at build time, set the environment variable
       CLAUDE_CODE_VERSION when building the container, for example:
-        CLAUDE_CODE_VERSION=1.2.3 apptainer build SpectreClaude.sif SpectreClaude.def
+        CLAUDE_CODE_VERSION=1.2.3 singularity build spectre.sif Singularity.def
 ```
 </details>
 
