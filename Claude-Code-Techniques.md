@@ -491,3 +491,24 @@ This is quite similar to Sonnet-4.6. The `code-review` plugin also seemed to use
 Last Updated: Nils Deppe, March 28, 2026
 
 My (Nils Deppe) experience with this has been extremely bad, even when using Opus 4.6 at the highest level of thinking. In general, for anything that's a slightly bigger rebase, it will get it wrong and make a complete mess of your branch. I have had some success with rebasing, but it so far has been more disastrous and stressful than good. Rebasing and resolving conflicts can be painful, but it seems like the models are not yet good enough to do this with any degree of autonomy and reliability. Currently it seems that simple interactive rebases with no conflicts, or maybe _extremely_ trivial conflicts as commits are reordered Opus 4.6 with max thinking can handle, but anything beyond that seems to fail.
+
+# Claude/Codex Skills: what are they and why you should care
+
+Context is the amount of words (tokens) an LLM has in memory. More good context is helpful, too much context without enough good is not helpful. Skills can be used explicitly with `/skill-name` and also be loaded automatically for (correct) additional context. Let's start simple.
+
+We want a Skill that has Claude fix an issue on GitHub. Here's the preamble from such a skill:
+```markdown
+---
+name: gh-issue-reader
+description: >
+  Fetch a GitHub issue by number via the gh CLI. Trigger when the user
+  references a GitHub issue (e.g. "fix issue #1727", "work on #1727").
+allowed-tools: ["Bash"]
+argument-hint: "ISSUE_NUMBER [--repo OWNER/REPO]"
+---
+```
+The name is self-explanatory. The `allowed-tools` lists what Claude will use, and `argument-hint:` is what is blended in when the user explicitly activates the skill with `/gh-issue-reader`. The secret to on-demand loading is the `description`. Claude stores this in its permanent special context for skill discovery. This means you want it to be short to avoid polluting the context but detailed enough to trigger in the right situation. In the above, I would argue that "via the gh CLI" is superfluous detail that doesn't help in determining when the skill should be used.
+
+The skill itself is a combination of instructions in markdown files and bash, python, etc. scripts. The advantage of scripts is that they are deterministic and don't use tokens. For example, because of a bug in the GitHub `gh` CLI, the issue contents must be pulled as a json file. This is not great in terms of minimizing context and pruning information. Thus, a python script that uses the `gh` utility, parses the returned json, and then gives the agent the issue information in a specific format that is minimal in tokens and easy for the agent to handle is useful. This is what is used in spectre (https://github.com/sxs-collaboration/spectre/pull/7157).
+
+Another useful skill is for repository-specific code review. Claude has generic review skills, but these are either not fantastic or very expensive in token usage while still only being okay. This is understandable: those skills are a generic solution for "all" code bases. The spectre-specific review is still being reviewed and this wiki will be updated after that is merged.
