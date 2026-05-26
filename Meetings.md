@@ -39,7 +39,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Discussion of issues related to BBH simulations with SpEC.
 
 * [SXS Executive Committee: ](https://meet.google.com/war-hokn-rhj)
-  Thursdays 12:00 ET (9:00 PT) 
+  Thursdays 12:30 ET (9:30 PT) 
   - For members of the exec committee. Minutes are available as github issues in [this github repo](https://github.com/sxs-collaboration/exec-committee-minutes) (available to the [sxs github group](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/SXS-Github-Group)).
 
 * [SpECTRE Tech:](https://meet.google.com/tcr-kfpa-ewz)
