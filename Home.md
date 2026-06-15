@@ -17,6 +17,7 @@ If you would like to use SXS computing resources such as [mbot](Mbot) or Caltech
 * [SXS Slack](Slack)
 * [SXS Personnel Directory](Personnel)
 * [SXS Meetings](Meetings)
+* [SXS Calendar](SXS-Calendar)
 * [SXS Github](SXS-Github-Group)
 * [SXS Policies](https://github.com/sxs-collaboration/WelcomeToSXS/blob/master/SxsPolicies.pdf)
 * [SXS Computing Resources](Computing-Resources)
