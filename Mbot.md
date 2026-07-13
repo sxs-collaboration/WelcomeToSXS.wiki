@@ -34,6 +34,13 @@ Finally, after doing 2FA, etc. you should be redirected back to the CAC portal:
 
 Make sure to select "nd357_0001 Computational Contributions to Gravitational Wave Observations PI: Deppe" and click "Send Request". Nils will get an email to approve the request.
 
+### Appropriate use of LLMs and coding agents
+
+You are free to use coding agents like Claude Code or Codex on mbot. However, these should be low-overhead on the login node. I.e., they should have an average persistent footprint below 5% as measured it `top` or `htop`.
+
+You are welcome to use them for code development, but keep in mind that frequent full recompilation of large code bases can use significant resources and so be mindful in how you are using this. mbot is a shared resource so we must be respectful of each other.
+
+You are prohibited from using an agentic submit-analyze-update-submit style workflow. That is, coding agents are not allowed to submit jobs and your account will be permanently removed if this is violated. Computing resources are expensive and must be used responsibly. We are fortunate to have resources like mbot available to us for debugging and testing, and coding agents are currently not able to make good decisions on weighing the resource costs between different research ideas.
 
 
 ### Job Partitions
