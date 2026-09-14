@@ -49,7 +49,7 @@ Members:
 | Jack Kutcka | he/him/ | Graduate Student | CSUF |  |  | Jack Kutcka | jkutcka@fullerton.edu | JackKutcka | SpECTRE development, Numerical Relativity |
 | [Isaac Legred](https://isaaclegred.github.io) | he/him | Graduate Student | Caltech | Caltech | Katerina Chatziiouannou | Isaac Legred | ilegred@caltech.edu | [isaaclegred](https://github.com/isaaclegred) | Astrophysical Data, Neutron Stars, SpECTRE |
 | Mai Li | he/him | Undergraduate Student | UIUC | | | Mai Li | maili2@illinois.edu | [MaiLi-2](https://github.com/MaiLi-2) | Numerical Relativity, SpECTRE | 
-| [Oliver Long](https://oliverlong.info) | he/him | Postdoc | AEI | University of Southampton | Leor Barack | oliver.long | oliver.long@aei.mpg.de | [ofl23](https://github.com/ofl23) | Hyperbolic BBH |
+| [Oliver Long](https://oliverlong.info) | he/him | Postdoc | University College Dublin | University of Southampton | Leor Barack | oliver.long | oliver.long@aei.mpg.de | [ofl23](https://github.com/ofl23) | Hyperbolic BBH |
 | [Geoffrey Lovelace](https://geoffrey-lovelace.com) | he/him | Associate Professor | CSUF | Caltech | Kip Thorne, Lee Lindblom, Harald Pfeiffer | Geoffrey | glovelace@fullerton.edu | [geoffrey4444](https://github.com/geoffrey4444) | Numerical relativity, SpECTRE |
 | [Alex Macedo](https://macedo22.github.io) | she/her | Research Assistant | CSUF | | | Alex Macedo | alexandra.l.macedo@gmail.com | [macedo22](https://github.com/macedo22) | SpECTRE development, Numerical Relativity |
 | [Lorena Magaña Zertuche](https://github.com/lmagana3) | she/her | Postdoc | Niels Bohr Institute | University of Mississippi | Leo Stein | Lorena Magaña Zertuche | lorena.zertuche@nbi.ku.dk | lmagana3 | QNMs, wf modeling, LIGO, LISA, machine learning |
