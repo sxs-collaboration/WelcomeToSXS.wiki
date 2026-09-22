@@ -20,7 +20,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Discussion of matter simulations (e.g. BHNS, NSNS) using SpEC.
 
 * [SpEC Bugs:](https://meet.google.com/kro-cjua-wue) 
-  Tuesdays 11:00 ET, 8:00 PT, 17:00 CET
+  Tuesdays 12:00 ET, 9:00 PT, 18:00 CET
   - [SXS PRs minus SpECTRE PRs](https://github.com/pulls/search?q=is%3Aopen+is%3Apr+archived%3Afalse+org%3Asxs-collaboration+-repo%3Asxs-collaboration%2Fspectre+-repo%3Asxs-collaboration%2Fspectre_vizualization)
   - Detailed discussions of pull requests and new additions/modifications of SpEC.
 
