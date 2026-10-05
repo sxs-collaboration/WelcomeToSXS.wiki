@@ -30,7 +30,7 @@ Regularly scheduled meetings (click on meeting name to enter the meeting):
   - Discussion of issues related to BBH simulations with SpEC.
 
 * [Surrogate Models:](https://meet.google.com/vaz-wefm-poa)
-  Every other Thursday 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
+  Every other Friday 11:00 ET (8:00 PT) [(Wiki)](https://github.com/sxs-collaboration/surrogate_modeling/wiki/Surrogate_meetings)
   - Discussions of building surrogate models for numerical relativity simulation output.
 
 * [SpECTRE BBH:](https://meet.google.com/tcr-kfpa-ewz)
