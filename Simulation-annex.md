@@ -13,23 +13,6 @@ Most people should have read-write permissions to the `*Incoming` repos and read
 
 :warning: There have been several versions of the SimulationAnnex repos. The repos called SimulationAnnex and CCEAnnex that were accessed via gitolite and sxs-archive.tapir.caltech.edu were made live in June 2023 and have now been retired and are readonly, as of March 2026. The repo formerly known as `SimulationAnnex` before May 2019 is now called `SimulationAnnexPreMay2019` and is readonly.  The repo formerly known as `SimAnnex` that was used between May 2019 and June 2023 is now called `SimAnnexPreJune2023` and is readonly.
 
-### Storage
-As of Nov 2, 2026, space on the server is as follows:
-
-| Repo | Size |
-| --- | --- |
-| SurrogateModeling | 20GB |
-| SimulationAnnexIncoming | 6.9TB |
-| SimulationAnnexPrivate | 3.4TB |
-| SimulationAnnexPublic | 9.2TB |
-| CceAnnexIncoming | 3.9TB |
-| CceAnnexPrivate | 9.1TB |
-| CceAnnexPublic | 23.3TB |
-
-This space includes data that is not in the HEAD commit but can be reached by previous commits; this is especially large for the Incoming repos, which should contain almost zero data once runs are processed into Private.  It is possible to prune this if necessary.
-
-Total available space on the server is 73TB.
-
 ## git-annex
 
 `SimulationAnnex*` and `CceAnnex*` use [git-annex](http://git-annex.branchable.com), which allows you to deal with large files in git without having to keep full copies of the large files in every clone of the repo and in every branch.  In git-annex, small files are treated as in plain git, as is metadata for large files.  Special 'git annex' commands are used to retrieve, modify, and push large files.
@@ -148,6 +131,23 @@ To check a remote, like Magpie, use:
 git annex info --fast --in magpie ./
 ```
 Note: The path can be anything inside the annex.
+
+### Storage on the server
+As of Nov 2, 2026, space on the server is as follows:
+
+| Repo | Size |
+| --- | --- |
+| SurrogateModeling | 20GB |
+| SimulationAnnexIncoming | 6.9TB |
+| SimulationAnnexPrivate | 3.4TB |
+| SimulationAnnexPublic | 9.2TB |
+| CceAnnexIncoming | 3.9TB |
+| CceAnnexPrivate | 9.1TB |
+| CceAnnexPublic | 23.3TB |
+
+This space includes data that is not in the HEAD commit but can be reached by previous commits; this is especially large for the Incoming repos, which should contain almost zero data once runs are processed into Private.  It is possible to prune this if necessary.
+
+Total available space on the server is 73TB.
 
 # Cornell Mirrors
 
