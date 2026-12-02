@@ -485,6 +485,25 @@ Singularity module file is in
 `/usr/local/Modules/modulefiles/tools/singularity/$VERSION`. Only the
 `bin` directory needs to be appended to the path in the module file.
 
+### Login message
+
+Run
+```bash
+R=$'\e[1;31m'; N=$'\e[0m'
+fold -s -w 80 <<EOF | sudo tee /etc/motd.d/10-mbot > /dev/null
+Welcome to mbot at Cornell!
+Questions: Nils Deppe, [nd357@cornell.edu](mailto:nd357@cornell.edu) or [cac-help@cornell.edu](mailto:cac-help@cornell.edu)
+
+Wiki: https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Mbot
+
+You may use coding agents but keep the average persistent footprint below 5% as measured with \`top\` or \`htop\`. Make sure they do not compile and run on more than ~8 cores on the login node. It's a shared resource!
+
+${R}Coding agents are PROHIBITED from submitting jobs. Your account will be permanently banned if this is violated.${N}
+
+EOF
+```
+which will highlight the part between `${R}` and `${N}` in red.
+
 ### Mathematica
 
 Use a real language.
