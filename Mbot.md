@@ -492,7 +492,7 @@ To set the login message, you can create files in `/etc/motd.d/` which are print
 R=$'\e[1;31m'; N=$'\e[0m'
 fold -s -w 80 <<EOF | sudo tee /etc/motd.d/10-mbot > /dev/null
 Welcome to mbot at Cornell!
-Questions: Nils Deppe, [nd357@cornell.edu](mailto:nd357@cornell.edu) or [cac-help@cornell.edu](mailto:cac-help@cornell.edu)
+Questions: Nils Deppe, nd357@cornell.edu or cac-help@cornell.edu
 
 Wiki: https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Mbot
 
