@@ -487,7 +487,7 @@ Singularity module file is in
 
 ### Login message
 
-Run
+To set the login message, you can create files in `/etc/motd.d/` which are printed in sorted order. Here is an example for the current default login message:
 ```bash
 R=$'\e[1;31m'; N=$'\e[0m'
 fold -s -w 80 <<EOF | sudo tee /etc/motd.d/10-mbot > /dev/null
