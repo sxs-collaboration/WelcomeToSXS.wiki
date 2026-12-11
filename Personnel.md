@@ -79,6 +79,7 @@ Members:
 | Peike Sun | she/her | Graduate Student | Cornell | Cornell | | Peike Sun | ps2225@cornell.edu | SunPeike | Numerical relativity |
 |Saul Teukolsky | he/him | Professor | Cornell & Caltech | Caltech | Kip Thorne | teukolsky | saul@astro.cornell.edu | teukolsky | | 
 | Lucy M Thomas | she/her | Postdoc | Caltech | University of Birmingham | Patricia Schmidt | Lucy M Thomas | lmthomas@caltech.edu | [lucymthomas](https://github.com/lucymthomas) | BBH numerical relativity, surrogate modelling | 
+| Bing-Jyun Tsao | he/him | Postdoc | Cornell | UT Austin | Pablo Laguna | Johnny Tsao | johnny.tsao@black-holes.org | [Johnny880724](https://github.com/Johnny880724) | Numerical Relativity |
 | [Nils Vu](https://nilsvu.de) | he/him | Postdoc | Caltech | AEI Potsdam | Harald Pfeiffer | nilsvu | nilsvu@caltech.edu | [nilsvu](https://github.com/nilsvu) | Elliptic solves, Initial data, Discontinuous Galerkin, Visualizations |
 | Rose Williams | she/her | Undergraduate Student | Cornell | | | Rose Williams | rose.n.williams@lawrence.edu | Rose-Williams-16 | |
 | Jooheon Yoo | he/him | Graduate Student | Cornell | Cornell | Saul Teukolsky | Jooheon Yoo | jy884@cornell.edu  | jyoo1042 | Surrogate Model |
